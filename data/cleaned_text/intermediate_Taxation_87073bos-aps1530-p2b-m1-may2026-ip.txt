@@ -1,0 +1,442 @@
+Intermediate Course
+Study Material
+(Modules 1 & 2)
+P 3
+APER
+Taxation
+Section – B: Goods and Services Tax
+(Relevant for May 2026, September 2026 and
+January 2027 examinations)
+MODULE – 1
+BOARD OF STUDIES (ACADEMIC)
+THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA
+© The Institute of Chartered Accountants of India
+ii
+This Study Material has been prepared by the faculty of the Board of Studies
+(Academic). The objective of the Study Material is to provide teaching material to
+the students to enable them to obtain knowledge in the subject. In case students
+need any clarification or have any suggestion for further improvement of the
+material contained herein, they may write to the Joint Director, Board of Studies
+(Academic).
+All care has been taken to provide interpretations and discussions in a manner
+useful for the students. However, the Study Material has not been specifically
+discussed by the Council of the Institute or any of its committees and the views
+expressed herein may not be taken to necessarily represent the views of the
+Council or any of its Committees.
+Permission of the Institute is essential for reproduction of any portion of this
+material.
+© THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA
+All rights reserved. No part of this book may be reproduced, stored in a retrieval
+system, or transmitted, in any form, or by any means, electronic, mechanical,
+photocopying, recording, or otherwise, without prior permission, in writing, from the
+publisher.
+Basic draft of this publication was prepared by CA. (Dr.) Rashmi Goel.
+Edition : July, 2025
+Committee/Department : Board of Studies (Academic)
+E-mail : bosnoida@icai.in
+Website : www.icai.org
+Price : ` /- (For All Modules)
+ISBN No. : 978-81-19472-20-8
+Published by : The Publication & CDS Directorate on behalf of
+The Institute of Chartered Accountants of India,
+ICAI Bhawan, Post Box No. 7100,
+Indraprastha Marg, New Delhi 110 002 (India)
+Printed by :
+© The Institute of Chartered Accountants of India
+ii i
+BEFORE WE BEGIN…..
+The role of a chartered accountant is undergoing a substantial change to assume
+newer responsibilities in a dynamic environment. There has been an evident shift
+towards strategic decision making and entrepreneurial roles that add value
+beyond financial recording and reporting. The competence level of chartered
+accountants, accordingly, need to be bolstered significantly to enable them to
+perform these roles effectively. Due to the persistent need for chartered
+accountants to broaden their horizon of knowledge and master new skills, the
+scheme of education and training is being continuously reviewed so that it is in
+sync with the requisites of the dynamic global business environment; the
+competence requirements are being continuously reviewed to enable aspiring
+chartered accountants to attain the requisite professional competence to take on
+new roles. Board of Studies (Academic) is the mentor and oracle of a CA student
+in its journey of chartered accountancy course. It plays an instrumental role in
+shaping the careers of aspiring its students by relentlessly guiding and mentoring
+them in their goal of becoming a qualified Chartered Accountant.
+Knowledge and Skill requirements expected at Intermediate Level
+At the Intermediate Level, you are expected to not only acquire professional
+knowledge but also the ability to apply such knowledge in problem solving. The
+process of learning should also help you inculcate the requisite professional skills,
+i.e., the intellectual skills and communication skills, necessary for achieving the
+desired level of professional competence.
+Goods and Services Tax: The game changer indirect tax
+Taxation is one of the core competence areas of chartered accountants. The
+subject of “Taxation” at the Intermediate level is divided into two sections,
+namely, Section A: Income-tax law and Section B: Goods and Services Tax. Goods
+and services tax (GST), one of the most historic indirect tax reforms, was
+introduced in India from July 1, 2017.
+With GST, there was a paradigm shift in the indirect tax landscape of the country.
+GST aims to transform India into a common market with common tax rates and
+procedures and remove the economic barriers thus, paving the way for an
+integrated economy at the national level. By subsuming most of the erstwhile
+Central (excise duty, service tax, central sales tax) and State taxes (State-Level
+VAT) into a single tax and by allowing a set-off of prior-stage taxes for the
+© The Institute of Chartered Accountants of India
+iv
+transactions across the entire value chain, it mitigates the ill effects of cascading
+and improves competitiveness. It follows a multi-stage collection mechanism
+where tax is collected at every stage and the credit of tax paid at the previous
+stage is available as a set off at the next stage of transaction.
+GST, at the Intermediate level, involves understanding and application of the
+select provisions of the GST laws. The nitty-gritties of this new tax law coupled
+with its inherent dynamism, makes the learning, understanding and application of
+the provisions of this law in problem solving very interesting and challenging.
+Know your Syllabus – Read the same along with Study Guidelines
+The syllabus of Section B: Goods and Services Tax covers select provisions of the
+Central Goods and Services Tax Act, 2017 and Integrated Goods and Services Act,
+2017. Further, Study Guidelines specify topic-wise exclusions from the syllabus.
+The Study Guidelines for an examination is issued after the expiry of cut-off date
+for amendments relevant for that examination.
+For understanding the coverage of syllabus, it is important to read the Study
+Material as the content therein has been developed keeping in mind the extent of
+coverage of various topics as envisaged in the syllabus. Therefore, the provisions
+which do not form part of the syllabus are not discussed or explained in the Study
+Material. However, while discussing the relevant applicable provisions, a
+reference may have been made to some of these excluded provisions at certain
+places, which has been highlighted either by way of a footnote or otherwise.
+Further, certain provisions/concepts have been discussed only for the sake of
+enhancing the knowledge of the students and shall not be tested in the
+examination. The said fact has been duly highlighted during such discussion.
+Moreover, the Study Material should also be read along with the Study
+Guidelines. It may be noted that the Study Material is issued prior to the issuance
+of Study Guidelines. Therefore, the Study Material may have discussion on certain
+provisions which, post issuance of Study Material, get excluded from the syllabus
+by way of Study Guidelines. Such provisions will, therefore, be not relevant from
+the examination point of view.
+Know your Study Material
+This Study Material is relevant for May 2026, September 2026 and January 2027
+examinations. It is based on the provisions of the Central Goods and Services
+Tax Act, 2017 and Integrated Goods and Services Act, 2017 as amended up
+to 30.04.2025. The amendments made vide Finance (No.2) Act, 2024 which have
+become effective till 30.04.2025, and significant notifications and circulars issued
+© The Institute of Chartered Accountants of India
+v
+upto 30.04.2025 have been incorporated in this Study Material and are indicated
+in bold italics in the Study Material.
+The significant notifications and circulars issued from 01.05.2025 to 31.10.2025
+will be compiled and web-hosted on the BoS Knowledge Portal as Statutory
+Update for May 2026 examination. Similarly, significant notifications and circulars
+issued from 01.11.2025 to 28.02.2026 will be compiled and web-hosted as
+Statutory Update for September 2026 examination and significant notifications
+and circulars issued from 01.03.2026 to 30.06.2026 will be compiled and web-
+hosted as Statutory Update for January 2027 examination
+Further, the Finance Act, 2025 has come into force from 29.03.2025 after receiving
+the assent of the President of India. However, the amendments made in the
+CGST Act, 2017 and the IGST Act, 2017 vide the Finance Act, 2025 have not
+become effective till 30.04.2025. Therefore, the applicability or otherwise of the
+amendments made by the Finance Act, 2025 for May 2026, September 2026
+and/or January 2027 examinations shall be announced by the ICAI only after the
+same becomes effective.
+In the Study Material, the existing provisions1 are compared with the provisions as
+amended by the Finance Act, 2025 at the end of each chapter, wherever relevant.
+Once the announcement for applicability of such amendments for examination(s)
+is made by the ICAI, students should read the amended provisions in place of the
+related provisions discussed in the Chapter.
+Efforts have been made to present the complex law of GST in a lucid manner.
+Care has been taken to present the chapters in a logical sequence to facilitate
+easy understanding by the students. The Study Material has been divided into
+two modules for ease of handling by students. Module 1 covers Chapters 1-7 and
+Module 2 covers Chapters 8-15.
+Structure and Framework of the Chapters of the Study Material - Distinctive
+features
+The various chapters/units of this subject have been structured uniformly and
+comprise of the following components/special features:
+1 Provisions existing as on 30.04.2025
+© The Institute of Chartered Accountants of India
+vi
+Components About the component
+of each
+Chapter
+1. Learning Learning outcomes which you need to demonstrate after
+Outcomes learning each topic have been detailed in the first page of
+each chapter/unit. Demonstration of these learning
+outcomes will help you to achieve the desired level of
+t echnical competence
+2. Chapter As the name suggests, the flow chart/table/diagram given
+Overview at the beginning of each chapter will give a broad outline
+of the contents covered in the chapter
+3. Systematic The GST law has been explained by following a systematic
+flow of the approach of first extracting the statutory provisions
+content followed by their analysis. Going through the Statutory
+Provisions will develop a legal aptitude in you which is a
+pre-requisite to study any law. The Analysis of the
+statutory provisions given thereafter will give you an idea
+as to how the law is interpreted to arrive at meaningful
+conclusions and find answers to problems. You should
+read statutory provisions and analysis conjointly to have a
+holistic and complete understanding of the provisions.
+The concepts and provisions of GST laws are explained in
+student-friendly manner with the aid of examples/
+illustrations/ diagrams/ flow charts. Diagrams and flow
+charts will help you understand and retain the
+concept/provision learnt in a better manner. Examples
+and illustrations will help you understand the application
+of concepts/provisions. These value additions will, thus,
+help you develop conceptual clarity and get a good grasp
+of the topic.
+4. Let Us A summary of the chapter, in the form of
+Recapitulate tables/diagrams/flow charts, is given at the end of each
+chapter to help you revise what you have learnt. It will
+especially facilitate quick revision of the chapter the day
+before the examination. However, please note that such
+summaries are not a substitute for in-depth study. You
+© The Institute of Chartered Accountants of India
+vi i
+should read the summaries only after you have finished
+reading the discussions in the chapter.
+5. Test Your This section comprises of variety of questions which will
+Knowledge help you to apply what you have learnt in problem solving,
+and, thus, sharpen your application skills. In effect, it will
+test your understanding of concepts/ provisions as well as
+your ability to apply the concepts/provisions learnt in
+solving problems and addressing issues.
+6. Answers After you work out the problems/questions given under
+the section “Test Your Knowledge”, you can verify your
+answers with the answers given under this section. This
+way you can self-assess your level of understanding of the
+provisions or concepts of a chapter.
+7. Crossword The incorporation of gamification in learning enhances
+Puzzles interactivity and engagement, leading to improved
+retention. Resultantly, in order to hone students' retention
+and thinking abilities, crossword puzzles have been
+integrated at the conclusion of each of the chapters.
+8. Quizzes In order to foster gamified learning and bring dynamism
+within the chapters, (i) Multiple-Choice Question (MCQ)
+quizzes focusing on the substantial provisions of the law
+(Chapters 1 to 8) and (ii) Rapid-fire quizzes emphasizing
+the procedural aspects of the law (Chapters 9 to 15) have
+been incorporated. This ensures an engaging and dynamic
+learning experience for the students.
+Students may make note of the following while reading the Study Material:
+ For the sake of brevity, the “ Goods and Services Tax”, “Central Goods and
+Services Tax”, “State Goods and Services Tax”, “Union Territory Goods and
+Services Tax”, “Integrated Goods and Services Tax”, “Central Goods and
+Services Act, 2017”, “Integrated Goods and Services Act, 2017” and “Union
+Territory Goods and Services Act, 2017”, “Central Goods and Services Tax
+Rules, 2017” have been referred to as “GST”, “CGST”, “SGST”, “UTGST”,
+“IGST”, “CGST Act”, “IGST Act”, “UTGST Act” and “CGST Rules” respectively in
+this Study Material.
+© The Institute of Chartered Accountants of India
+viii
+ Unless otherwise specified, the section numbers and rules referred to in the
+chapters pertain to CGST Act and CGST Rules respectively (except Chapter 4:
+Place of Supply, where the section numbers and rule numbers pertain to
+IGST Act and IGST Rules).
+ The examples/illustrations/crossword puzzles/MCQ and rapid-fire quizzes/
+questions and answers given under ‘Test Your Knowledge’ in various
+chapters are based on the position of GST law existing as on 30.04.2025.
+The reference to years/months subsequent to such date, if any, in the
+examples, illustrations, questions and answers is only for the purpose of
+explaining the concepts and provisions as the position of law may change
+subsequently.
+Though all efforts have been taken in developing this Study Material, the possibilities
+of errors/omissions cannot be ruled out. You may bring such errors/omissions, if
+any, to our notice so that the necessary corrective action can be taken.
+We hope that the new student-friendly features in the Study Material makes your
+learning process more enjoyable, enriches your knowledge and sharpens your
+application skills.
+Happy Reading and Best Wishes!
+© The Institute of Chartered Accountants of India
+ix
+SYLLABUS
+PAPER – 3 : TAXATION
+(One paper ─ Three hours – 100 Marks)
+SECTION A: INCOME TAX LAW (50 MARKS)
+Objective:
+(a) To develop an understanding of the provisions of income-tax law
+(b) To acquire the ability to apply such provisions to solve problems and
+address application-oriented issues.
+Contents:
+1. Basic Concepts
+(i) Income-tax law: An introduction
+(ii) Significant concepts in income-tax law, including person, assessee,
+previous year, assessment year, income, agricultural income
+(iii) Basis of Charge
+(iv) Procedure for computation of total income and tax payable in case of
+individuals
+2. Residential status and scope of total income
+(i) Residential status
+(ii) Scope of total income
+3. Heads of income and the provisions governing computation of income
+under different heads
+(i) Salaries
+(ii) Income from house property
+(iii) Profits and gains of business or profession
+(iv) Capital gains
+(v) Income from other sources
+© The Institute of Chartered Accountants of India
+x
+4. Provisions relating to clubbing of income, set-off or carry forward and set-
+off of losses, deductions from gross total income
+5. Advance Tax, Tax deduction at source and tax collection at source
+6. Provisions for filing return of income and self-assessment
+7. Computation of total income and income-tax payable by an individual
+under the alternative tax regimes under the Income-tax Act, 1961 to
+optimise tax liability
+Note: If any new legislation(s) are enacted in place of an existing legislation(s),
+the syllabus will accordingly include the corresponding provisions of such new
+legislation(s) in the place of the existing legislation(s) with effect from the date to
+be notified by the Institute. Similarly, if any existing legislation(s) on income tax
+law ceases to be in force, the syllabus will accordingly exclude such legislation(s)
+with effect from the date to be notified by the Institute.
+Further, the specific inclusions/exclusions in any topic covered in the syllabus will
+be effected by way of Study Guidelines every year, if required. Specific
+inclusions/exclusions in a topic may also arise due to additions/deletions made
+every year by the Annual Finance Act.
+SECTION B: GOODS AND SERVICES TAX (50 MARKS)
+Objective:
+(a) To develop an understanding of the provisions of goods and services tax
+law.
+(b) To acquire the ability to apply such provisions to address/solve issues in
+moderately complex scenarios.
+Contents:
+1. GST Laws: An introduction including Constitutional aspects
+2. Levy and collection of CGST and IGST
+(i) Application of CGST/IGST law
+(ii) Concept of supply including composite and mixed supplies
+(iii) Charge of tax including reverse charge
+(iv) Exemption from tax
+(v) Composition levy
+© The Institute of Chartered Accountants of India
+xi
+3. Basic concepts of:
+(i) Classification
+(ii) Place of supply
+(iii) Time of supply
+(iv) Value of supply
+(v) Input tax credit
+4. Computation of GST liability
+5. Registration
+6. Tax invoice; Credit and Debit Notes; Electronic way bill
+7. Accounts and Records
+8. Returns
+9. Payment of tax
+Note – If any new legislation(s) is enacted in place of an existing legislation(s), the
+syllabus will accordingly include the corresponding provisions of such new
+legislation(s) in place of the existing legislation(s) with effect from the date to be
+notified by the Institute. Similarly, if any existing legislation ceases to have effect,
+the syllabus will accordingly exclude such legislation with effect from the date to
+be notified by the Institute. Students shall not be examined with reference to any
+particular State GST Law.
+Consequential/corresponding amendments made in the provisions of the Goods
+and Services Tax laws covered in the syllabus of this paper which arise out of the
+amendments made in the provisions not covered in the syllabus will not form part
+of the syllabus. Further, the specific inclusions/exclusions in the various topics
+covered in the syllabus will be effected every year by way of Study Guidelines. The
+specific inclusions/exclusions may also arise due to additions/ deletions every
+year by the annual Finance Act.
+© The Institute of Chartered Accountants of India
+xii
+CONTENTS
+CHAPTER 1 – GST IN INDIA – AN INTRODUCTION
+Learning Outcomes ................................................................................................................ 1.1
+Chapter Overview: ................................................................................................................. 1.2
+Contents:
+1. Overview Of Taxation System In India.................................................................. 1.2
+2. Genesis of GST in India ............................................................................................. 1.4
+3. Concept of GST ........................................................................................................... 1.7
+4. Need for GST in India .............................................................................................. 1.8
+5. Framework of GST as introduced in India ......................................................... 1.11
+6. Benefits of GST .......................................................................................................... 1.27
+7. Constitutional provisions ....................................................................................... 1.31
+Let Us Recapitulate ............................................................................................................... 1.47
+Test Your Knowledge ......................................................................................................... 1.53
+Answers ................................................................................................................................... 1.54
+Crossword Puzzle ................................................................................................................. 1.59
+CHAPTER 2 – SUPPLY UNDER GST
+Learning Outcomes .................................................................................................................................... 2.1
+Chapter Overview: ................................................................................................................. 2.2
+Contents:
+1. Introduction ..................................................................................................................................... 2.2
+2. Relevant definitions ......................................................................................................................2 .3
+3. Concept of supply [Section 7 of CGST Act] ........................................................................ 2.8
+© The Institute of Chartered Accountants of India
+xii i
+4. Composite and mixed supplies [Section 8] ..................................................................... 2.70
+Let Us Recapitulate ................................................................................................................................. 2.80
+Test Your Knowledge............................................................................................................................. 2.90
+Answers ......................................................................................................................................................... 2.93
+Crossword Puzzle ..................................................................................................................................... 2.98
+CHAPTER 3 – CHARGE OF GST
+Learning Outcomes ............................................................................................................... 3.1
+Chapter Overview: ................................................................................................................. 3.2
+Contents:
+1. Introduction ................................................................................................................. 3.2
+2. Relevant definitions ............................................................................................................... 3.3
+3. Extent & Commencement of GST Law .............................................................. 3.7
+4. Levy & collection of CGST & IGST [Section 9 of the CGST Act
+& Section 5 of The IGST Act] ................................................................................ 3.10
+5. Composition levy [Section 10 of the CGST Act] .............................................. 3.43
+Let Us Recapitulate .......................................................................................................................... 3.70
+Test Your Knowledge ...................................................................................................................... 3.76
+Answers.................................................................................................................................................. 3.78
+Crossword Puzzle .............................................................................................................................. 3.83
+CHAPTER 4 – PLACE OF SUPPLY
+Learning Outcomes ............................................................................................................... 4.1
+Chapter Overview: ................................................................................................................. 4.2
+Contents:
+1. Introduction ................................................................................................................. 4.2
+2. Relevant definitions ................................................................................................... 4.7
+© The Institute of Chartered Accountants of India
+xiv
+3. Place of Supply of Goods other Than Supply of Goods
+Imported Into, or Exported From India [Section 10] ...................................... 4.11
+4. Place of Supply of Services Where Location of Supplier of
+Service and The Location of The Recipient of Service is
+In India [Section 12]................................................................................................. 4.20
+5. Inter-State supply [Section 7 of the IGST Act] ................................................. 4.53
+6. Intra-State supply [Section 8 of the IGST Act] ................................................. 4.56
+7. Supplies in territorial waters [Section 9 of the IGST Act] .............................. 4.59
+Let Us Recapitulate .......................................................................................................................... 4.61
+Test Your Knowledge ...................................................................................................................... 4.68
+Answers.................................................................................................................................................. 4.69
+Crossword Puzzle .............................................................................................................................. 4.72
+CHAPTER 5 – EXEMPTIONS FROM GST
+Learning Outcomes ............................................................................................................... 5.1
+Chapter Overview .................................................................................................................. 5.2
+Contents:
+1. Introduction.............................................................................................................................. 5.2
+2 Power to grant exemption from tax [Section 11 of the
+CGST Act/section 6 of the IGST ACT] ............................................................................. 5.4
+3. Goods Exempt from Tax ...................................................................................................... 5.8
+4. List of Services Exempt from Tax ...................................................................................... 5.9
+5. Power not to recover Goods and Services Tax not levied
+or short-levied as a result of general practice ....................................................... 5.114
+Let Us Recapitulate ....................................................................................................................... 5.117
+Test Your Knowledge ................................................................................................................... 5.136
+Answers............................................................................................................................................... 5.137
+Crossword Puzzle ........................................................................................................................... 5.141
+© The Institute of Chartered Accountants of India
+xv
+CHAPTER 6 – TIME OF SUPPLY
+Learning Outcomes .............................................................................................................. .6.1
+Chapter Overview: ................................................................................................................. 6.2
+Contents:
+1. Introduction ................................................................................................................. 6.2
+2. Relevant definitions ................................................................................................... 6.4
+3. Time of Supply of Goods [Section 12] ............................................................ 6.7
+4. Time of Supply of Services [Section 13] ............................................................. 6.24
+Let Us Recapitulate .......................................................................................................................... 6.40
+Test Your Knowledge ...................................................................................................................... 6.44
+Answers.................................................................................................................................................. 6.47
+Crossword Puzzle .............................................................................................................................. 6.55
+CHAPTER 7 – VALUE OF SUPPLY
+Learning Outcomes ............................................................................................................... 7.1
+Chapter Overview .................................................................................................................. 7.2
+Contents:
+1. Introduction ................................................................................................................. 7.2
+2. Relevant definitions ............................................................................................................... 7.3
+3. Value of supply [Section 15] ................................................................................... 7.8
+Let Us Recapitulate .......................................................................................................................... 7.28
+Test Your Knowledge ...................................................................................................................... 7.29
+Answers.................................................................................................................................................. 7.34
+Crossword Puzzle .............................................................................................................................. 7.40
+© The Institute of Chartered Accountants of India
+© The Institute of Chartered Accountants of India

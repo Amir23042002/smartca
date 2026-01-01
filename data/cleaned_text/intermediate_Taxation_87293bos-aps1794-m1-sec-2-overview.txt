@@ -1,0 +1,1647 @@
+OVERVIEW OF SECTION II
+Section II of the syllabus comprises of Chapter 3 covering the five heads of Income.
+Each head of income forms a separate unit of this chapter.
+Unit 1: Salaries - Salary, pension earned is taxable under the head “Salaries”.
+Unit 2: Income from house property - Rental income is taxable under the head
+“Income from house property”.
+Unit 3: Profits and gains of business or profession - Income derived from carrying
+on any business or profession is taxable under the head “Profits and gains of
+business or profession”.
+Unit 4: Capital Gains - Profit from sale of a capital asset (like land, building and
+shares) is taxable under the head “Capital Gains”.
+Unit 5: Income from Other Sources - The fifth head of income is the residuary head.
+Income which is chargeable to tax under the Income-tax Act, 1961 but not taxable
+under the first four heads will be taxed under the head “Income from other
+sources”.
+These heads of income exhaust all possible types of income that can accrue to or
+be received by the taxpayer. Every taxpayer has to classify the income earned by
+him under the relevant head of income. Each head of income has a charging section
+which defines the scope of income taxable under that head. The heads of income
+also contain deeming provisions which amplify the scope of income taxable under
+that head. In addition, each head provides for certain deductions while computing
+income thereunder. The deductions may be subject to certain threshold limits and
+satisfaction of certain conditions. Each head also contains provisions spelling out
+the deductions which are expressly not admissible therefrom. In addition to the
+above, there may be other provisions under each head, like presumptive income
+provisions under the head “Profits and gains of business and profession”, where
+income is computed as a percentage of total turnover or gross receipts, subject to
+fulfilment of certain conditions.
+©The Institute of Chartered AccountantPsa ogf eIn 1dia
+HEADS OF INCOME
+[Section 14]
+Income Profits and gains Income
+Capital
+Salaries from house of business or from other
+gains
+property profession sources
+Charging
+15 22 28 45 56
+section
+46, 46A, 50AA,
+Deeming
+- 25A & 27 41 50B, 50C, 50CA 59
+provisions
+& 50D
+Deductions
+16 24 30 to 37 48(i), (ii) & 54 57
+allowable
+Deductions not Last proviso to
+- 25 40 & 40A 58
+allowable section 48
+29, 38, 43, 43A,
+Other 43B, 43CA, 44AA, 47, 49, 51, 55 &
+17 23 & 26 -
+provisions 44AB, 44AD, 55A
+44ADA & 44AE
+Read the Scenario below including its different components described in the table
+below and the “Points to Ponder” in respect thereof. Thereafter, read the chapter,
+comprehend the provisions under each head of income, analyse the tax effect and
+write your responses in the last column of the table. Finally, solve the two
+Crosswords given at the end. Crossword I is on Units 1 and 2, namely, Salaries and
+Income from house property. Crossword II is on Units 3, 4 and 5, namely, Profits
+and gains of business or profession, Capital gains and Income from Other Sources.
+©The Institute of Chartered AccountantPsa ogf eIn 2dia
+SCENARIO
+Akash, electronics engineer aged 48 years, is employed with ABC Ltd., Delhi from
+1.4.2025. Prior to that, he has always been a freelance consultant, rendering
+consultancy services to various Indian companies. He has three children - two sons
+who are twins studying in class 10 in a reputed school in Delhi, and a daughter who
+is studying engineering in Delhi. Akash stays in a rented apartment in Munirka with
+his wife, Geetha and his children. Geetha plays violin in music concerts held in Delhi.
+Music is her passion, and she does not charge for playing violin in the concerts.
+Akash’s parents stay at Chennai in an apartment in Adyar owned by Akash, who
+purchased the same in the year 2020. Akash also owns an apartment in Bangalore
+which he has let out at ` 40,000 per month. Akash opts out of the default tax regime
+and pays tax under the optional tax regime as per the regular provisions of the
+Income-tax Act, 1961. Akash’s nephew Arvind, aged 24 years, completed his
+graduation in the year 2022 and started the business of retail trade in garments in
+Pune. The turnover of the said business for the previous year 2024-25 is ` 2.10
+crores and P.Y.2025-26 is ` 2.50 crores.
+The scenario is continued below and divided into parts depicting the different
+components of salary and other income earned by Akash, Geetha and Arvind as
+well as transactions entered into by them during the previous year 2025-26.
+Column (2) indicates the “Points to Ponder” in respect of each component to urge
+you to put your thinking caps on and give your responses after reading the Units,
+comprehending the provisions under each head of income and analysing the tax
+consequences thereof.
+Read the Scenario and each component thereof described in Column (1) of the
+table below and “Points to Ponder” in relation thereto raised in the
+corresponding row of Column (2). Thereafter, read the relevant Unit, analyse
+the tax consequences and write your response in column (5). Reference to the
+section number is mentioned in Column (4) to enable you to give your
+response after reading and understanding the relevant provision of law.
+©The Institute of Chartered AccountantPsa ogf eIn 3dia
+)5(
+)4(
+)3(
+)2(
+)1(
+retfa
+esnopser
+ruoy
+etirW
+tnaveleR
+tnaveleR
+rednoP
+ot )s(tnioP
+tnenopmoC
+oiranecS
+siht
+fo
+stinU
+eht
+gnidaer
+fo
+noisivorP
+tinU
+retpahC
+wal
+noitceS )A31(01
+1
+si
+eh
+taht
+skniht
+hsakA
+si
+yralas
+cisab
+s’hsakA
+)1(
+sih
+fo
+noitpmexe
+rof
+elbigile
+dna
+.m.p
+000,05,1
+`
+tner
+eht
+ecnis
+ARH
+eritne
+ecnawolla
+ssenraed
+.ARH
+eht
+sdeecxe
+mih
+yb
+diap
+rof
+yap
+fo
+trap
+gnimrof(
+?tcerroc
+eh
+sI
+si
+)stifeneb
+tnemeriter
+steg
+osla
+eH
+.m.p
+000,57
+`
+fo
+tnuoma
+eht
+si
+tahw
+,ton
+fI
+fo
+ecnawolla
+tner
+esuoh
+?tpmexe
+eb
+dluow
+taht
+ARH
+a
+ni
+sevil
+eH
+.m.p
+000,54
+`
+akrinuM
+ni
+esuoh
+detner
+000,05
+`
+fo
+tner
+syap
+dna .m.p
+)41(01
+1
+emos
+taht
+erawa
+si
+hsakA
+nerdlihc
+steg
+osla
+hsakA
+)2(
+si
+ecnawolla
+eht
+fo
+noitrop
+fo
+ecnawolla
+noitacude
+,os
+fI
+?tcerroc
+eh
+sI
+.tpmexe
+rep
+htnom
+rep
+000,3
+`
+tnuoma
+eht
+si
+hcum
+woh
+.dtL
+CBA
+morf
+dlihc
+?tpmexe
+©The Institute of Chartered AccountantPsa ogf eIn 4dia
+)41(01
+1
+taht
+noinipo
+eht
+fo
+si hsakA
+sedulcni
+yralas
+s’hsakA
+)3(
+eb
+dluow
+ecnawolla
+eht
+fo
+ecnawolla
+tropsnart
+erutidnepxe
+sih
+ecnis
+tpmexe
+rof
+htnom
+rep
+000,5
+`
+neewteb
+gnitummoc
+no
+ot
+emoh
+morf
+gnitummoc
+ot
+stnuoma
+eciffo
+dna
+emoh
+.eciffo
+eh
+sI
+.htnom
+rep
+000,8
+`
+?tcerroc
+61
+1
+yna
+rof
+elbigile
+hsakA
+sI
+ot
+deltitne
+osla
+si
+hsakA
+)4(
+ni
+noitpmexe
+ro noitcuded
+tnemniatretne
+na
+tnemniatretne
+fo
+tcepser
+rep
+000,5
+`
+fo
+ecnawolla
+?ecnawolla
+.htnom
+71
+1
+fo
+eulav
+eht
+taht
+skniht
+hsakA
+rehcuov
+tfig
+a
+steg
+hsakA
+)5(
+,elbaxat
+ton
+si
+rehcuov
+eht
+yadhtrib
+sih
+no
+000,02
+`
+fo
+dna
+tfig
+yadhtrib
+a si
+ti
+ecnis
+.dtL
+CBA
+morf
+eh
+sI .yralas
+ylhtnom
+sih
+ton
+?tcerroc
+71
+1
+yb
+potpal
+fo
+esu
+eht
+dluoW
+hsakA
+nevig
+sah
+.dtL
+CBA
+)6(
+lanosrep
+sih
+rof
+hsakA
+rof
+sesu
+eh
+hcihw
+,potpal
+a
+sih
+fo tnemyap
+dna sesoprup
+laiciffo
+dna
+lanosrep
+htob
+yb
+segrahc
+enohp
+elibom
+osla
+.dtL
+CBA
+.sesoprup
+a
+sa detaert
+eb .dtL
+CBA
+enohp
+elibom
+syap
+ni
+dedulcni
+eb
+dna
+etisiuqrep
+.hsakA
+fo segrahc
+dluow
+tahw
+,os
+fI ?yralas
+sih
+?eulav
+etisiuqrep
+eht
+eb
+©The Institute of Chartered AccountantPsa ogf eIn 5dia
+1
+dnatsrednu
+ot
+stnaw
+hsakA
+hsakA
+dna
+.dtL
+CBA
+)7(
+sih
+fo
+snoitacilpmi
+xat
+eht
+rep
+000,03
+`
+etubirtnoc
+noitubirtnoc
+s’.dtL
+CBA
+dna
+sdrawot
+htnom
+.FPR
+ot
+tnedivorp
+dezingocer .)FPR(
+dnuf
+71
+fo
+noitrop
+yna
+dluoW
+)i(
+noitubirtnoc
+s’.dtL
+CBA
+yralas
+sih
+ni
+dedulcni
+eb
+woh
+,os
+fI
+?emocni ?hcum
+C08
+noitcuded
+mialc
+eh
+naC
+)ii(
+nwo
+sih
+fo
+tcepser
+ni
+fI
+?FPR
+ot
+noitubirtnoc
+?hcum
+woh
+,os
+C08
+dna
+42
+2
+yna
+rof
+deltitne
+hsakA
+sI
+deta
+uqE(
+IME
+syap
+hsakA
+)8(
+IME
+fo
+tcepser
+ni
+noitcuded
+fo
+)tnemllatsnI
+ylhtnoM
+?raey
+eht
+gnirud
+mih
+yb
+diap
+tcepser
+ni
+IBS
+ot
+000,03
+`
+?hcum
+woh
+,os
+fI
+esahcrup
+rof
+nekat
+naol
+fo
+.tnemtrapa
+iannehC
+fo
+rof
+tnemyap
+tseretni
+ehT
+000,05,2
+`
+saw
+raey
+eht
+lapicnirp
+eht
+dna
+saw
+tnemyaper .000,01,1
+`
+©The Institute of Chartered AccountantPsa ogf eIn 6dia
+32
+2
+eht
+mialc
+ot stnaw
+hsakA
+hsakA
+,raey
+eht
+gniruD
+)9(
+ni
+diap
+sexat
+ytreporp
+fo
+sexat
+ytreporp
+syap
+ni
+stnemtrapa
+sih
+fo
+tcepser
+tnemtrapa
+sih
+rof
+000,5
+`
+sa
+erolagnaB
+dna
+iannehC
+tnanet
+sih
+dna
+iannehC
+ni
+fI
+?os
+od
+eh
+naC
+.noitcuded
+fo
+sexat
+ytreporp
+syap
+?yhw
+,ton
+tnemtrapa
+eht
+rof
+000,4
+`
+.erolagnaB
+ni
+A52
+2
+taht
+noinipo
+eht
+fo
+si
+hsakA
+hsakA
+,raey
+eht
+gniruD
+)01(
+eht
+edulcni
+ot evah
+dluow
+eh
+sih
+morf
+000,84
+`
+deviecer
+eht
+fo
+emocni
+sih
+ni
+sraerra
+fo
+sraerra
+sdrawot
+tnanet
+42-3202.Y.P
+dna
+32-2202.Y.P
+ni
+tnemtrapa
+eht
+rof
+tner
+rof
+snruter
+xat sih
+gnisiver
+yb
+sraey
+eht
+rof
+erolagnaB
+?tcerroc
+eh sI
+.sraey
+esoht
+.42-3202
+dna
+32-2202
+xat
+eht
+eb
+dluow
+tahw
+,ton
+fI
+tner
+fo
+sraerra
+rof
+tnemtaert
+?raey
+siht
+deviecer
+42
+2
+mialc
+ot
+stnaw
+hsakA
+000,05
+`
+derrucni
+hsakA
+)11(
+tnuoma
+fo
+noitcuded
+sih
+fo
+sriaper
+sdrawot
+sih
+fo
+riaper
+sdrawot
+derrucni
+dna
+tnemtrapa
+iannehC
+dna
+iannehC
+ni
+stnemtrapa
+sriaper
+sdrawot
+000,03
+`
+?os
+od
+eh naC
+.erolagnaB
+erolagnaB
+sih
+fo
+.tnemtrapa
+©The Institute of Chartered AccountantPsa ogf eIn 7dia
+stfig
+eh
+fi
+taht
+skniht
+hsakA
+gnitalpmetnoc
+si
+hsakA
+)21(
+eht
+,ahteeG
+ot
+tnemtrapa
+eht
+sih
+tfig
+ot
+ton
+ro
+rehtehw
+morfereht
+emocni
+latner
+ot
+tnemtrapa
+erolagnaB
+reh
+ni
+dessessa
+eb
+dluow
+.ahteeG
+.sdnah
+)x()2(65
+5
+xat
+eht
+eb
+dluow
+tahW
+)i(
+fo
+tfig
+fo
+noitacilpmi
+yb
+tnemtrapa
+erolagnaB
+efiw
+sih
+ot
+hsakA ?ahteeG
+72
+2
+srefsnart
+hsakA
+esac
+nI
+)ii(
+ni
+tnemtrapa
+eht
+ni
+,eman
+s’ahteeG
+eht
+dluow
+sdnah
+esohw
+?elbaxat
+eb
+emocni
+)a(04
+3
+taht
+noinipo
+eht
+fo
+si
+dnivrA
+fo
+tner
+syap
+dnivrA
+)31(
+mih
+yb
+diap
+tner
+eritne
+eht
+rof
+htnom
+rep
+000,04
+`
+sa
+dewolla
+eb
+dluow
+eh
+hcihw
+ni
+sesimerp
+eht
+gnitupmoc
+elihw
+noitcuded
+ssenisub
+sih
+no
+gniyrrac
+si
+eh
+sI
+.emocni
+ssenisub
+sih
+ta
+xat
+gnitcuded
+tuohtiw
+hcum
+woh
+,ton
+fI
+?tcerroc
+.ecruos
+eb
+eh
+dluow
+noitcuded ?ot
+deltitne
+©The Institute of Chartered AccountantPsa ogf eIn 8dia
+)3(A04
+3
+rof
+elbigile
+eb
+dnivrA
+dluoW
+hsac
+edam
+sah
+dnivrA
+)41(
+fo
+tcepser
+ni
+noitcuded
+ts1
+no
+000,02
+`
+fo
+tnemyap
+elihw
+hsillaV
+ot
+diap
+000,02
+`
+hsillaV
+.rM
+ot
+rebmeceD
+ssenisub
+sih
+gnitupmoc
+yrenoitats
+fo
+esahcrup
+rof
+?emocni
+.smeti
+evah
+stnemyap
+rehto
+llA
+hguorht
+edam
+neeb
+cinortcele
+elbissimrep
+.sedom
+23
+&
+73
+3
+wonk
+ot
+stnaw
+dnivrA
+desahcrup
+sah
+dnivrA
+)51(
+eht
+mialc
+nac
+eh
+rehtehw
+hkal
+01
+`
+htrow
+erutinruf
+sa
+erutinruf
+fo
+eulav
+sih
+rof
+raey
+eht
+gnirud
+gnitupmoc
+elihw
+noitcuded
+.sesimerp
+ssenisub
+.emocni
+ssenisub
+,ton
+fI
+?os
+od
+eh
+naC
+)i(
+?yhw
+ot
+deltitne
+eb
+eh
+dluoW
+)ii(
+ni
+noitcuded
+rehto
+yna
+?emas
+eht
+fo
+tcepser
+14
+3
+taht
+noinipo
+eht
+fo
+si
+dnivrA
+000,04
+`
+derevocer
+dnivrA
+)61(
+eht
+no
+xat
+yap
+ton
+deen
+eh
+esohw
+,marlaB
+.rM
+morf
+tcepser
+ni
+derevocer
+tnuoma
+saw
+000,06
+`
+fo
+tbed
+.ffo
+nettirw
+stbed
+dab
+eht
+fo
+tsal
+mih
+yb
+ffo
+nettirw
+.stbed
+dab
+sa
+raey
+?tcerroc
+eh
+sI
+©The Institute of Chartered AccountantPsa ogf eIn 9dia
+BA44
+3
+wonk
+ot
+stnaw
+dnivrA
+)i(
+hkal
+52
+`
+deviecer
+dnivrA
+)71(
+teg
+ot
+sah eh
+rehtehw
+gnirud
+hsac
+ni
+revonrut
+tnuocca
+fo
+skoob
+sih
+gniniamer
+ehT
+.raey
+eht
+?yhw
+,os
+fI .detidua
+deviecer
+saw
+tnuoma
+elbissimrep
+hguorht
+DA44
+eralced
+ot
+stnaw
+eH
+)ii(
+emussA
+.sedom
+cinortcele
+evitpmuserp
+no stiforp
+morf
+revonrut
+taht
+fI
+?os
+od
+eh
+naC
+.sisab
+sih
+stneserper
+ssenisub
+?yhw
+,ton
+.stpiecer
+latot
+CE45
+&
+45
+4
+wonk
+ot
+stnaw
+rehtaf
+s’hsakA
+eht
+dlos
+rehtaf
+s’hsakA
+)81(
+mih
+ot
+elbaliava
+snoitpo
+eht
+yb
+denwo
+talf
+laitnediser
+latipac
+fo
+tnemtsevni
+rof
+stnaw
+eH
+.adoraB
+ni
+mih
+yap
+ton
+deen
+eh taht
+os
+sniag
+sniag
+latipac
+eht
+tsevni
+ot
+tahW
+.xat
+sniag
+latipac
+yna
+eb
+ot
+redro
+ni
+shkal
+04
+`
+fo
+?elbaliava
+snoitpo
+eht
+era
+sniag
+latipac
+morf
+tpmexe
+.xat
+)1(94
+4
+noinipo
+eht fo
+si ahteeG
+)i(
+eht
+fo
+emos
+slles
+ahteeG
+)91(
+no
+sniag
+latipac
+taht
+ot
+detfig
+yrellewej
+dlog
+yrellewej
+fo
+elas
+eht
+ta
+stnerap
+reh
+yb
+reh
+morf
+tfig
+sa
+deviecer
+08
+`
+rof
+gniddew
+fo
+emit
+eb
+ot
+sah
+stnerap
+shkal
+eht
+gnikat
+yb
+detupmoc
+sa
+noitisiuqca
+fo
+tsoc
+?tcerroc
+ehs sI
+.liN
+©The Institute of Chartered AccountanPtsa gofe I n1d0ia
+F45
+eb
+ahteeG
+dluoW
+)ii(
+yna
+ot
+deltitne
+latipac
+no
+noitpmexe
+ehs
+fi detupmoc
+sniag
+sniag
+latipac
+eht
+stsevni
+a
+fo
+esahcrup
+ni
+?tnemtrapa
+laitnediser
+gnisahcrup
+syaled
+ehs
+fI
+)iii(
+laitnediser
+eht
+,raey
+txen
+ot
+tnemtrapa
+ni
+od
+ehs
+dluohs
+tahw
+eb
+ot elihwnaem
+eht
+noitpmexe
+rof
+elbigile
+?sniag
+latipac
+morf
+&
+A211
+4
+eht
+wonk
+ot
+stnaw
+hsakA
+detsil
+eht
+srefsnart
+hsakA
+)02(
+A111
+yb
+elbayap
+xat
+sniag
+latipac
+02
+`
+rof
+.dtL
+ZYX
+fo
+serahs
+elas
+fo noitcasnart
+eht
+no
+mih
+.raey
+siht
+enuJ
+ni
+shkal
+eh
+taht
+smrofni
+eH
+.serahs
+fo
+erew
+serahs
+esehT
+seitiruces
+diap
+sah
+eht
+ni
+mih
+yb
+desahcrup
+eht
+ta htob
+xat
+noitcasnart
+.shkal
+21
+` rof
+1202
+raey
+fo
+elas
+dna
+esahcrup
+fo
+emit
+detsil
+eht
+srefsnart
+osla
+eH
+.serahs
+eht
+8
+`
+rof
+.dtL
+RQP
+fo
+serahs
+.raey
+siht
+tsuguA
+ni
+shkal
+erew
+serahs
+esehT
+ni
+mih
+yb
+desahcrup
+5
+`
+rof
+4202
+rebmeceD
+.shkal
+©The Institute of Chartered AccountanPtsa gofe I n1d1ia
+)4(85
+5
+eht
+fo
+si
+rehtaf
+s’hsakA
+5
+`
+sniw
+rehtaf
+s’hsakA
+)12(
+fo
+tseretni
+taht
+noinipo
+dah
+eH .yrettol
+morf
+hkal
+morf
+elbitcuded
+si
+000,02
+`
+rof
+yenom
+deworrob
+sI
+.hkal
+5
+`
+fo
+emocni
+yrettol
+dna
+tekcit
+eht
+fo
+esahcrup
+BB511
+?tcerroc
+eh
+fo
+tseretni
+diap
+eh
+eht
+wonk
+ot
+stnaw
+osla
+eH
+hcus
+no
+000,02
+`
+.emocni
+yrettol
+no
+xat fo
+etar
+.sgniworrob
+etar
+elbacilppa
+eht
+si tahW
+?emocni
+hcus
+no
+&
+)i()2(65
+5
+taht
+noinipo
+eht
+fo
+si hsakA
+dnedivid
+snrae
+hsakA
+)22(
+75
+hkal
+51
+`
+fo
+dnedivid
+ten
+eht
+morf
+hkal
+02
+`
+fo
+emocni
+.elbaxat
+si
+sah
+eH .seinapmoc
+naidnI
+?tcerroc
+eh
+sI
+no
+hkal
+5
+`
+fo
+tseretni
+diap
+tsevni
+ot
+deworrob
+yenom
+hcus
+fo
+serahs
+ni
+.seinapmoc
+)x()2(65
+5
+taht
+noinipo
+eht
+fo
+si ahteeG
+1
+`
+fo mus
+a
+stfig
+hsakA
+)32(
+dna
+yenom
+fo
+mus
+fo tfig
+eht
+reh
+no
+ahteeG
+ot
+hkal
+elbidulcni
+ton
+si
+rac
+fo eulav
+.yadhtrib
+.emocni
+reh
+ni
+ot
+rac
+a
+stfig
+dnivrA
+)42(
+?tcerroc
+ehs
+sI
+.yadhtrib
+reh
+no
+ahteeG
+)x()2(65
+5
+eht
+taht
+noinipo
+eht
+fo si hsakA
+fo
+tfig
+hsac
+a
+sevig
+dnivrA
+)52(
+elbidulcni
+ton
+si
+detfig
+tnuoma
+no
+hsakA
+ot
+hkal
+1
+`
+sih
+si
+dnivrA
+ecnis
+emocni
+sih
+ni
+.ilawiD
+?tcerroc
+eh
+sI .evitaler
+©The Institute of Chartered AccountanPtsa gofe I n1d2ia
+CROSSWORD PUZZLE – I
+ACROSS
+3. ……….... taxes are allowable as deduction while computing income from house
+property, only if they are paid by the owner of the house property.
+5. This allowance (acronym) is granted to an employee by his employer towards
+rental payment for his residence.
+7. Value of benefit to be included in salary in respect of use of the movable
+asset, namely, ……….... would be nil.
+9. Deduction@30% under section 24(a) is allowable from ….……. (acronym)
+10. The ……….. value of the house is chargeable to tax under section 22.
+©The Institute of Chartered AccountanPtsa gofe I n1d3ia
+12. Benefit under section 10(5) in respect of …... (acronym) is available only if the
+employee opts out of the default tax regime.
+13. ………. allowance would be included in salary for valuation of perquisites, only
+if it forms part of pay for retirement benefits
+16. Where an individual has three properties for self-occupation, one of the
+properties would be ….. to be let out.
+17. …. pension is fully taxable in the hands of all employees.
+18. …. tax paid is allowable as deduction u/s 16, where an employees opt out of
+the default tax regime.
+19. This element of salary is chargeable u/s 17(2)
+20. In case Mr. A gifts his house to his minor child, Mr. A would continue to be
+the …… owner.
+DOWN
+1. ….…Rent is the higher of Municipal Value and Fair Rent but restricted to
+Standard Rent
+2. Employees would be eligible for …….. deduction u/s 16, irrespective of the
+regime under which they pay tax.
+4. …….. rent is allowable as deduction from actual rent, only if the conditions
+prescribed in Rule 4 are satisfied.
+6. While computing income from house property, deduction for ……... is
+allowable on accrual basis.
+8. ………… allowance which is granted to an employee who is blind would be
+exempt upto ` 3,200 p.m.
+11. ……….. received during the period of service is fully taxable, without any
+exemption u/s 10(10)
+14. Only Government employees are eligible for deduction u/s 16 in respect of
+this allowance, if they opt out of the default tax regime.
+15. Where rent is received for building and other services, the same is referred to
+as …………. rent.
+©The Institute of Chartered AccountanPtsa gofe I n1d4ia
+CROSSWORD PUZZLE – II
+ACROSS
+3. ……….. pension is taxable under the head “Income from Other
+Sources”.
+7. 40% of income derived from sale of ……… grown and manufactured by
+the seller in India would be treated as business income.
+©The Institute of Chartered AccountanPtsa gofe I n1d5ia
+8. ………. income is computed under section 44AD, 44ADA and 44AE.
+9. Section 50B deals with capital gains on ….…. sale of an undertaking.
+10. Expenditure in respect of ……. (acronym) is allowable as deduction in
+5 equal annual installments while computing business income.
+11. The rate of depreciation in respect of these assets is 25%.
+14. ………… income is always taxable under the head “Income from Other
+Sources”
+15. ………. (acronym) of inventory on the date of its conversion into a
+capital asset would be chargeable to tax as business income.
+17. Expenditure on, inter alia, …… research is allowable as deduction u/s
+35 while computing business income.
+18. Income from transfer of building held for 25 months would be …..
+(acronym).
+DOWN
+1. Sum of money received without consideration from a …………. would
+not be taxable under the head “Income from Other Sources”.
+2. Transfer includes maturity or …… of a zero coupon bond.
+4. ……… tax is not allowable as deduction while computing business
+income.
+5. ………… depreciation is allowable in respect of new plant and
+machinery installed during the year by a manufacturing concern while
+computing business income, only if it has opted out of the default tax
+regime.
+6. Where ……….. transactions carried on by an assessee are of such a
+nature to constitute a business, the business shall be deemed to be
+distinct and separate from any other business.
+8. ………….. expenses are disallowed u/s 37.
+9. Deduction u/s 35AD is available to these businesses, if they opt out of
+the default tax regime.
+12. ……….. or cessation of a trading liability is deemed as income u/s 41(1).
+©The Institute of Chartered AccountanPtsa gofe I n1d6ia
+13. Section 46A deals with capital gains on ….…. of shares or specified
+securities.
+16. Income from transfer of shares held for 9 months would be ….
+(acronym)
+Find out the answers to the Scenario and Crossword puzzle at the end
+of Module 1.
+©The Institute of Chartered AccountanPtsa gofe I n1d7ia

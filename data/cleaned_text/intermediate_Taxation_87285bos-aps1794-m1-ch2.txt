@@ -1,0 +1,1898 @@
+A
+CHAPTER 2
+RESIDENCE AND
+SCOPE OF TOTAL
+INCOME
+LEARNING OUTCOMES
+After studying this chapter, you would be able to-
+♦ appreciate the provisions for determining the residential
+status of different persons;
+♦ apply the relevant provisions to determine the residential
+status of different persons;
+♦ examine the scope of income of a person based on his
+residential status;
+♦ apply the relevant provisions to determine the total income
+of a person based on his residential status.
+©The Institute of Chartered Accountants of India
+2.2 INCOME TAX LAW
+CHAPTER OVERVIEW
+Residence and Scope of Total Income
+Residential Status Scope of Total Income
+[Section 6] [Section 5]
+Resident
+Individual/HUF Firm/LLP/ and Resident but Non-
+AOP/BOI/ ordinarily not ordinarily resident
+company resident resident
+etc.
+Resident Non-
+Deemed
+resident
+resident
+Income which
+Resident (Individual) Global
+is received/
+income is
+and
+deemed to be
+ordinarily Resident taxable in received/ Income
+resident India received/
+accrued or
+deemed
+arisen/
+to be
+deemed to
+received/
+Non-resident accrue or
+accrued
+Resident arise in India
+or arisen/
+but not
+deemed
+ordinarily
+to accrue
+resident
+or arise in
+India
+Income which
+accrues or
+arises outside
+India being
+derived from a
+business
+controlled in
+or profession
+set up in India
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 3
+1. RESIDENTIAL STATUS [SECTION 6]
+The incidence of tax on any assessee depends upon his residential status under
+the Act. For all purposes of income-tax, taxpayers (individuals and HUF) are
+classified into three broad categories on the basis of their residential status viz.
+(1) Resident and ordinarily resident
+(2) Resident but not ordinarily resident
+(3) Non-resident
+Taxpayers (other than individuals and HUF) are classified into two broad
+categories on the basis of their residential status viz.
+(1) Resident
+(2) Non-resident
+Resident and
+Resident
+ordinarily
+resident
+Deemed Resident but
+Individual/HUF
+resident not ordinarily
+(Individual) resident
+Non-resident
+Residential Status
+(Section 6)
+Resident
+Firm/AOP/Local
+Authority/Company etc.
+Non-resident
+The residential status of an assessee must be ascertained with reference to each
+previous year. A person who is resident and ordinarily resident in one year may
+become non-resident or resident but not ordinarily resident in another year or
+vice versa.
+©The Institute of Chartered Accountants of India
+2.4 INCOME TAX LAW
+The provisions for determining the residential status of assessees are:
+1.1 Residential Status of Individuals
+1. Residential status on the basis of number of days of stay in India -
+Under section 6(1), an individual is said to be resident in India in any
+previous year, if he satisfies any one of the following conditions:
+(i) He has been in India during the previous year for a total period of 182
+days or more, or
+(ii) He has been in India during the 4 years immediately preceding the
+previous year for a total period of 365 days or more and has been in
+India for at least 60 days in the relevant previous year.
+If the individual satisfies any one of the conditions mentioned above, he is a
+resident. If both the above conditions are not satisfied, the individual is a
+non-resident.
+• The term “stay in India” includes stay in the territorial waters
+of India (i.e. 12 nautical miles into the sea from the Indian
+coastline). Even the stay in a ship or boat moored in the
+territorial waters of India would be sufficient to make the individual resident
+in India.
+• It is not necessary that the period of stay must be continuous or active nor
+is it essential that the stay should be at the usual place of residence, business
+or employment of the individual.
+• For the purpose of counting the number of days stayed in India, both the date
+of departure as well as the date of arrival are considered to be in India.
+• The residence of an individual for income-tax purpose has nothing to do
+with citizenship, place of birth or domicile. An individual can, therefore, be
+resident in more countries for tax purposes than one even though he can have
+only one domicile.
+Exceptions:
+The following categories of individuals will be treated as resident in India
+only if the period of their stay during the relevant previous year amounts to
+182 days or more. In other words, even if such persons were in India for 60
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 5
+days or more (but less than 182 days) in the relevant previous year, they will
+not be treated as resident due to the reason that their stay in India was for
+365 days or more during the 4 immediately preceding years.
+(1) Indian citizen, who leaves India during the relevant previous year as a
+member of the crew of an Indian ship or for purposes of employment
+outside India, or
+(2) Indian citizen or person of Indian origin1 who, being outside India
+comes on a visit to India during the relevant previous year.
+However, such person having total income, other than the income
+from foreign sources [i.e., income which accrues or arises outside India
+(except income from a business controlled in or profession set up in
+India) and which is not deemed to accrue or arise in India], exceeding
+` 15 lakhs during the previous year will be treated as resident in India
+if -
+- the period of his stay during the relevant previous year amounts
+to 182 days or more, or
+- he has been in India during the 4 years immediately preceding
+the previous year for a total period of 365 days or more and has
+been in India for at least 120 days in the previous year.
+Stay in India for 120 days in the relevant P.Y. is not a
+standalone condition. This condition requires stay in India
+for 120 days in the relevant P.Y. + 365 days in the 4 years
+immediately preceding the P.Y.
+How to determine period of stay in India for an Indian citizen, being a
+crew member?
+In case of foreign bound ships where the destination of the voyage is
+outside India, there is uncertainty regarding the manner and the basis of
+determining the period of stay in India for an Indian citizen, being a crew
+member.
+1A person is said to be of Indian origin if he or either of his parents or either of his grandparents
+was born in undivided India.
+©The Institute of Chartered Accountants of India
+2.6 INCOME TAX LAW
+To remove this uncertainty, Explanation 2 to section 6(1) provides that in the
+case of an individual, being a citizen of India and a member of the crew of a
+foreign bound ship leaving India, the period or periods of stay in India shall,
+in respect of such voyage, be determined in the prescribed manner and
+subject to the prescribed conditions.
+Accordingly, the CBDT has, vide Notification No.70/2015 dated 17.8.2015,
+inserted Rule 126 in the Income-tax Rules, 1962 to compute the period of
+stay in such cases.
+According to Rule 126, for the purposes of section 6(1), in case of an
+individual, being a citizen of India and a member of the crew of a ship, the
+period or periods of stay in India shall, in respect of an eligible voyage, not
+include the following period:
+Period to be excluded
+Period commencing from Period ending on
+the date entered into the and the date entered into the
+Continuous Discharge Certificate Continuous Discharge Certificate
+in respect of joining the ship by in respect of signing off by that
+the said individual for the individual from the ship in
+eligible voyage respect of such voyage.
+Meaning of certain term
+Term Meaning
+Eligible voyage A voyage undertaken by a ship engaged in the carriage of
+passengers or freight in international traffic where –
+(i) for the voyage having originated from any port in
+India, has as its destination any port outside India; and
+(ii) for the voyage having originated from any port outside
+India, has as its destination any port in India.
+ILLUSTRATION 1
+Mr. Anand is an Indian citizen and a member of the crew of a Singapore
+bound Indian ship engaged in carriage of passengers in international traffic
+departing from Chennai port on 6th June, 2025. From the following details for
+the P.Y. 2025-26, determine the residential status of Mr. Anand for
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 7
+A.Y. 2026-27, assuming that his stay in India in the last 4 previous years
+(preceding P.Y. 2025-26) is 400 days:
+Particulars Date
+Date entered into the Continuous Discharge Certificate in 6th June, 2025
+respect of joining the ship by Mr. Anand
+Date entered into the Continuous Discharge Certificate in 9th December,
+respect of signing off the ship by Mr. Anand 2025
+SOLUTION
+In this case, since Mr. Anand is an Indian citizen and leaving India during
+P.Y. 2025-26 as a member of the crew of the Indian ship, he would be
+resident in India if he stayed in India for 182 days or more.
+The voyage is undertaken by an Indian ship engaged in the carriage of
+passengers in international traffic, originating from a port in India (i.e., the
+Chennai port) and having its destination at a port outside India (i.e., the
+Singapore port). Hence, the voyage is an eligible voyage for the purposes of
+section 6(1).
+Therefore, the period commencing from 6th June, 2025 and ending on
+9th December, 2025, being the dates entered into the Continuous Discharge
+Certificate in respect of joining the ship and signing off from the ship by
+Mr. Anand, an Indian citizen who is a member of the crew of the ship, has to
+be excluded for computing the period of his stay in India. Accordingly, 187
+days [25+31+31+30+31+30+9] have to be excluded from the period of his
+stay in India. Consequently, Mr. Anand’s period of stay in India during the
+P.Y. 2025-26 would be 178 days [i.e., 365 days – 187 days]. Since his period
+of stay in India during the P.Y. 2025-26 is less than 182 days, he is a non-
+resident for A.Y. 2026-27.
+2. Deemed resident [Section 6(1A)] – An individual, being an Indian citizen,
+having total income, other than the income from foreign sources [i.e.,
+income which accrues or arises outside India (except income from a
+business controlled in or profession set up in India) and which is not
+deemed to accrue or arise in India], exceeding ` 15 lakhs during the
+previous year would be deemed to be resident in India in that previous year,
+©The Institute of Chartered Accountants of India
+2.8 INCOME TAX LAW
+if he is not liable to tax in any other country or territory by reason of his
+domicile or residence or any other criteria of similar nature.
+However, this provision will not apply in case of an individual who is a
+resident of India in the previous year as per section 6(1).
+Meaning of “liable to tax” – Liable to tax, in relation to a person and with
+reference to a country, means that there is an income-tax liability on such
+person under the law of that country for the time being in force. It also
+includes a person who has subsequently been exempted from such liability
+under the law of that country.
+• Only Indian citizen can be deemed resident. An individual who is not
+an Indian citizen but a person of Indian Origin cannot be deemed
+resident u/s 6(1A).
+• Stay in India is not necessary for being a deemed resident u/s 6(1A).
+Resident and ordinarily resident/Resident but not ordinarily resident
+Only individuals and HUF can be “resident but not ordinarily resident” in India. All
+other classes of assessees can be either a resident or non-resident. A not-
+ordinarily resident person is one who satisfies any one of the conditions specified
+u/s 6(6).
+(i) If such individual has been non-resident in India in any 9 out of the 10
+previous years preceding the relevant previous year, or
+(ii) If such individual has, during the 7 previous years preceding the relevant
+previous year, been in India for a period of 729 days or less, or
+(iii) If such individual is an Indian citizen or person of Indian origin (who, being
+outside India, comes on a visit to India in any previous year) having total
+income, other than the income from foreign sources [i.e., income which
+accrues or arises outside India (other than income derived from a business
+controlled in or profession set up in India) and which is not deemed to accrue
+or arise in India], exceeding ` 15 lakhs during the previous year, who has
+been in India for 120 days or more but less than 182 days during that
+previous year, or
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 9
+(iv) If such individual is an Indian citizen who is deemed to be resident in India
+under section 6(1A).
+A deemed resident u/s 6(1A) is always RNOR.
+ILLUSTRATION 2
+Brett Lee, an Australian cricket player visits India for 100 days in every financial
+year. This has been his practice for the past 10 financial years.
+(a) Find out his residential status for the assessment year 2026-27.
+(b) Would your answer change if the above facts relate to Srinath, an Indian
+citizen who resides in Australia and represents the Australian cricket team?
+(c) What would be your answer if Srinath had visited India for 120 days instead
+of 100 days every year, including P.Y.2025-26?
+SOLUTION
+(a) Determination of Residential Status of Mr. Brett Lee for the A.Y. 2026-27:-
+Period of stay during previous year 2025-26 = 100 days
+Calculation of period of stay during 4 preceding PYs (100 x 4 = 400 days)
+2024-25 100 days
+2023-24 100 days
+2022-23 100 days
+2021-22 100 days
+Total 400 days
+Mr. Brett Lee has been in India for a period more than 60 days during
+previous year 2025-26 and for a period of more than 365 days during the 4
+immediately preceding previous years. Therefore, since he satisfies one of
+the basic conditions under section 6(1), he is a resident for the A.Y. 2026-27.
+©The Institute of Chartered Accountants of India
+2.10 INCOME TAX LAW
+Computation of period of stay during 7 preceding previous years = 100 x 7
+= 700 days
+2024-25 100 days
+2023-24 100 days
+2022-23 100 days
+2021-22 100 days
+2020-21 100 days
+2019-20 100 days
+2018-19 100 days
+Total 700 days
+Since his period of stay in India during the past 7 previous years is less than
+730 days, he is a not-ordinarily resident during the A.Y. 2026-27 (See Note
+below).
+Therefore, Mr. Brett Lee is a resident but not ordinarily resident during the
+previous year 2025-26 relevant to the assessment year 2026-27.
+Note: An individual, not being an Indian citizen, would be not-ordinarily
+resident person if he satisfies any one of the conditions specified under section
+6(6), i.e.,
+(i) If such individual has been non-resident in India in any 9 out of the 10
+previous years preceding the relevant previous year, or
+(ii) If such individual has during the 7 previous years preceding the relevant
+previous year been in India for a period of 729 days or less.
+In this case, since Mr. Brett Lee satisfies condition (ii), he is a not-ordinarily
+resident for the A.Y. 2026-27.
+(b) If the above facts relate to Mr. Srinath, an Indian citizen, who residing in
+Australia, comes on a visit to India, he would be treated as non-resident in
+India, irrespective of his total income (excluding income from foreign
+sources), since his stay in India in the current financial year is, in any case,
+less than 120 days.
+(c) In this case, if Srinath’s total income (excluding income from foreign
+sources) exceeds ` 15 lakh, he would be treated as resident but not
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 11
+ordinarily resident in India for P.Y.2025-26, since his stay in India is 120 days
+in the P.Y.2025-26 and 480 days (i.e., 120 days x 4 years) in the immediately
+four preceding previous years.
+If his total income (excluding income from foreign sources) does not exceed
+` 15 lakh, he would be treated as non-resident in India for the P.Y.2025-26,
+since his stay in India is less than 182 days in the P.Y.2025-26.
+ILLUSTRATION 3
+Mr. B, a Canadian citizen, comes to India for the first time during the P.Y. 2021-22.
+During the financial years 2021-22 2022-23, 2023-24, 2024-25 and 2025-26, he
+was in India for 55 days, 60 days, 90 days, 150 days and 70 days, respectively.
+Determine his residential status for the A.Y. 2026-27.
+SOLUTION
+During the P.Y. 2025-26, Mr. B was in India for 70 days and during the 4 years
+preceding the P.Y. 2025-26, he was in India for 355 days (i.e. 55+ 60+ 90+ 150
+days).
+Thus, he does not satisfy the basic condition under section 6(1). Therefore, he is a
+non-resident for the P.Y. 2025-26.
+1.2 Residential status of HUF
+Resident: A HUF would be resident in India if the control and management of its
+affairs is situated wholly or partly in India.
+Non-resident: If the control and management of the affairs is situated wholly
+outside India, it would become a non-resident.
+Meaning of the term “control and management”
+• The expression ‘control and management’ referred to under section 6 refers
+to the central control and management and not to the carrying on of day-
+to-day business by servants, employees or agents.
+• Control and management means de facto control and management and not
+merely having the right to control or manage.
+©The Institute of Chartered Accountants of India
+2.12 INCOME TAX LAW
+• The business may be done from outside India and yet its control and
+management may be wholly within India. Therefore, control and
+management of a business is said to be situated at a place where the head
+and brain of the adventure is situated. Merely because the family has a
+house in India, where some of the members reside in the previous year,
+does not constitute that place as the seat of control and management of the
+affairs of the HUF unless important decisions concerning the affairs of the
+HUF are taken at that place.
+• The place of control may be different from the usual place of running the
+business and sometimes even the registered office of the assessee. This is
+because the control and management of a business need not necessarily be
+done from the place of business or from the registered office of the
+assessee.
+• But control and management do imply the functioning of the controlling
+and directing power at a particular place with some degree of permanence.
+Resident and ordinarily resident/ Resident but not ordinarily resident
+If Karta of resident HUF satisfies both the following additional conditions (as
+applicable in case of individual) then, resident HUF will be resident and ordinarily
+resident, otherwise it will be resident but not ordinarily resident.
+• Karta of resident HUF should be resident in at least 2 previous years out of
+10 previous years immediately preceding relevant previous year.
+• Stay of Karta during 7 previous years immediately preceding relevant
+previous year should be 730 days or more.
+ILLUSTRATION 4
+The business of a HUF is transacted from Australia and all the policy decisions are
+taken there. Mr. E, the Karta of the HUF, who was born in Kolkata, visits India during
+the P.Y. 2025-26 after 15 years. He comes to India on 1.4.2025 and leaves for Australia
+on 1.12.2025. Determine the residential status of Mr. E and the HUF for A.Y. 2026-27.
+SOLUTION
+(a) During the P.Y. 2025-26, Mr. E has stayed in India for 245 days (i.e.
+30+31+30+31+31+30+31+30+1 days). Therefore, he is a resident. However,
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 13
+since he has come to India after 15 years, he does not satisfy the condition
+for being ordinarily resident.
+Therefore, the residential status of Mr. E for the P.Y. 2025-26 is resident but
+not ordinarily resident.
+(b) Since the business of the HUF is transacted from Australia and policy
+decisions are taken there, it is assumed that the control and management is
+in Australia i.e., the control and management is wholly outside India.
+Therefore, the HUF is a non-resident for the P.Y. 2025-26.
+Note – If the control and management is in India, even partially, then, the
+HUF would be resident in India. In such a case, the residential status of HUF
+would be resident but not ordinarily resident, since the Karta’s stay in India is
+for less than 730 days in the 7 previous years immediately preceding the
+relevant previous year.
+Residential Status of a HUF
+Is the control and management
+of its affairs situated wholly or
+partly in India?
+YES NO
+HUF is
+Is Karta resident in India atleast in any 2 PYs out of 10
+Non-
+PYs preceding the relevant PY?
+resident
+(+)
+Is his stay in India for 730 days or more during the 7
+PYs preceding the relevant PY?
+YES NO
+HUF is ROR HUF is RNOR
+©The Institute of Chartered Accountants of India
+2.14 INCOME TAX LAW
+1.3 Residential status of firms, AoPs and BoIs
+Resident: A firm, AoP and BoI would be resident in India if the control and
+management of its affairs is situated wholly or partly in India.
+Non-resident: Where the control and management of the affairs is situated
+wholly outside India, the firm, AoP and BoI would become a non-resident.
+The residential status of the partners/ members is immaterial while
+determining the residential status of a Firm/AOP/BOI.
+1.4 Residential status of companies
+A company would be resident in India in any previous year, if-
+(i) it is an Indian company; or
+(ii) its place of effective management, in that year, is in India.
+“Place of effective management” to mean a place where key management and
+commercial decisions that are necessary for the conduct of the business of an entity
+as a whole are, in substance made [Explanation to section 6(3)].
+Determination of residential status of a company
+Whether POEM of the The company is a
+Is the company an No No
+company is in India in non-resident for
+Indian company?
+the relevant P.Y.? the relevant P.Y.
+Yes
+Yes
+The company is a
+resident in India for the
+relevant P.Y.
+Note – The guidelines issued by CBDT for determination of POEM of a foreign
+company and transition mechanism for a company which is incorporated outside
+India, which has not been assessed to tax in India earlier and has become resident
+in India for the first time due to application of POEM, has been provided in Chapter
+XII-BC. The same will be dealt with at the Final level.
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 15
+1.5 Residential status of local authorities and artificial
+juridical persons
+Resident: Local authorities and artificial juridical persons would be resident in
+India if the control and management of its affairs is situated wholly or partly in
+India.
+Non-resident: Where the control and management of the affairs is situated
+wholly outside India, they would become non-residents.
+2. SCOPE OF TOTAL INCOME
+Section 5 provides the scope of total income in terms of the residential status of
+the assessee because the incidence of tax on any person depends upon his
+residential status in India. The scope of total income of an assessee depends upon
+the following three important considerations:
+(i) the residential status of the assessee;
+(ii) the place of accrual or receipt of income, whether actual or deemed; and
+(iii) the point of time at which the income had accrued to or was received by or
+on behalf of the assessee.
+The ambit of total income of the three classes of assessees would be as follows:
+(1) Resident and ordinarily resident (ROR)
+The total income of an ROR would, under section 5(1), consist of:
+(i) income received or deemed to be received in India during the previous year;
+(ii) income which accrues or arises or is deemed to accrue or arise in India
+during the previous year; and
+(iii) income which accrues or arises outside India even if it is not received or
+brought into India during the previous year.
+In simpler terms, an ROR has to pay tax on the total income accrued or deemed
+to accrue, received or deemed to be received in or outside India during the
+relevant previous year.
+©The Institute of Chartered Accountants of India
+2.16 INCOME TAX LAW
+(2) Resident but not ordinarily resident (RNOR)
+Under section 5(1), the total income of an RNOR would consist of –
+(i) income received or deemed to be received in India during the previous year;
+(ii) income which accrues or arises or is deemed to accrue or arise in India
+during the previous year; and
+(iii) income derived from a business controlled in or profession set up in India,
+even though it accrues or arises outside India.
+Note – All other income accruing or arising outside India which is not received or
+deemed to be received or deemed to accrue or arise in India would not be included
+in his total income.
+(3) Non-resident
+A non-resident’s total income under section 5(2) includes:
+(i) income received or deemed to be received in India in the previous year; and
+(ii) income which accrues or arises or is deemed to accrue or arise in India
+during the previous year.
+Note: All assessees, whether resident or not, are chargeable to tax in respect of
+their income accrued, arisen, received or deemed to accrue, arise or to be
+received in India whereas a resident alone (resident and ordinarily resident in the
+case of individuals and HUF) is chargeable to tax in respect of income which
+accrues or arises outside India.
+Clarification regarding liability to income-tax in India of a non-resident
+seafarer receiving remuneration in NRE (Non-Resident External) account
+maintained with an Indian Bank [Circular No.13/2017, dated 11.04.2017 and
+Circular No.17/2017, dated 26.04.2017]
+Income by way of salary, received by non-resident seafarers, for services rendered
+outside India on a foreign going ship (with Indian flag or foreign flag) and
+received into the NRE bank account maintained with an Indian bank shall not be
+included in the total income.
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 17
+Residential Status and Scope of Total Income: Whether the following incomes
+are to be included in Total Income?
+Scope of total Resident and Resident but not Non-Resident
+Income Ordinarily Ordinarily
+Resident (ROR) Resident
+(RNOR)
+Income received Yes Yes Yes
+or deemed to be
+received in India
+during the
+previous year
+Income accruing Yes Yes Yes
+or arising or
+deeming to
+accrue or arise in
+India during the
+previous year
+Income accruing Yes, even if such Yes, but only if No
+or arising outside income is not such income is
+India during the received or derived from a
+previous year brought into India business controlled
+during the in or profession set
+previous year up in India;
+Otherwise, No.
+ILLUSTRATION 5
+From the following particulars of income furnished by Mr. Anirudh pertaining to the
+year ended 31.3.2026, compute the total income for the A.Y. 2026-27, if he is:
+(i) Resident and ordinary resident;
+(ii) Resident but not ordinarily resident;
+(iii) Non-resident
+Particulars `
+(a) Short term capital gains on sale of shares of an Indian Company, 15,000
+received in Germany
+©The Institute of Chartered Accountants of India
+2.18 INCOME TAX LAW
+(b) Dividend from a Japanese Company, received in Japan 10,000
+(c) Rent from property in London deposited in a bank in London, later 75,000
+on remitted to India through approved banking channels
+(d) Dividend from RP Ltd., an Indian Company 6,000
+(e) Agricultural income from land in Gujarat 25,000
+SOLUTION
+Computation of total income of Mr. Anirudh for the A.Y. 2026-27
+Resident Resident Non-
+Particulars & but not Resident
+ordinarily ordinarily
+resident resident
+` ` `
+1) Short term capital gains on sale of 15,000 15,000 15,000
+shares of an Indian company, received
+in Germany
+2) Dividend from a Japanese company, 10,000 - -
+received in Japan
+3) Rent from property in London 52,500 - -
+deposited in a bank in London [See
+Note (i) below]
+4) Dividend from RP Ltd., an Indian 6,000 6,000 6,000
+Company
+5) Agricultural income from land in
+Gujarat [See Note (ii) below] - - -
+Total Income 83,500 21,000 21,000
+Notes:
+(i) It has been assumed that the rental income is the gross annual value of the
+property. Therefore, deduction @30% under section 24, has been provided
+and the net income so computed is taken into account for determining the
+total income of a resident and ordinarily resident.
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2.19
+`
+Rent received (assumed as gross annual value) 75,000
+Less: Deduction under section 24 (30% of ` 75,000) 22,500
+Income from house property 52,500
+(ii) Agricultural income is exempt under section 10(1).
+2.1 Meaning of “Income received or deemed to be
+received”
+All assessees are liable to tax in respect of the income received or deemed to be
+received by them in India during the previous year irrespective of -
+(i) their residential status, and
+(ii) the place of its accrual.
+Income is to be included in the total income of the assessee immediately on its
+actual or deemed receipt. The receipt of income refers to only the first occasion
+when the recipient gets the money under his control. Therefore, when once an
+amount is received as income, remittance or transmission of that amount from
+one place or person to another does not constitute receipt of income in the
+hands of the subsequent recipient or at the place of subsequent receipt.
+Income deemed to be received in India
+[Section 7]
+Contribution by the
+Contribution in excess of 12% Amount transferred from
+Central Government or
+of salary to Recognised unrecognised provident
+any other employer in the
+provident fund or interest fund to recognised
+P.Y. under a pension
+credited in excess of 9.5% p.a provident fund (being the
+scheme referred u/s
+(Annual accretion to the credit employer's contribution
+80CCD
+of RPF) and interest thereon)
+©The Institute of Chartered Accountants of India
+2.20 INCOME TAX LAW
+2.2 Meaning of Income ‘accruing’ and ‘due’
+Accrue refers to the right to receive income, whereas due refers to the right to
+enforce payment of the same. In other words, when the right to receive income
+becomes vested in the assessee, it is said to accrue or arise. For e.g. salary for
+work done in December will accrue throughout the month, day to day, but will
+become due on the salary bill being passed on 31st December or 1st January.
+Similarly, on Government securities, interest payable on specified dates arise
+during the period of holding, day to day, but will become due for payment on the
+specified dates.
+Example : Interest on Government securities is usually payable on specified dates, say
+on 1st January and 1st July. In all such cases, the interest would be said to accrue from
+1st July to 31st December and on 1st January, it will fall due for payment.
+It must be noted that income which has been taxed on accrual basis cannot be
+assessed again on receipt basis, as it will amount to double taxation.
+With a view to removing difficulties and clarifying doubts in the taxation of
+income, Explanation 1 to section 5 specifically provides that an item of income
+accruing or arising outside India shall not be deemed to be received in India
+merely because it is taken into account in a balance sheet prepared in India.
+Further, Explanation 2 to section 5 makes it clear that once an item of income is
+included in the assessee’s total income and subjected to tax on the ground of its
+accrual/deemed accrual, it cannot again be included in the person’s total income
+and subjected to tax either in the same or in a subsequent year on the ground of
+its receipt - whether actual or deemed.
+2.3 Income deemed to accrue or arise in India [Section 9]
+Certain types of income are deemed to accrue or arise in India even though they
+may actually accrue or arise outside India.
+©The Institute of Chartered Accountants of India
+])1(9
+noitceS[
+aidnI
+ni
+esira ro
+eurcca
+ot
+demeed
+emocnI
+lacinhcet
+rof
+seeF
+fi
+,ytlayoR
+fi
+,tseretnI
+g ,a n i i d si n ra I e e d m is o tu cn o I
+elbayap
+y fi b ,secivres
+yb
+elbayap
+yb
+elbayap
+diap
+dnediviD
+elbayap
+yralaS
+d
+e se
+n
+c ra iv
+e r e
+y s
+r r a o la f
+S
+ro
+e g m n
+o iu c r n c I ca
+fo
+mus yna gnieb
+naidnI
+na
+yb
+eht
+yb
+ni
+deredner
+edistuo
+gnisira
+diap yenom
+ynapmoC
+tnemnrevoG
+aidnI
+yltcerid
+,aidnI
+aidnI
+edistuo
+naidnI
+ot
+tuohtiw
+yltceridni
+ro
+y n
+b a i , d n n o I i t t a n r e e d d i i s s e n r o a c
+ni
+tned
+a is id e n r I nosreP
+tnemnrevoG
+t n n e o d n i s A er
+r o s f e
+c n i e v
+z re it s iC
+ro
+h m g
+o u r o f rht
+deredner
+-non a ot
+aidnI
+edistuo
+-non etaroproc
+si yenom
+fI
+ro tnediser
+snoitpecxE
+dna deworrob
+ynapmoc
+ngierof
+eht rof
+desu
+ssenisuB
+ynA
+,RONR a ot ro
+fo esoprup
+ni noitcennoC
+etagergga
+erehw
+deworrob
+yenom
+eht
+fI
+ro ssenisub
+aidnI
+> mus hcus fo
+lacinhcet
+ro desu
+dna
+noisseforp
+000,05`
+ytlayor
+ro secivres
+ni no
+deirrac
+rof
+desilitu
+era secivres
+aidnI
+ssenisub
+fo esoprup
+eht
+no
+deirrac
+noisseforp
+ro
+ynA
+aidnI
+edistuo
+secivres
+lacinhcet
+fI
+tessa/ytreporp
+secivres
+ytlayor
+ro
+fo
+ecruos
+ro
+eht
+rof desilitu
+era
+aidnI
+ni
+emocni
+deworrob
+yenom
+eht
+fI
+fo esoprup
+lacinhcet
+ro desu
+dna
+ro ssenisub
+ytlayor
+ro secivres
+deirrac
+noisseforp
+rof
+desilitu
+era secivres
+ro
+aidnI
+ni
+no
+fo
+refsnart
+morf
+emocni
+gnikam
+emocni
+gnikam
+tessa
+latipac
+edistuo
+ecruos
+yna
+ni
+ecruos
+yna
+morf
+ni
+detautis
+aidnI
+aidnI
+aidnI
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 21
+©The Institute of Chartered Accountants of India
+2.22 INCOME TAX LAW
+The categories of income which are deemed to accrue or arise in India are:
+(1) Any income accruing or arising to an assessee in any place outside
+India whether directly or indirectly
+- through or from any business connection in India,
+- through or from any property in India,
+- through or from any asset or source of income in India or
+- through the transfer of a capital asset situated in India
+would be deemed to accrue or arise in India. [Section 9(1)(i)]
+In the case of a non-resident, the following shall not, however, be deemed to
+accrue or arise in India [Explanation 1 to section 9(1)(i)]:
+(i) In the case of a business, in respect of which all the operations are not
+carried out in India [Explanation 1(a) to section 9(1)(i)]: In the case of a
+business of which all the operations are not carried out in India, the income
+of the business deemed to accrue or arise in India shall be only such part of
+income as is reasonably attributable to the operations carried out in India.
+Therefore, it follows that such part of income which cannot be reasonably
+attributed to the operations in India, is not deemed to accrue or arise in
+India.
+(ii) Purchase of goods in India for export [Explanation 1(b) to section
+9(1)(i)]: In the case of a non-resident, no income shall be deemed to accrue
+or arise in India to him through or from operations which are confined to
+the purchase of goods in India for the purpose of export.
+(iii) Collection of news and views in India for transmission out of India
+[Explanation 1(c) to section 9(1)(i)]: In the case of a non-resident, being a
+person engaged in the business of running a news agency or of publishing
+newspapers, magazines or journals, no income shall be deemed to accrue or
+arise in India to him through or from activities which are confined to the
+collection of news and views in India for transmission out of India.
+(iv) Shooting of cinematograph films in India [Explanation 1(d) to section
+9(1)(i)]: In the case of a non-resident, no income shall be deemed to accrue
+or arise in India through or from operations which are confined to the
+shooting of any cinematograph film in India, if such non-resident is :
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 23
+(a) an individual, who is not a citizen of India or
+(b) a firm which does not have any partner who is a citizen of India or
+who is resident in India; or
+(c) a company which does not have any shareholder who is a citizen of
+India or who is resident in India.
+(v) Activities confined to display of rough diamonds in SNZs [Explanation
+1(e) to section 9(1)(i)]: In the case of a foreign company engaged in the
+business of mining of diamonds, no income shall be deemed to accrue or
+arise in India to it through or from the activities which are confined to
+display of uncut and unassorted diamonds in any special zone notified by
+the Central Government in the Official Gazette in this behalf.
+Income from property, asset or source of income in India
+Any income which arises from any property (movable, immovable, tangible and
+intangible property) would be deemed to accrue or arise in India.
+Examples:
+1. Hire charges or rent paid outside India for the use of the machinery or
+buildings situated in India,
+2. Deposits with an Indian company for which interest is received outside India etc.
+3. Mr. X, resident in New York, USA, has a house property situated in India which
+has been given on rent by him. Rent receivable/ received by Mr. X would be
+taxable in India whether such rent is received by him in India or outside India
+as the house property is situated in India.
+Income through transfer of a capital asset situated in India
+Capital gains arising through the transfer of a capital asset situated in India would
+be deemed to accrue or arise in India in all cases irrespective of the fact whether
+(i) the capital asset is movable or immovable, tangible or intangible;
+(ii) the place of registration of the document of transfer etc., is in India or
+outside; and
+(iii) the place of payment of the consideration for the transfer is within India or
+outside.
+©The Institute of Chartered Accountants of India
+2.24 INCOME TAX LAW
+(2) Income from salaries earned in India [Section 9(1)(ii)]
+Income, which falls under the head “Salaries”, is deemed to accrue or arise in
+India, if it is earned in India. Salary payable for service rendered in India would be
+treated as earned in India.
+Further, any income under the head “Salaries” payable for rest period or leave
+period which is preceded and succeeded by services rendered in India, and forms
+part of the service contract of employment, shall be regarded as income earned in
+India.
+(3) Income from salaries payable by the Government for services rendered
+outside India [Section 9(1)(iii)]
+Income from ‘Salaries’ which is payable by the Government to a citizen of India
+for services rendered outside India would be deemed to accrue or arise in India.
+The following conditions have to be satisfied to treat such income as deemed to
+accrue or arise in India:
+• Income should be chargeable under the head 'Salaries’;
+• The payer should be Government of India;
+• The recipient should be an Indian citizen, whether resident or non-resident
+in India;
+• The services should be rendered outside India.
+However, allowances and perquisites paid or allowed outside India by the
+Government to an Indian citizen for services rendered outside India is exempt, by
+virtue of section 10(7).
+Exemption under section 10(7) would be available to an assessee
+irrespective of the regime under which he pays tax.
+ILLUSTRATION 6
+Mr. David, an Indian citizen aged 40 years, a Government employee serving in the
+Ministry of External Affairs, left India for the first time on 31.03.2025 due to his
+transfer to High Commission of Canada. He did not visit India any time during the
+P.Y. 2025-26. He has received the following income for the F.Y. 2025-26:
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 25
+S. No. Particulars `
+(i) Salary (Computed) 5,00,000
+(ii) Foreign Allowance [not included in (i) above] 4,00,000
+(iii) Interest on fixed deposit from bank in India 1,00,000
+(iv) Income from agriculture in Nepal 2,00,000
+(v) Income from house property in Nepal 2,50,000
+Compute his Gross Total Income for A.Y. 2026-27.
+SOLUTION
+As per section 6(1), Mr. David is a non-resident for the A.Y. 2026-27, since he was
+not present in India at any time during the P.Y. 2025-26.
+As per section 5(2), a non-resident is chargeable to tax in India only in respect of
+following incomes:
+(i) Income received or deemed to be received in India; and
+(ii) Income accruing or arising or deemed to accrue or arise in India.
+In view of the above provisions, income from agriculture in Nepal and income
+from house property in Nepal would not be chargeable to tax in the hands of
+David, assuming that the same were received in Nepal. Income from ‘Salaries’
+payable by the Government to a citizen of India for services rendered outside
+India is deemed to accrue or arise in India as per section 9(1)(iii). Hence, such
+income is taxable in the hands of Mr. David, even though he is a non-resident.
+However, allowances or perquisites paid or allowed as such outside India by the
+Government to a citizen of India for rendering service outside India is exempt
+under section 10(7). Hence, foreign allowance of ` 4,00,000 is exempt under
+section 10(7) in the hands of Mr. David.
+Gross Total Income of Mr. David for A.Y. 2026-27
+Particulars
+`
+Salaries (computed) 5,00,000
+Income from other sources (Interest on fixed deposit in India) 1,00,000
+Gross Total Income 6,00,000
+©The Institute of Chartered Accountants of India
+2.26 INCOME TAX LAW
+(4) Dividend paid by an Indian company outside India [Section 9(1)(iv)]
+Dividends paid by an Indian company outside India is deemed to accrue or arise
+in India and would be taxable in the hands of shareholders.
+(5) Interest [Section 9(1)(v)]
+Under section 9(1)(v), an interest is deemed to accrue or arise in India if it is
+payable by -
+(i) the Government;
+(ii) a person who is resident in India;
+Exception: Where it is payable in respect of any debt incurred or money
+borrowed and used for the purposes of a business or profession carried on
+by him outside India or for the purposes of making or earning any income
+from any source outside India, it will not be deemed to accrue or arise in
+India.
+(iii) a person who is a non-resident, when it is payable in respect of any debt
+incurred or moneys borrowed and used for the purpose of a business or
+profession carried on in India by him.
+Exception: Interest on moneys borrowed by the non-resident for any
+purpose in India other than a business or profession, will not be deemed to
+accrue or arise in India.
+Example : If a non-resident ‘A’ borrows money from a non-resident ‘B’ and
+invests the same in shares of an Indian company, interest payable by ‘A’ to ‘B’
+will not be deemed to accrue or arise in India.
+(6) Royalty [Section 9(1)(vi)]
+Royalty will be deemed to accrue or arise in India when it is payable by -
+(i) the Government;
+(ii) a person who is a resident in India
+Exception: where it is payable in respect for the transfer of any right or the
+use of any property or information used or for the utilization of services for
+the purposes of a business or profession carried on by such person outside
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 27
+India or for the purposes of making or earning any income from any source
+outside India; or
+(iii) a person who is a non-resident, only when the royalty is payable in respect
+of any right, property or information used or services utilised for purposes
+of a business or profession carried on in India or for the purposes of making
+or earning any income from any source in India.
+Important points:
+(1) Lumpsum royalty not deemed to accrue arise in India: Lumpsum royalty
+payments made by a resident for the transfer of all or any rights (including
+the granting of a licence) in respect of computer software supplied by a
+non-resident manufacturer along with computer hardware under any
+scheme approved by the Government under the Policy on Computer
+Software Export, Software Development and Training, 1986 shall not be
+deemed to accrue or arise in India.
+(2) Meaning of Royalty: The term ‘royalty’ means consideration (including any
+lumpsum consideration but excluding any consideration which would be the
+income of the recipient chargeable under the head ‘Capital gains’) for:
+(i) the transfer of all or any rights (including the granting of licence) in
+respect of a patent, invention, model, design, secret formula or
+process or trade mark or similar property;
+(ii) the imparting of any information concerning the working of, or the
+use of, a patent, invention, model, design, secret formula or process or
+trade mark or similar property;
+(iii) the use of any patent, invention, model, design, secret formula or
+process or trade mark or similar property;
+(iv) the imparting of any information concerning technical, industrial,
+commercial or scientific knowledge, experience or skill;
+(v) the use or right to use any industrial, commercial or scientific
+equipment2;
+2but not including the amounts referred to in section 44BB containing presumptive tax provisions
+relating to non-resident engaged in the business of exploration, etc., of mineral oils, which will be
+dealt with at the final level.
+©The Institute of Chartered Accountants of India
+2.28 INCOME TAX LAW
+(vi) the transfer of all or any rights (including the granting of licence) in
+respect of any copyright, literary, artistic or scientific work including
+films or video tapes for use in connection with television or tapes for
+use in connection with radio broadcasting.
+Note: Consideration for sale, distribution or exhibition of
+cinematographic films is covered within the scope of royalty.
+(vii) the rendering of any service in connection with the activities listed
+above.
+The definition of ‘royalty’ for this purpose is wide enough to cover both
+industrial royalties as well as copyright royalties. The definition specially
+excludes income which should be chargeable to tax under the head ‘capital
+gains’.
+(3) Consideration for use or right to use of computer software is royalty
+within the meaning of section 9(1)(vi)
+The consideration for use or right to use of computer software is royalty by
+clarifying that, transfer of all or any rights in respect of any right, property
+or information includes and has always included transfer of all or any right
+for use or right to use a computer software (including granting of a licence)
+irrespective of the medium through which such right is transferred.
+(4) Consideration in respect of any right, property or information – Is it
+royalty?
+Royalty includes and has always included consideration in respect of any
+right, property or information, whether or not,
+(a) the possession or control of such right, property or information is with the
+payer;
+(b) such right, property or information is used directly by the payer;
+(c) the location of such right, property or information is in India.
+(5) Meaning of Process: The term “process” includes and shall be deemed to
+have always included transmission by satellite (including up-linking,
+amplification, conversion for downlinking of any signal), cable, optic fibre or
+by any other similar technology, whether or not such process is secret.
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 29
+(7) Fees for technical services [Section 9(1)(vii)]
+Any fees for technical services will be deemed to accrue or arise in India if they
+are payable by -
+(i) the Government,
+(ii) a person who is resident in India
+Exception: Where the fees are payable in respect of technical services
+utilised in a business or profession carried on by such person outside India
+or for the purpose of making or earning any income from any source
+outside India.
+(iii) a person who is a non-resident, only where the fees are payable in respect
+of services utilised in a business or profession carried on by the non-
+resident in India or where such services are utilised for the purpose of
+making or earning any income from any source in India.
+Fees for technical services means any consideration (including any lumpsum
+consideration) for the rendering of any managerial, technical or consultancy
+services (including providing the services of technical or other personnel).
+However, it does not include consideration for any construction, assembly, mining
+or like project undertaken by the recipient or consideration which would be
+income of the recipient chargeable under the head ‘Salaries’.
+Income deemed to accrue or arise in India to a non-resident by way of
+interest, royalty and fees for technical services to be taxed irrespective of
+territorial nexus (Explanation to section 9)
+Income by way of interest, royalty or fees for technical services which is deemed
+to accrue or arise in India by virtue of clauses (v), (vi) and (vii) of section 9(1), shall
+be included in the total income of the non-resident, whether or not –
+(i) the non-resident has a residence or place of business or business
+connection in India; or
+(ii) the non-resident has rendered services in India.
+In effect, the income by way of fees for technical services, interest or royalty, from
+services utilized in India would be deemed to accrue or arise in India in case of a
+non-resident and be included in his total income, whether or not such services
+were rendered in India.
+©The Institute of Chartered Accountants of India
+2.30 INCOME TAX LAW
+ILLUSTRATION 7
+Miss Vivitha paid a sum of 5000 USD to Mr. Kulasekhara, a management consultant
+practising in Colombo, specializing in project financing. The payment was made in
+Colombo. Mr. Kulasekhara is a non-resident. The consultancy is related to a project
+in India with possible Ceylonese collaboration. Is this payment chargeable to tax in
+India in the hands of Mr. Kulasekhara, since the services were used in India?
+SOLUTION
+A non-resident is chargeable to tax in respect of income received outside India
+only if such income accrues or arises or is deemed to accrue or arise to him in
+India.
+The income deemed to accrue or arise in India under section 9 comprises, inter
+alia, income by way of fees for technical services, which includes any
+consideration for rendering of any managerial, technical or consultancy services.
+Therefore, payment to a management consultant relating to project financing is
+covered within the scope of “fees for technical services”.
+The Explanation below section 9(2) clarifies that income by way of, inter alia, fees
+for technical services, from services utilized in India would be deemed to accrue
+or arise in India in case of a non-resident and be included in his total income,
+whether or not such services were rendered in India or whether or not the non-
+resident has a residence or place of business or business connection in India.
+In the instant case, since the services were utilized in India, the payment received
+by Mr. Kulasekhara, a non-resident, in Colombo is chargeable to tax in his hands
+in India, as it is deemed to accrue or arise in India.
+(8) Any sum of money paid by a resident Indian to a non-corporate non-
+resident or foreign company or to a resident but not ordinarily resident
+in India [Section 9(1)(viii)]
+Income arising outside India, being any sum of money paid without consideration,
+by an Indian resident person to a non-corporate non-resident or foreign company
+or to a RNOR would be deemed to accrue or arise in India if the same is
+chargeable to tax under section 56(2)(x) i.e., if the aggregate of such sum received
+by a non-corporate non-resident or foreign company or a RNOR exceeds
+` 50,000.
+You may refer to Unit 5 of Chapter 3 where chargeability of any sum of money
+received is discussed in detail.
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 31
+This deeming provision applies to only sum of money paid outside India
+to a non-corporate non-resident or foreign company or to a RNOR, and
+not in respect of property, movable or immovable, transferred outside
+India without consideration or for inadequate consideration to a non-corporate
+non-resident or foreign company or a RNOR.
+ILLUSTRATION 8
+Compute the total income in the hands of an individual aged 35 years, being a
+resident and ordinarily resident, resident but not ordinarily resident, and non-
+resident for the A.Y. 2026-27, assuming that he has exercised the option of shifting
+out of the default tax regime provided under section 115BAC(1A)–
+Particulars Amount (`)
+Interest on UK Development Bonds, 50% of interest received in India 10,000
+Income from a business in Chennai (50% is received in India) 20,000
+Short term capital gains on sale of shares of an Indian company, 20,000
+received in London
+Dividend from British company received in London 5,000
+Long term capital gains on sale of plant at Germany, 50% of gains 40,000
+are received in India
+Income earned from business in Germany which is controlled in 70,000
+Delhi (` 40,000 is received in India)
+Profits from a business in Delhi but managed entirely from London 15,000
+Income from house property in London deposited in a Bank at 50,000
+London, brought to India (Computed)
+Interest on debentures in an Indian company, received in London 12,000
+Fees for technical services rendered in India but received in London 8,000
+Profits from a business in Mumbai, managed from London 26,000
+Income from property situated in Nepal received there (Computed) 16,000
+Past foreign untaxed income brought to India during the previous 5,000
+year
+Income from agricultural land in Nepal, received there and then 18,000
+brought to India
+©The Institute of Chartered Accountants of India
+2.32 INCOME TAX LAW
+Income from profession in Kenya which was set up in India, received 5,000
+there but spent in India
+Gift received on the occasion of his wedding 20,000
+Interest on savings bank deposit in State Bank of India 12,000
+Income from a business in Russia, controlled in Russia 20,000
+Dividend from Reliance Petroleum Limited, an Indian Company 5,000
+Agricultural income from a land in Rajasthan 15,000
+SOLUTION
+Computation of total income for the A.Y. 2026-27
+Resident Resident Non-
+and but not resident
+Particulars
+ordinarily ordinarily
+resident resident
+`
+` `
+Interest on UK Development Bonds, 50% of 10,000 5,000 5,000
+interest received in India
+Income from a business in Chennai (50% is 20,000 20,000 20,000
+received in India)
+Short term capital gains on sale of shares of 20,000 20,000 20,000
+an Indian company, received in London
+Dividend from British company received in 5,000 - -
+London
+Long term Capital gains on sale of plant at 40,000 20,000 20,000
+Germany, 50% of gains are received in India
+Income earned from business in Germany 70,000 70,000 40,000
+which is controlled in Delhi, out of which
+` 40,000 is received in India
+Profits from a business in Delhi but 15,000 15,000 15,000
+managed entirely from London
+Income from house property in London 50,000 - -
+deposited in a Bank at London, later on
+remitted to India
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 33
+Interest on debentures in an Indian 12,000 12,000 12,000
+company, received in London
+Fees for technical services rendered in India 8,000 8,000 8,000
+but received in London
+Profits from a business in Mumbai, 26,000 26,000 26,000
+managed from London
+Income from property situated in Nepal and 16,000 - -
+received there
+Past foreign untaxed income brought to - - -
+India during the previous year
+Income from agricultural land in Nepal, 18,000 - -
+received there and then brought to India
+Income from profession in Kenya which was 5,000 5,000 -
+set up in India, received there but spent in
+India
+Gift received on the occasion of his - - -
+wedding [not taxable]
+Interest on savings bank deposit in State 12,000 12,000 12,000
+Bank of India
+Income from a business in Russia, 20,000 - -
+controlled in Russia
+Dividend from Reliance Petroleum Limited, 5,000 5,000 5,000
+an Indian Company
+Agricultural income from a land in
+Rajasthan [Exempt under section 10(1)] - -
+Gross Total Income 3,52,000 2,18,000 1,83,000
+Less: Deduction under section 80TTA
+[Interest on savings bank account subject to
+a maximum of ` 10,000] 10,000 10,000 10,000
+Total Income 3,42,000 2,08,000 1,73,000
+©The Institute of Chartered Accountants of India
+ETALUTIPACER
+SU
+TEL
+laudividni
+na
+fo
+sutats
+laitnediseR
+)I(
+)6(
+)5(
+)4(
+)3(
+)2(
+)1(
+)A1(6
+)1(6
+)1(6
+)1(6
+)1(6
+noitceS
+demeeD
+OIP
+ro
+nezitic
+naidnI
+ro
+nezitic
+naidnI
+naidnI
+llA
+snoitidnoc
+niaM
+– tnediser
+aidnI
+edistuo
+gnidiser
+gnidiser
+OIP
+nezitic
+slaudividni
+nezitic
+naidnI
+eht
+gnirud
+aidnI
+gnitisiv
+aidnI
+edistuo
+gnivael
+naht
+rehtO[
+latot
+esohw
+gnivah
+dna
+.Y.P
+tnaveler
+aidnI
+gnitisiv
+ni aidnI
+dna
+)4(
+,)3(
+.lcxe(
+emocni
+emocnI
+.lcxe(
+emocni
+latot
+tnaveler
+eht
+gnirud
+.Y.P
+tnaveler
+])5(
+morf
+emocnI
+)secruos
+ngierof
+morf
+gnivah
+dna
+.Y.P
+rof
+)a(
+rehtiE[
+)secruos
+ngierof
+hkal
+51
+`>
+.lcxe(
+emocni
+latot
+tnemyolpme
+)b(
+ro
+ohw
+,hkal
+51
+`>
+morf
+emocnI
+sa
+ro
+eb
+dluohs
+ot
+elbail
+ton
+si
+)secruos
+ngierof
+fo
+rebmem
+rof
+deifsitas
+rehto
+yna
+ni
+xat
+hkal
+51
+`
+≤
+fo werc
+a gnieb
+yrtnuoc
+pihs
+naidnI
+]tnediser
+X
+√
+√
+√
+√
+.Y.P
+tnaveler
+eht
+ni
+syad
+281≥
+)a(
+tnaveler
+eht
+ni
+syad
+06
+≥
+)b(
+eht
+ni
+syad
+021
+≥
+)RO(
+4
+ni
+syad
+563
+≥
++
+.Y.P
+.Y.P
+tnaveler
+sYP
+gnidecerp
+yletaidemmi
++
+x
+x
+x
+yletaidemmi
+4
+ni
+syad
+563
+≥
+√
+sYP
+gnidecerp
+)6(6
+noitceS
+)6(6
+noitceS
+)6(6
+noitceS
+snoitidnoc
+lanoitiddA
+RONR
+tluafed
+yB
+fi
+,RONR
+tluafed
+yB
+.ROR
+,deifsitas
+era
+)ii(
+dna
+)i( htob
+fI
+7
+ni
+ni
+syad
+037
+≥
+)i(
+tnediser
+semoceb
+laudividni
+RONR
+esiwrehtO
+sYP
+gnidecerp
+yletaidemmi
+fo
+tnemllifluf
+eht
+ot
+eud
+)ii(
+ron
+)i(
+rehtien
+ro
+deifsitas
+era
+)ii(
+ro
+)i(
+rehtie
+fi
+,.e.i
+fo
+tuo
+sraey
+2
+≥ rof
+tnediseR
+)ii(
+noitidnoc
+dnoces
+deifidom
+.RONR
+,deifsitas
+era
+yletaidemmi
+01
+eht
+evoba
+sYP
+gnidecerp
+2.34 INCOME TAX LAW
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 35
+Notes -
+(1) Section 6(1A) would not apply in case of an individual who is said to be
+resident in India in the previous year under section 6(1).
+(2) A person is said to be of Indian origin if he or either of his parents or either
+of his grandparents was born in undivided India
+(3) “Income from foreign sources” means income which accrues or arises outside
+India (except income derived from a business controlled in or a profession
+set up in India) and which is not deemed to accrue or arise in India.
+(II) HUF [ROR/RNOR/non-resident]
+A HUF would be resident in India if the control and management of
+its affairs is situated wholly or partly in India.
+If the control and management of the affairs is situated wholly
+outside India, it would become a non-resident.
+If the HUF is resident, then the satisfaction or otherwise of additional
+conditions by Karta would determine whether the HUF is ROR or RNOR.
+If Karta satisfies both the additional conditions [(i) & (ii)] in (I) above,
+then, the HUF would be ROR. Otherwise, the HUF would be RNOR.
+(III) Firms , AoPs and BoIs [Resident/Non-resident]
+(i) A firm, AoP or BoI would be resident in India, if the control and
+management of its affairs is situated wholly or partly in India.
+(ii) If the control and management of the affairs is situated wholly
+outside India, they would become a non-resident.
+(IV) Companies [Resident/Non-resident]
+(i) A company would be resident in India in any previous year, if it is
+an Indian company or its place of effective management (POEM)
+in that year, is in India.
+(ii) If the company is not an Indian Company and its POEM is also
+not in India in that year, it would become a non-resident for that
+year.
+©The Institute of Chartered Accountants of India
+2.36 INCOME TAX LAW
+Section 5 [Scope of Total Income]
+Resident and Resident but not Ordinarily Non-Resident
+Ordinarily Resident Resident
+Income received/ Income which is received/ Income received/
+deemed to be deemed to be received/ accrued deemed to be
+received/accrued or or arisen/ deemed to accrue or received/accrued
+arisen/deemed to arise in India; or arisen/deemed
+accrue or arise in or to accrue or arise
+AND
+outside India in India.
+Income which accrues or arises
+In short, the global
+outside India being derived from
+income is taxable.
+a business controlled in or
+profession set up in India.
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 37
+TEST YOUR KNOWLEDGE
+1. Mr. Ram, an Indian citizen, left India on 22.09.2025 for the first time to work as
+an officer of a company in Germany. Determine the residential status of Ram
+for the A.Y. 2026-27.
+2. Mr. Dey, residing in US since 1990, visits India for 30 days every year. He
+came back to India on 1.4.2024 for permanent settlement. What will be his
+residential status for A.Y. 2026-27?
+3. Mr. Ramesh & Mr. Suresh are brothers, and they earned the following incomes
+during the F.Y. 2025-26. Mr. Ramesh settled in Canada in the year 1996 and
+Mr. Suresh settled in Delhi. Compute the total income for the
+A.Y. 2026-27 assuming that both have exercised the option of shifting out of
+the default tax regime provided under section 115BAC(1A).
+Sr. Particulars Mr. Ramesh Mr. Suresh
+No. (`) (`)
+1. Interest on Canada Development Bonds 35,000 40,000
+(only 50% of interest received in India)
+2. Dividend from British company, received in 28,000 20,000
+London
+3. Profits from a business in Nagpur, but 1,00,000 1,40,000
+managed directly from London
+4. Short term capital gain on sale of shares of 60,000 90,000
+an Indian company, received in India
+5. Income from a business in Chennai 80,000 70,000
+6. Fees for technical services rendered in India, 1,00,000 -
+but received in Canada
+7. Interest on savings bank deposit in UCO 7,000 12,000
+Bank, Delhi
+8. Agricultural income from a land situated in 55,000 45,000
+Andhra Pradesh
+9. Rent received in respect of house property at 1,00,000 60,000
+Bhopal
+10. Life insurance premium paid --- 30,000
+©The Institute of Chartered Accountants of India
+2.38 INCOME TAX LAW
+4. Examine the correctness or otherwise of the statement - “Income deemed to
+accrue or arise in India to a non-resident by way of interest, royalty and fees
+for technical services is to be taxed irrespective of territorial nexus”.
+5. Examine with reasons whether the following transactions attract income-tax
+in India in the hands of recipients:
+(i) Salary payable by Central Government to Mr. John, a citizen of India of
+` 7,00,000 for the services rendered outside India considering that he
+pays tax as per the provisions of section 115BAC.
+(ii) Interest on moneys borrowed from outside India ` 5,00,000 by a non-
+resident for the purpose of business within India say, at Mumbai.
+(iii) Post office savings bank interest of ` 19,000 received by a resident
+assessee, Mr. Ram, aged 46 years if he exercises the option of shifting
+out of the default tax regime provided under section 115BAC(1A).
+(iv) Royalty paid by a resident to a non-resident in respect of a business
+carried on outside India.
+(v) Legal charges of ` 5,00,000 paid in Delhi to a lawyer of United Kingdom
+who visited India to represent a case at the Delhi High Court.
+6. From the following particulars of income furnished by Mr. Ashutosh, aged 65
+years, pertaining to year ended 31.03.2026, compute the total income for the
+A.Y. 2026-27 assuming that he has exercised the option of shifting out of the
+default tax regime provided under section 115BAC(1A), if he is
+(a) Resident and ordinarily resident
+(b) Non-resident
+Particulars Amount
+(`)
+(i) Capital gain on sale of land in Jaipur to Mr. Ramesh, a 1,50,000
+non-resident, outside India. The consideration is also
+received outside India in foreign currency
+(ii) Rent from property in Delhi, let out to a branch of a 1,20,000
+foreign company. The rent agreement is entered
+outside India. Monthly rent is also received outside
+India
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 39
+(iii) Agricultural income from a land situated in Nepal, 55,000
+received in Nepal
+(iv) Interest on savings bank deposit in UCO Bank, Delhi 18,000
+(v) Income earned from business in London which is 60,000
+controlled from Delhi (` 35,000 is received in India)
+(vi) Gift received from his daughter on his birthday 55,000
+(vii) Past foreign taxed income brought to India 37,000
+(viii) Fees for technical services rendered to Shine, Ltd., a 12,000
+foreign company, for business outside India and
+received also outside India
+7. Mr. Dhanush, an Indian citizen aged 35 years, worked in ABC Ltd. in Mumbai.
+He got a job offer from XYZ Inc., USA on 01.06.2024. He left India for the first
+time on 31.07.2024 and joined XYZ Inc. on 08.08.2024. During the
+P.Y. 2025-26, Mr. Dhanush visited India from 25.05.2025 to 22.09.2025. He
+has earned the following income for the previous year 2025-26
+Particulars `
+Salary from XYZ Inc., USA received in USA 7,00,000
+Dividend from Indian companies 5,50,000
+Agricultural income from land situated in Punjab 55,000
+Rent received/receivable from house property in Lucknow 4,00,000
+Profits from a profession in USA, which was set up in India, 6,00,000
+received there
+Determine the residential status of Mr. Dhanush and compute his total
+income for the A.Y. 2026-27
+ANSWERS
+1. Under section 6(1), an individual is said to be resident in India in any
+previous year if he satisfies any one of the following conditions -
+(i) He has been in India during the previous year for a total period of 182
+days or more, or
+©The Institute of Chartered Accountants of India
+2.40 INCOME TAX LAW
+(ii) He has been in India during the 4 years immediately preceding the
+previous year for a total period of 365 days or more and has been in
+India for at least 60 days in the previous year.
+In the case of Indian citizens leaving India for employment, the period of
+stay during the previous year must be 182 days instead of 60 days given in
+(ii) above.
+During the previous year 2025-26, Mr. Ram, an Indian citizen, was in India
+for 175 days only (i.e., 30+31+30+31+31+22 days). Thereafter, he left India
+for employment purposes.
+Since he does not satisfy the minimum criteria of 182 days stay in India
+during the relevant previous year, he is a non-resident for the A.Y. 2026-27.
+2. Mr. Dey is a resident in A.Y. 2026-27 since he has stayed in India for a
+period of 365 days (more than 182 days) during the P.Y. 2025-26.
+As per section 6(6), a person will be “Not ordinarily Resident” in India in any
+previous year, if such person, inter alia,:
+(a) has been a non-resident in 9 out of 10 previous years preceding the
+relevant previous year; or
+(b) has during the 7 previous years immediately preceding the relevant
+previous year been in India for 729 days or less.
+If he does not satisfy either of these conditions, he would be a resident and
+ordinarily resident.
+For the previous year 2025-26 (A.Y. 2026-27), his status would be “Resident
+but not ordinarily resident” since he was non-resident in 9 out of 10
+previous years immediately preceding the P.Y. 2025-26. He was resident
+only in the P.Y. 2024-25. Prior to that, he was non-resident in all the years
+since his stay in India was only for 30 days each year.
+He can be resident but not ordinarily resident also due to the fact that he
+has stayed in India only for 545 days [365 days in P.Y. 2024-25 + (30 days x
+6 years)] in 7 previous years immediately preceding the P.Y. 2025-26, which
+is less than 730 days.
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 41
+3. Computation of total income of Mr. Ramesh & Mr. Suresh
+for the A.Y. 2026-27
+S. Particulars Mr. Ramesh Mr.
+No. (Non- Suresh
+Resident) (Resident)
+(`) (`)
+1. Interest on Canada Development Bond 17,500 40,000
+(See Note 2)
+2. Dividend from British Company received in - 20,000
+London (See Note 3)
+3. Profits from a business in Nagpur but managed 1,00,000 1,40,000
+directly from London (See Note 2)
+4. Short term capital gain on sale of shares of an 60,000 90,000
+Indian company received in India (See Note
+2)
+5. Income from a business in Chennai 80,000 70,000
+(See Note 2)
+6. Fees for technical services rendered in India, 1,00,000 -
+but received in Canada (See Note 2)
+7. Interest on savings bank deposit in UCO Bank, 7,000 12,000
+Delhi (See Note 2)
+8. Agricultural income from a land situated in - -
+Andhra Pradesh (See Note 4)
+9. Income from house property at Bhopal (See
+Note 5) 70,000 42,000
+Gross Total income 4,34,500 4,14,000
+Less: Deduction under Chapter VI-A
+Section 80C - Life insurance premium - 30,000
+Section 80TTA (See Note 6) 7,000 10,000
+Total Income 4,27,500 3,74,000
+©The Institute of Chartered Accountants of India
+2.42 INCOME TAX LAW
+Notes:
+1. Mr. Ramesh is a non-resident since he has been living in Canada since
+1996. Mr. Suresh, is settled in Delhi, and thus, assumed as a resident
+and ordinarily resident.
+2. In case of a resident and ordinarily resident, his global income is
+taxable as per section 5(1). However, as per section 5(2), in case of a
+non-resident, only the following incomes are chargeable to tax:
+(i) Income received or deemed to be received in India; and
+(ii) Income accruing or arising or deemed to accrue or arise in India.
+Therefore, fees for technical services rendered in India would be
+taxable in the hands of Mr. Ramesh, even though he is a non-resident.
+The income referred to in Sl. No. 3,4,5 and 7 are taxable in the hands
+of both Mr. Ramesh and Mr. Suresh since they accrue or arise/
+deemed to accrue or arise in India.
+Interest on Canada Development Bond would be fully taxable in the
+hands of Mr. Suresh, whereas only 50%, which is received in India, is
+taxable in the hands of Mr. Ramesh.
+3. Dividend received from British company in London by Mr. Ramesh, a
+non-resident, is not taxable since it is accrued and received outside
+India. However, such dividend received by Mr. Suresh is taxable, since
+he is a resident and ordinarily resident.
+4. Agricultural income from a land situated in India is exempt under
+section 10(1) in the case of both non-residents and residents.
+5. Income from house property -
+Mr. Ramesh Mr. Suresh
+(`) (`)
+Rent received 1,00,000 60,000
+Less: Deduction u/s 24(a) @30% 30,000 18,000
+Net income from house property 70,000 42,000
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 43
+The net income from house property in India would be taxable in the
+hands of both Mr. Ramesh and Mr. Suresh, since the accrual and
+receipt of the same are in India.
+6. In case of an individual, interest upto ` 10,000 from savings account
+with, inter alia, a bank is allowable as deduction under section 80TTA.
+4. This statement is correct.
+As per Explanation to section 9, income by way of interest, royalty or fees
+for technical services which is deemed to accrue or arise in India by virtue of
+clauses (v), (vi) and (vii) of section 9(1), shall be included in the total income
+of the non-resident, whether or not -
+(i) non-resident has a residence or place of business or business
+connection in India; or
+(ii) the non-resident has rendered services in India.
+In effect, the income by way of fees for technical services, interest or royalty
+from services utilised in India would be deemed to accrue or arise in India in
+case of a non-resident and be included in his total income, whether or not such
+services were rendered in India and irrespective of whether the non-resident
+has a residence or place of business or business connection in India.
+5. Taxability of receipts
+Taxable/ Not Amount liable Reason
+Taxable to tax (`)
+(i) Taxable 6,25,000 As per section 9(1)(iii), salaries
+payable by the Government to a
+citizen of India for service rendered
+outside India shall be deemed to
+accrue or arise in India. Therefore,
+salary paid by Central Government
+to Mr. John for services rendered
+outside India would be deemed to
+accrue or arise in India since he is a
+citizen of India. He would be
+entitled to standard deduction of
+` 75,000 under section 16(ia).
+©The Institute of Chartered Accountants of India
+2.44 INCOME TAX LAW
+(ii) Taxable 5,00,000 As per section 9(1)(v)(c), interest
+payable by a non-resident on
+moneys borrowed and used for the
+purposes of business carried on by
+such person in India shall be
+deemed to accrue or arise in India
+in the hands of the recipient.
+(iii) Partly Taxable 5,500 The interest on Post office savings
+bank a/c would be exempt u/s
+10(15)(i) only to the extent of
+` 3,500 in case of an individual a/c.
+Further, interest upto ` 10,000,
+would be allowed as deduction u/s
+80TTA from Gross Total Income.
+Balance ` 5,500 i.e., ` 19,000 -
+` 3,500 - ` 10,000 would be taxable
+in the hands of Mr. Ram, a resident.
+(iv) Not Taxable - Royalty paid by a resident to a non-
+resident in respect of a business
+carried outside India would not be
+taxable in the hands of the non-
+resident provided the same is not
+received in India. This has been
+provided as an exception to
+deemed accrual mentioned in
+section 9(1)(vi)(b).
+(v) Taxable 5,00,000 In case of a non-resident, any
+income which accrues or arises in
+India or which is deemed to accrue
+or arise in India or which is received
+in India or is deemed to be received
+in India is taxable in India.
+Therefore, legal charges paid in
+India to a non-resident lawyer of
+UK, who visited India to represent a
+case at the Delhi High Court would
+be taxable in India.
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 45
+6. Computation of total income of Mr. Ashutosh for the A.Y. 2026-27
+Particulars Resident Non-
+and resident
+ordinarily (`)
+resident
+(`)
+Capital gain on sale of land in Jaipur to 1,50,000 1,50,000
+Mr. Ramesh, a non-resident, outside India and
+received outside India
+Rent from property in Delhi, received outside 84,000 84,000
+India [` 1,20,000 – 30% of ` 1,20,000 under
+section 24(a)]
+Agricultural income from a land situated in 55,000 -
+Nepal, received in Nepal
+Interest on savings bank deposit in UCO Bank, 18,000 18,000
+Delhi
+Income earned from business in London which is 60,000 35,000
+controlled from Delhi
+Gift received from daughter (Not taxable, since - -
+daughter is a relative)
+Past foreign taxed income brought to India (Not - -
+taxable)
+Fees for technical services rendered to Shine,
+Ltd., a foreign company, for business outside
+India and received also outside India 12,000 -
+Gross Total Income 3,79,000 2,87,000
+Less: Deduction under section 80TTB/80TTA
+[Interest on savings bank account subject to a
+maximum of ` 50,000/` 10,000] 18,000 10,000
+Total Income 3,61,000 2,77,000
+Notes –
+1. In case of a resident and ordinarily resident, global income is taxable
+as per section 5(1). However, as per section 5(2), in case of a non-
+resident, only the following incomes are chargeable to tax:
+(i) Income received or deemed to be received in India; and
+©The Institute of Chartered Accountants of India
+2.46 INCOME TAX LAW
+(ii) Income accruing or arising or deemed to accrue or arise in India.
+Therefore, agricultural income from a land situated in Nepal, income
+earned from business in London which is controlled from Delhi,
+received outside India and fees for technical services from a non-
+resident for business outside India is not taxable in case of non-
+resident.
+2. In case of a senior citizen, being a resident aged 60 years or more,
+interest upto ` 50,000 from saving account with, inter alia, a bank is
+allowable as deduction under section 80TTB while in case of a non-
+resident, interest upto ` 10,000 from saving account with, inter alia, a
+bank is allowable as deduction under section 80TTA.
+7. As per section 6(1), an Indian citizen or a person of Indian origin who, being
+outside India, comes on a visit to India would be resident in India if he or
+she stays in India for a period of 182 days or more during the relevant
+previous year in case such person has total income, other than the income
+from foreign sources, not exceeding ` 15 lakhs. However, if such person has
+total income, other than the income from foreign sources, exceeding ` 15
+lakhs, he would also be a resident if he has been in India for at least 120
+days during the relevant previous year and has been in India during the 4
+years immediately preceding the previous year for a total period of 365 days
+or more. In such a case, he would be resident but not ordinarily resident in
+India.
+Income from foreign sources means income which accrues or arises outside
+India (except income derived from a business controlled in or a profession
+set up in India) and which is not deemed to accrue or arise in India.
+In this case, total income, other than the income from foreign sources, of
+Mr. Dhanush for P.Y. 2025-26 would be
+Particulars Amount
+(`)
+Salary from XYZ Inc., USA received in USA (Not included in -
+total income, since it is income from foreign source)
+Dividend from Indian companies (Included in total income, 5,50,000
+since it is deemed to accrue or arise in India)
+©The Institute of Chartered Accountants of India
+RESIDENCE AND SCOPE OF TOTAL INCOME 2. 47
+Agricultural income from land situated in Punjab -
+[Exempt u/s 10(1)]
+Rent received/receivable from house property in 4,00,000
+Lucknow (Included in total income, since it is
+deemed to accrue or arise in India)
+Less: 30% of ` 4 lakhs 1,20,000 2,80,000
+Profits from a profession in USA, which was set up in India, 6,00,000
+received there
+Total income, other than the income from foreign sources 14,30,00
+0
+Since, Mr. Dhanush is an Indian citizen who comes on a visit to India only
+for 121 days in the P.Y. 2025-26 and his total income, other than income
+from foreign sources does not exceed ` 15 lakhs, he would be non-resident
+for the A.Y. 2026-27.
+A non-resident is chargeable to tax in respect of income received or deemed to
+receive in India and income which accrues or arises or is deemed to accrue or
+arise to him in India. Accordingly, his total income would be as follow –
+Particulars Amount
+(`)
+Salary from XYZ Inc., USA received in USA (Not taxable, since -
+it neither accrues or arises in India nor is it received in India)
+Dividend from Indian companies (Taxable, since it is deemed 5,50,000
+to accrue or arise in India)
+Agricultural income from land situated in Punjab [Exempt u/s -
+10(1)]
+Rent received/receivable from house property in 4,00,000
+Lucknow (Taxable, since it is deemed to accrue or
+arise in India)
+Less: 30% of ` 4 lakhs 1,20,000 2,80,000
+Profits from a profession in USA, which was set up in India, -
+received there
+Gross Total Income/ Total income 8,30,000
+©The Institute of Chartered Accountants of India

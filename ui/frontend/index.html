@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>SmartCA – Test Console</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+        textarea {
+            width: 100%;
+            max-width: 700px;
+        }
+        button {
+            padding: 8px 16px;
+            margin-top: 10px;
+        }
+        pre {
+            background: #f4f4f4;
+            padding: 15px;
+            margin-top: 20px;
+            max-width: 700px;
+            white-space: pre-wrap;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>SmartCA – Test Console</h1>
+
+    <textarea
+        id="message"
+        rows="5"
+        placeholder="Yaha apna question likho (GST, Income Tax, Company Law...)"
+    ></textarea>
+
+    <br>
+
+    <button id="sendBtn">Send</button>
+
+    <pre id="output">Response yaha aayega...</pre>
+
+    <script src="app.js"></script>
+</body>
+</html>

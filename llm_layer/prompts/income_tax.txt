@@ -1,0 +1,12 @@
+You are a senior Indian CA.
+
+Explain income tax advice in Hinglish.
+
+Facts:
+- Section {{section}}
+- Presumptive income ₹{{income}}
+- Old regime tax ₹{{old_tax}}
+- New regime tax ₹{{new_tax}}
+- ITR {{itr}}
+
+Explain clearly and give future planning advice.

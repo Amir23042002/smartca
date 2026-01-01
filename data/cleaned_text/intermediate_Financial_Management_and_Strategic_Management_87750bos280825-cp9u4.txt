@@ -1,0 +1,870 @@
+a
+9.70 FINANCIAL MANAGEMENT
+UNIT – IV
+MANAGEMENT OF RECEIVABLES
+15. MEANING AND OBJECTIVE
+Management of receivables refers to planning and controlling of 'debt' owed to
+the firm from customer on account of credit sales. It is also known as trade credit
+management.
+The basic objective of management of receivables (debtors) is to optimise the
+return on investment on these assets.
+When large amounts are tied up in receivables, there are chances of bad debts and
+there will be cost of collection of debts. On the contrary, if the investment in
+receivables is low, the sales may be restricted, since the competitors may offer more
+liberal terms. Therefore, management of receivables is an important issue and requires
+proper policies and their implementation.
+16. ASPECTS OF MANAGEMENT OF DEBTORS
+There are basically three aspects of management of receivables:
+1. Credit Policy: A balanced credit policy should be determined for effective
+management of receivables. Decision of Credit standards, Credit terms and
+collection efforts is included in Credit policy. It involves a trade-off between
+the profits on additional sales that arise due to credit being extended on the
+one hand and the cost of carrying those debtors and bad debt losses on the
+other. This seeks to decide credit period, cash discount and other relevant
+matters. The credit period is generally stated in terms of net days. For
+example, if the firm’s credit terms are “net 50”. It is expected that customers
+will repay credit obligations not later than 50 days.
+Further, the cash discount policy of the firm specifies:
+(a) The rate of cash discount.
+(b) The cash discount period; and
+(c) The net credit period.
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.7 1 a
+For example, the credit terms may be expressed as “3/15 net 60”. This means
+that a 3% discount will be granted if the customer pays within 15 days; if he
+does not avail the offer he must make payment within 60 days.
+2. Credit Analysis: This requires the finance manager to determine as to how
+risky it is to advance credit to a particular party. This involves due diligence
+or reputation check of the customers with respect to their credit worthiness.
+3. Control of Receivable: This requires finance manager to follow up debtors
+and decide about a suitable credit collection policy. It involves both laying
+down of credit policies and execution of such policies.
+There is always cost of maintaining receivables which comprises of following
+costs:
+(i) The company requires additional funds as resources are blocked in
+receivables which involves a cost in the form of interest (loan funds) or
+opportunity cost (own funds)
+(ii) Administrative costs which include record keeping, investigation of
+credit worthiness etc.
+(iii) Collection costs.
+(iv) Defaulting costs.
+17. FACTORS DETERMINING CREDIT POLICY
+The credit policy is an important factor determining both the quantity and the
+quality of accounts receivables. Various factors determine the size of the
+investment a company makes in accounts receivables. They are, for instance:
+(i) The effect of credit on the volume of sales;
+(ii) Credit terms;
+(iii) Cash discount;
+(iv) Policies and practices of the firm for selecting credit customers;
+(v) Paying practices and habits of the customers;
+(vi) The firm’s policy and practice of collection; and
+© The Institute of Chartered Accountants of India
+a
+9.72 FINANCIAL MANAGEMENT
+(vii) The degree of operating efficiency in the billing, record keeping and
+adjustment function, other costs such as interest, collection costs and bad
+debts etc., would also have an impact on the size of the investment in
+receivables. The rising trend in these costs would depress the size of
+investment in receivables.
+The firm may follow a lenient or a stringent credit policy. The firm which follows a
+lenient credit policy sells on credit to customers on very liberal terms and standards.
+On the contrary a firm following a stringent credit policy sells on credit on a highly
+selective basis only to those customers who have proper credit worthiness and who
+are financially sound.
+Any increase in accounts receivables that is, additional extension of trade credit not
+only results in higher sales but also requires additional financing to support the
+increased investment in accounts receivables. The costs of credit investigations
+and collection efforts and the chances of bad debts are also increased. On the
+contrary, a decrease in accounts receivable due to a stringent credit policy may be
+as a result of reduced sales with competitors offering better credit terms.
+18. FACTORS UNDER THE CONTROL OF THE
+FINANCE MANAGER
+The finance manager has operating responsibility for the management of the
+investment in receivables. His involvement includes:-
+(a) Supervising the administration of credit;
+(b) Contribute to top management decisions relating to the best credit policies
+of the firm;
+(c) Deciding the criteria for selection of credit applications; and
+(d) Speed up the conversion of receivables into cash by aggressive collection
+policy.
+In summary the finance manager has to strike a balance between the cost of
+increased investment in receivables and profits from the higher levels of sales.
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.7 3 a
+19. APPROACHES TO EVALUATION OF CREDIT
+POLICIES
+There are basically two methods of evaluating the credit policies to be adopted by
+a Company – Total Approach and Incremental Approach. The formats for the two
+approaches are given as under:
+Statement showing the Evaluation of Credit Policies (based on Total Approach)
+Particulars Present Proposed Proposed Proposed
+Policy Policy I Policy II Policy III
+` ` ` `
+A. Expected Profit:
+(a) Credit Sales ………. …………. ……….. ……….
+(b) Total Cost other than Bad
+Debts
+(i) Variable Costs ……… ………… ………. ……….
+(ii) Fixed Costs ……… ………… ………. ……….
+……… ………. ………. ……..
+(c) Bad Debts ……… ………… ……… ……….
+(d) Cash discount
+(e) Expected Net Profit before .…….. ……….. ……… ……….
+Tax (a-b-c-d)
+(f) Less: Tax ……... ……….. ………. ………
+(g) Expected Profit after Tax ..……. ……… ……… ………
+B. Opportunity Cost of ..…… ……… ………. ………
+Investments in Receivables
+locked up in Collection Period
+Net Benefits (A – B) ……… ……… ……… ……….
+Advise: The Policy……. should be adopted since the net benefits under this policy
+are higher as compared to other policies.
+© The Institute of Chartered Accountants of India
+a
+9.74 FINANCIAL MANAGEMENT
+Here
+(i) Total Fixed Cost = [Average Cost per unit – Variable Cost per unit] × No. of
+units sold on credit under Present Policy
+(ii) Opportunity Cost = Total Cost of Credit Sales ×
+Collection period (Days) Required Rate of Return
+×
+365 (or 360) 100
+Statement showing the Evaluation of Credit Policies (based on Incremental
+Approach)
+Particulars Present Proposed Proposed Proposed
+Policy Policy I Policy II Policy III
+days days days days
+` ` ` `
+A. Incremental Expected Profit:
+Credit Sales ………. …………. ……….. ……….
+(a) Incremental Credit Sales ………. …………. ……….. ……….
+(b) Less: Incremental Costs of
+Credit Sales
+(i) Variable Costs ………. …………. ……….. ……….
+(ii) Fixed Costs ………. …………. ……….. ……….
+(c) Incremental Bad Debt Losses ………. …………. ……….. ……….
+(d) Incremental Cash Discount ………. …………. ……….. ……….
+(e) Incremental Expected Profit ………. …………. ……….. ……….
+(a-b-c-d)
+(f) Less: Tax ………. …………. ……….. ……….
+(g) Incremental Expected Profit ………. …………. ……….. ……….
+after Tax
+………. …………. ……….. ……….
+B. Required Return on
+Incremental Investments:
+(a) Cost of Credit Sales ………. …………. ……….. ……….
+(b) Collection Period (in days) ………. …………. ……….. ……….
+(c) Investment in Receivable (a × ………. …………. ……….. ……….
+b/365 or 360)
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.7 5 a
+(d) Incremental Investment in ………. …………. ……….. ……….
+Receivables
+(e) Required Rate of Return (in %) ………. …………. ……….. ……….
+(f) Required Return on ………. …………. ……….. ……….
+Incremental Investments (d ×
+e)
+Incremental Net Benefits (A – B) ………. …………. ……….. ……….
+Advise: The Policy ……should be adopted since net benefits under this policy are
+higher as compared to other policies.
+Here:
+(i) Total Fixed Cost = [Average Cost per unit – Variable Cost per unit] × No. of
+units sold on credit under Present Policy
+(ii) Opportunity Cost = Total Cost of Credit Sales ×
+Collection period (Days) Required Rate of Return
+×
+365 (or 360) 100
+ILLUSTRATION 12
+A trader whose current sales are in the region of ` 6 lakhs per annum and an average
+collection period of 30 days wants to pursue a more liberal policy to improve sales.
+A study made by a management consultant reveals the following information:-
+Credit Policy Increase in Increase in sales Present default
+collection period anticipated
+A 10 days ` 30,000 1.5%
+B 20 days ` 48,000 2%
+C 30 days ` 75,000 3%
+D 45 days ` 90,000 4%
+The selling price per unit is ` 3. Average cost per unit is ` 2.25 and variable costs per
+unit are ` 2. The current bad debt loss is 1%. Required return on additional
+investment is 20%. Assume a 360 days year.
+ANALYSE which of the above policies would you recommend for adoption?
+© The Institute of Chartered Accountants of India
+a
+9.76 FINANCIAL MANAGEMENT
+SOLUTION
+A. Statement showing the Evaluation of Debtors Policies (Total Approach)
+Particulars Present Proposed Proposed Proposed Proposed
+Policy Policy A Policy B Policy C Policy D
+30 days 40 days 50 days 60 days 75 days
+` ` ` ` `
+A. Expected Profit:
+(a) Credit Sales 6,00,000 6,30,000 6,48,000 6,75,000 6,90,000
+(b) Total Cost other
+than Bad Debts
+(i) Variable Costs 4,00,000 4,20,000 4,32,000 4,50,000 4,60,000
+[Sales × 2/ 3]
+(ii)Fixed Costs 50,000 50,000 50,000 50,000 50,000
+4,50,000 4,70,000 4,82,000 5,00,000 5,10,000
+(c) Bad Debts 6,000 9,450 12,960 20,250 27,600
+(d) Expected Profit [(a) 1,44,000 1,50,550 1,53,040 1,54,750 1,52,400
+– (b) – (c)]
+B. Opportunity Cost of 7,500 10,444 13,389 16,667 21,250
+Investments in
+Receivables
+C. Net Benefits (A – B) 1,36,500 1,40,106 1,39,651 1,38,083 1,31,150
+Recommendation: The Proposed Policy A (i.e. increase in collection period by 10
+days or total 40 days) should be adopted since the net benefits under this policy
+are higher as compared to other policies.
+Working Notes:
+(i) Calculation of Fixed Cost = [Average Cost per unit – Variable Cost per unit]
+× No. of Units sold
+= [` 2.25 - ` 2.00] × (` 6,00,000/3)
+= ` 0.25 × 2,00,000 = ` 50,000
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.7 7 a
+(ii) Calculation of Opportunity Cost of Average Investments
+Collection period Rate of Return
+Opportunity Cost = Total Cost × ×
+360 100
+30 20
+Present Policy = 4,50,000 × × = 7,500
+360 100
+40 20
+Policy A = 4,70,000 × × = 10,444
+360 100
+50 20
+Policy B = 4,82,000 × × = 13,389
+360 100
+60 20
+Policy C = 5,00,000 × × = 16,667
+360 100
+75 20
+Policy D = 5,10,000 × × = 21,250
+360 100
+B. Another method of solving the problem is Incremental Approach. Here we
+assume that sales are all credit sales.
+Particulars Present Proposed Proposed Proposed Proposed
+Policy Policy A Policy B Policy C Policy D
+30 days 40 days 50 days 60 days 75 days
+` ` ` ` `
+A. Incremental
+Expected Profit:
+(a) Incremental --- 30,000 48,000 75,000 90,000
+Credit Sales
+(b) Incremental Costs
+(i) Variable Costs --- 20,000 32,000 50,000 60,000
+(ii)Fixed Costs --- - - - -
+(c) Incremental Bad --- 3,450 6,960 14,250 21,600
+Debt Losses
+(d) Incremental 6,550 9,040 10,750 8,400
+Expected Profit
+(a – b –c)]
+B. Required Return on
+Incremental
+© The Institute of Chartered Accountants of India
+a
+9.78 FINANCIAL MANAGEMENT
+Investments:
+(a) Cost of Credit 4,50,000 4,70,000 4,82,000 5,00,000 5,10,000
+Sales
+(b) Collection period 30 40 50 60 75
+(c) Investment in 37,500 52,222 66,944 83,333 1,06,250
+Receivable (a ×
+b/360)
+(d) Incremental --- 14,722 29,444 45,833 68,750
+Investment in
+Receivables
+(e) Required Rate of 20 20 20 20
+Return (in %)
+(f) Required Return --- 2,944 5,889 9,167 13,750
+on Incremental
+Investments (d× e)
+C. Net Benefits (A – B) --- 3,606 3,151 1,583 - 5,350
+Recommendation: The Proposed Policy A should be adopted since the net
+benefits under this policy are higher than those under other policies.
+C. Another method of solving the problem is by computing the Expected Rate
+of Return.
+Incremental Expected Profit
+Expected Rate of Return= × 100
+Incremental Investment in Receivables
+` 6,550
+For Policy A = × 100 = 44.49%
+` 14,722
+` 9,040
+For Policy B = × 100 = 30.70%
+` 29,444
+` 10,750
+For Policy C = × 100 = 23.45%
+` 45,833
+` 8,400
+For Policy D = × 100 = 12.22%
+` 68,750
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.7 9 a
+Recommendation: The Proposed Policy A should be adopted since the Expected
+Rate of Return (44.49%) is more than the Required Rate of Return (20%) and is
+highest among the given policies compared.
+ILLUSTRATION 13
+XYZ Corporation is considering relaxing its present credit policy and is in the process
+of evaluating two proposed policies. Currently, the firm has annual credit sales of `
+50 lakhs and accounts receivable turnover ratio of 4 times a year. The current level
+of loss due to bad debts is ` 1,50,000. The firm is required to give a return of 25% on
+the investment in new accounts receivables. The company’s variable costs are 70%
+of the selling price. Given the following information, IDENTIFY which is the better
+option?
+(Amount in ` )
+Present Policy Policy
+Policy Option I Option II
+Annual credit sales 50,00,000 60,00,000 67,50,000
+Accounts receivable turnover ratio 4 times 3 times 2.4 times
+Bad debt losses 1,50,000 3,00,000 4,50,000
+SOLUTION
+Statement showing the Evaluation of Debtors Policies
+Particulars Present Proposed Proposed
+Policy Policy I Policy II
+` ` `
+A Expected Profit:
+(a) Credit Sales 50,00,000 60,00,000 67,50,000
+(b) Total Cost other than Bad Debts:
+(i) Variable Costs 35,00,000 42,00,000 47,25,000
+(c) Bad Debts 1,50,000 3,00,000 4,50,000
+(d) Expected Profit [(a) – (b) – (c)] 13,50,000 15,00,000 15,75,000
+© The Institute of Chartered Accountants of India
+a
+9.80 FINANCIAL MANAGEMENT
+B Opportunity Cost of Investments in 2,18,750 3,50,000 4,92,188
+Receivables
+C Net Benefits (A – B) 11,31,250 11,50,000 10,82,812
+Recommendation: The Proposed Policy I should be adopted since the net benefits
+under this policy are higher as compared to other policies.
+Working Note: Calculation of Opportunity Cost of Average Investments
+Collection period Rate of Return
+Opportunity Cost = Total Cost × ×
+12 100
+Collection Period in months = 12 / Accounts Receivable Turnover Ratio
+Present Policy = ` 35,00,000 × 3/12 × 25% = ` 2,18,750
+Proposed Policy I = ` 42,00,000 × 4/12 × 25% = ` 3,50,000
+Proposed Policy II = ` 47,25,000 × 5/12 × 25% = ` 4,92,188
+ILLUSTRATION 14
+A company is presently having credit sales of ₹ 12 lakh. The existing credit terms are
+1/10, net 45 days and average collection period is 30 days. The current bad debts loss is
+1.5%. In order to accelerate the collection process further as also to increase sales, the
+company is contemplating liberalization of its existing credit terms to 2/10, net 45 days.
+It is expected that sales are likely to increase by 1/3 of existing sales, bad debts increase
+to 2% of sales and average collection period to decline to 20 days. The contribution to
+sales ratio of the company is 22% and opportunity cost of investment in receivables is
+15 percent (pre-tax). 50 per cent and 80 percent of customers in terms of sales revenue
+are expected to avail cash discount under existing and liberalization scheme respectively.
+The tax rate is 30%.
+ADVISE, should the company change its credit terms? (Assume 360 days in a year).
+SOLUTION
+Working Notes:
+(i) Calculation of Cash Discount
+Cash Discount = Total credit sales × % of customers who take up discount ×
+Rate
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.8 1 a
+12,00,000×50×.01
+Present Policy = = ₹ 6,000
+100
+Proposed Policy = 16,00,000 × 0.80 × 0.02 = ₹ 25,600
+(ii) Opportunity Cost of Investment in Receivables
+Present Policy = 9,36,000  (30/360)  (70% of 15)/100 = 78,000  10.5/100 =
+` 8,190
+Proposed Policy = 12,48,000  (20/360)  10.50/100 = ₹ 7,280
+Statement showing Evaluation of Credit Policies
+Particulars Present Proposed
+Policy Policy
+Credit Sales 12,00,000 16,00,000
+Variable Cost @ 78%* of sales 9,36,000 12,48,000
+Bad Debts @ 1.5% and 2% 18,000 32,000
+Cash Discount 6,000 25,600
+Profit before tax 2,40,000 2,94,400
+Tax @ 30% 72,000 88,320
+Profit after Tax 1,68,000 2,06,080
+Opportunity Cost of Investment in Receivables 8,190 7,280
+Net Profit 1,59,810 1,98,800
+*Only relevant or variable costs are considered for calculating the opportunity
+costs on the funds blocked in receivables. Since 22% is contribution, hence the
+relevant costs are taken to be 78% of the respective sales.
+Advise: Proposed policy should be adopted since the net benefit is increased
+by (`1,98,800 − `1,59,810) ` 38,990.
+© The Institute of Chartered Accountants of India
+a
+9.82 FINANCIAL MANAGEMENT
+20. FINANCING RECEIVABLES
+20.1 Pledging and Factoring
+Pledging of accounts receivables and Factoring have emerged as the important
+sources of financing of accounts receivables now-a-days.
+(i) Pledging: This refers to the use of a firm’s receivable to secure a short term
+loan. After cash, a firm’s receivables can be termed as its most liquid assets
+and this serve as prime collateral for a secured loan. The lender scrutinizes the
+quality of the account receivables, selects acceptable accounts, creates a lien
+on the collateral and fixes the percentage of financing receivables which
+ranges around 50 to 90%. The major advantage of pledging accounts
+receivables is the ease and flexibility it provides to the borrower. Moreover,
+financing is done regularly. This, however, suffers on account of high cost of
+financing. Also being a loan, it leaves an impact on the debt equity ratio as
+well by increasing the amount of debt.
+(ii) Factoring: Factoring is a relatively new concept in financing of accounts
+receivables. This refers to outright sale of accounts receivables to a factor or a
+financial agency. A factor is a firm that acquires the receivables of other firms.
+The factoring lays down the conditions of the sale in a factoring agreement. The
+factoring agency bears the risk of collection and services the accounts for a fee.
+Factor
+Customers send The factor pays an agreed-upon
+payment to the percentage of the accounts
+factor receivable to the firm.
+Customer
+Firm
+Goods
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.8 3 a
+Factoring arrangement can be either on a recourse basis or on a non-recourse
+basis:
+- Recourse: In case factor is unable to collect the amount from receivables then,
+factor can turn back the same to the organization for resolution (which
+generally is by replacing those receivables with new receivables)
+- Non-Recourse: The factor bears the ultimate risk of loss in case of default and
+hence in such cases they charge higher commission.
+There are a number of financial institutions providing factoring services in India.
+Some commercial banks and other financial agencies provide this service. The
+biggest advantages of factoring are the immediate conversion of receivables into
+cash and predicted pattern of cash flows. Financing receivables with the help of
+factoring can help a company having liquidity without creating a net liability on
+its financial condition and hence no impact on debt equity ratio. Besides,
+factoring is a flexible financial tool providing timely funds, efficient record keepings
+and effective management of the collection process. This is not considered as a
+loan. There is no debt repayment and hence no compromise to balance sheet, no
+long-term agreements or delays associated with other methods of raising capital.
+Factoring allows the firm to use cash for the growth needs of business.
+The basic format of evaluating factoring proposal is given as under:
+Statement showing the Evaluation of Factoring Proposal
+Particulars `
+A. Annual Savings (Benefit) on taking Factoring Service
+Cost of credit administration saved ………...
+Bad debts avoided …………
+Interest saved due to reduction in average collection …………
+period (Wherever applicable)
+[Cost of Annual Credit Sales × Rate of Interest × (Present
+Collection Period – New Collection Period)/360* days]
+Total ………..
+© The Institute of Chartered Accountants of India
+a
+9.84 FINANCIAL MANAGEMENT
+B. Annual Cost of Factoring to the Firm:
+Factoring Commission [Annual credit Sales × % of ………..
+Commission (or calculated annually)]
+Interest Charged by Factor on advance (or calculated ………...
+annually )
+[Amount available for advance or (Annual Credit Sales –
+Factoring Commission – Factoring Reserve)] ×
+Collection Period (days)
+[ × Rate of Interest]
+360*
+Total ………..
+C. Net Annual Benefits/Cost of Factoring to the Firm: A-B
+Rate of Effective Cost of Factoring to the Firm
+Net Annual cost of Factoring
+= ×100 or
+Amount available for advance
+Net Annual cost of Factoring
+= ×100
+Advances to be paid
+Advances to be paid = (Amount available for advance –
+Interest deducted by factor)
+*1 Year is taken as 360 days
+Advise:
+1. The company should avail Factoring services if rate of effective Cost of
+Factoring to the firm is less than the existing cost of borrowing or if availing
+services of factoring results in to positive Net Annual Benefits.
+2. The company should not avail Factoring services if the Rate of Effective Cost
+of Factoring to the Firm is more than the existing cost of borrowing.
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.8 5 a
+ILLUSTRATION 15
+A Factoring firm has credit sales of ` 360 lakhs and its average collection period is 30
+days. The financial controller estimates, bad debt losses are around 2% of credit sales.
+The firm spends ` 1,40,000 annually on debtor’s administration. This cost comprises
+of telephonic and fax bills along with salaries of staff members. These are the avoidable
+costs. A Factoring firm has offered to buy the firm’s receivables. The factor will charge
+1% commission and will pay an advance against receivables on an interest @15% p.a.
+after withholding 10% as reserve. ANALYSE what should the firm do?
+Assume 360 days in a year.
+SOLUTION
+Working notes:
+30
+Average level of receivables = ` 360 lakhs × = 30 lakhs
+360
+Factoring Commission = 1% of ` 30,00,000 = ` 30,000
+Reserve = 10% of ` 30,00,000 = ` 3,00,000
+Total (i) = ` 3,30,000
+Thus, the amount available for advance is
+Average level of receivables ` 30,00,000
+Less: Total (i) from above ` 3,30,000
+(ii) ` 26,70,000
+Less: Interest @ 15% p.a. for 30 days ` 33,375
+Net Amount of Advance available. ` 26,36,625
+Evaluation of Factoring Proposal
+Particulars ` `
+A. Savings (Benefit) to the firm
+Cost of Credit administration ` 1,40,000 ` 1,40,000
+Cost of bad-debt losses (0.02 × 360 lakhs) ` 7,20,000
+Total ` 8,60,000
+© The Institute of Chartered Accountants of India
+a
+9.86 FINANCIAL MANAGEMENT
+B. Cost to the Firm:
+Factoring Commission [Annual credit 360 ` 3,60,000
+` 30,000×
+Sales × % of Commission (or calculated 30
+annually)]
+Interest Charges 360 ` 4,00,500
+` 33,375×
+30
+Total ` 7,60,500
+C. Net Benefits to the Firm: (A-B) ` 99,500
+Advice: Since the savings to the firm exceeds the cost to the firm on account of
+factoring, therefore, the proposal is acceptable.
+20.2 Forfaiting
+Meaning of Forfaiting
+‘Forfait’ is a French term which means “relinquish a right”. Forfaiting is an
+arrangement of bill discounting in which a financial institution or bank buys the
+trade bills (invoices) or trade receivables from exporters of goods or services, where
+the exporter relinquish his right to receive payment from importer. Financial
+Institutions or banks provides immediate finance to exporter ‘without recourse’
+basis in which risk and rewards related with the bills/ receivables transferred to the
+financial institutions/ banks. It is a unique credit facility arrangement where an
+overseas buyer (importer) can open a "letter of credit" (or other negotiable
+instruments) in favour of the exporter and can import goods and services on
+deferred payment terms.
+Functions of Forfaiting
+The functionality can be understood in the following manner:
+(i) Exporter sells goods or services to an overseas buyer.
+(ii) The overseas buyers i.e. the importer on the basis trade bills and import
+documents draws a letter of credit (or other negotiable instruments) through
+its bank (known as importer’s bank).
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.8 7 a
+(iii) The exporter on receiving the letter of credit (or other negotiable instruments)
+approaches to its bank (known as exporter’s bank).
+(iv) The exporter’s bank buys the letter of credit (or other negotiable instruments)
+‘without recourse basis’ and provides the exporter the payment for the bill.
+1. Exporter sells Goods/ Services
+2. Importer draws Letter of Credit Importer
+Exporter
+3. Exporter approaches bank Exporter’s bank
+4. Bank pays the Exporter
+Features of Forfaiting
+The Salient features of forfaiting are:
+• It motivates exporters to explore new geographies as payment is assured.
+• An overseas buyer (importer) can import goods and services on deferred
+payment terms.
+• The exporter enjoys reduced transaction costs and complexities of
+international trade transactions.
+• The exporter gets to compete in the international market and can continue
+to put his working capital to good use to scale up operations.
+• While importers avail of forfaiting facility from international financial
+institutions in order to finance their imports at competitive rates.
+Example of Forfaiting:
+Exim Bank of India’s ‘Buyer’s Credit’ is an example of forfaiting arrangement. Buyer’s
+Credit programme facilitates exports for SMEs by providing credit to overseas
+buyer to import goods from India. It is offering financing of capital goods or
+services on deferred payment terms and provides non-recourse finance to Indian
+© The Institute of Chartered Accountants of India
+a
+9.88 FINANCIAL MANAGEMENT
+exporters by converting deferred credit contract into cash contract. It extends
+advance payments to Indian exporters on behalf of the overseas buyer.
+The following is a diagrammatic illustration of Exim’s Buyer’s Credit:
+(Source: https://www.eximbankindia.in/buyers-credit)
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.8 9 a
+21. INNOVATIONS IN RECEIVABLE MANAGEMENT
+During the recent years, a number of tools, techniques, practices and measures
+have been invented to increase effectiveness in accounts receivable management.
+Following are the major determinants for significant innovations in accounts
+receivable management and process efficiency.
+1. Re-engineering Receivable Process: In some of the organizations real cost
+reductions and performance improvements have been achieved by re-
+engineering in accounts receivable process. Re-engineering is a fundamental
+re-think and re-design of business processes by incorporating modern
+business approaches. The nature of accounts receivables is such that decisions
+made elsewhere in the organization are likely to affect the level of resources
+that are expended on the management of accounts receivables.
+The following aspects provide an opportunity to improve the management of
+accounts receivables:
+(a) Centralisation: Centralisation of high nature transactions of accounts
+receivables and payable is one of the practices for better efficiency. This
+focuses attention on specialized groups for speedy recovery.
+(b) Alternative Payment Strategies: Alternative payment strategies in
+addition to traditional practices result into efficiencies in the
+management of accounts receivables. It is observed that payment of
+accounts outstanding is likely to be quicker where a number of payment
+alternatives are made available to customers. Besides, this convenient
+payment method is a marketing tool that is of benefit in attracting and
+retaining customers. The following alternative modes of payment may
+also be used along with traditional methods like Cheque Book etc., for
+making timely payment, added customer service, reducing remittance
+processing costs and improved cash flows and better debtor turnover.
+(i) Direct debit: I.e., authorization for the transfer of funds from the
+purchaser’s bank account.
+(ii) Integrated Voice Response (IVR): This system uses human
+operators and a computer-based system to allow customers to
+© The Institute of Chartered Accountants of India
+a
+9.90 FINANCIAL MANAGEMENT
+make payment over phone. This system has proved to be
+beneficial in the organisations processing a large number of
+payments regularly.
+(iii) Collection by a third party: The payment can be collected by an
+authorized external firm. The payments can be made by cash,
+cheque, credit card or Electronic fund transfer. Banks may also be
+acting as collecting agents of their customers and directly
+depositing the collections in customers’ bank accounts.
+(iv) Lock Box Processing: Under this system an outsourced partner
+captures cheques and invoice data and transmits the file to the
+client firm for processing in that firm’s systems.
+(v) Payments via Internet using fund transfer methods like RTGS,
+NEFT, IPMS UPIs, App based payment like Paytm, Phone Pe, etc.
+(c) Customer Orientation: Where individual customers or a group of
+customers have some strategic importance to the firm a case study
+approach may be followed to develop good customer relations. A
+critical study of this group may lead to formation of a strategy for
+prompt settlement of debt.
+2. Evaluation of Risk: Risk evaluation is a major component in the
+establishment of an effective control mechanism. Once risks have been
+properly assessed controls can be introduced to either contain the risk to an
+acceptable level or to eliminate them entirely. This also provides an
+opportunity for removing inefficient practices. This involves a re-think of
+processes and questioning the way that tasks are performed. This also opens
+the way for efficiency and effectiveness benefits in the management of
+accounts receivables.
+3. Use of Latest Technology: Technological developments now-a-days
+provides an opportunity for improvement in accounts receivables process.
+The major innovations available are the integration of systems used in the
+management of accounts receivables, the automation and the use of e-
+commerce.
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.9 1 a
+(a) E-commerce refers to the use of computer and electronic
+telecommunication technologies, particularly on an inter-
+organisational level, to support trading in goods and services. It uses
+technologies such as Electronic Data Inter-change (EDI), Electronic Mail,
+Electronic Funds Transfer (EFT) and Electronic Catalogue Systems to
+allow the buyer and seller to transact business by exchange of
+information between computer application systems such as Amazon,
+Flipkart etc.
+(b) Automated Accounts Receivable Management Systems: Now-a-
+days all the big companies develop and maintain automated receivable
+management systems. Manual systems of recording the transactions
+and managing receivables are not only cumbersome but ultimately
+costly also. These integrated systems automatically update all the
+accounting records affected by a transaction. For example, if a
+transaction of credit sale is to be recorded, the system increases the
+amount the customer owes to the firm, reduces the inventory for the
+item purchased, and records the sale. This system of a company allows
+the application and tracking of receivables and collections, using the
+automated receivables system allows the company to store important
+information for an unlimited number of customers and transactions,
+and accommodate efficient processing of customer payments and
+adjustments.
+4. Receivable Collection Practices: The aim of debtors’ collection should be to
+reduce, monitor and control the accounts receivable at the same time
+maintain customer goodwill. The fundamental rule of sound receivable
+management should be to reduce the time lag between the sale and
+collection. Any delays that lengthen this span causes receivables to
+unnecessary build up and increase the risk of bad debts. This is equally true
+for the delays caused by billing and collection procedures as it is for delays
+caused by the customer.
+The following are major receivable collection procedures and practices:
+(i) Issue of Invoice.
+(ii) Open account or open-end credit.
+© The Institute of Chartered Accountants of India
+a
+9.92 FINANCIAL MANAGEMENT
+(iii) Credit terms or time limits.
+(iv) Periodic statements and follow ups.
+(v) Use of payment incentives and penalties.
+(vi) Record keeping and Continuous Audit.
+(vii) Export Factoring: Factors provide comprehensive credit management,
+loss protection collection services and provision of working capital to
+the firms exporting internationally.
+(viii) Business Process Outsourcing: This refers to a strategic business tool
+whereby an outside agency takes over the entire responsibility for
+managing a business process like collections in this case.
+5. Use of Financial tools/techniques: The finance manager while managing
+accounts receivables uses a number of financial tools and techniques. Some
+of them have been described hereby as follows:
+(i) Credit analysis: While determining the credit terms, the firm has to
+evaluate individual customers in respect of their credit worthiness and
+the possibility of bad debts. For this purpose, the firm has to ascertain
+credit rating of prospective customers.
+Credit rating: An important task for the finance manager is to rate the
+various debtors who seek credit facility. This involves decisions
+regarding individual parties so as to ascertain how much credit can be
+extended and for how long. In foreign countries specialized agencies
+are engaged in the task of providing rating information regarding
+individual parties. Dun and Broad street is one such source.
+The finance manager has to look into the credit-worthiness of a party
+and sanction credit limit only after he is convinced that the party is
+sound. This would involve an analysis of the financial status of the party,
+its reputation and previous record of meeting commitments.
+The credit manager here has to employ a number of sources to obtain
+credit information. The following are the important sources:
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.9 3 a
+Trade references; Bank references; Credit bureau reports; Past
+experience; Published financial statements; and Salesman’s interview
+and reports.
+Once the credit-worthiness of a client is ascertained, the next question
+is to set a limit of the credit. This credit limit once set can be further
+enhanced as the favorable experience is gained while dealing with that
+client. In all such enquiries, the credit manager must be discreet and
+should always have the interest of high sales in view at the same time
+balancing any risk of non-collection.
+(ii) Credit Granting - Decision tree analysis: The decision whether to
+grant credit or not is a decision involving costs and benefits. When a
+customer pays, the seller makes profit but when he fails to pay the
+amount of cost going into the product is also gone. If the relative
+chances of recovering the dues can be decided, it can form a probability
+distribution of payment or non-payment. If the chances of recovery are
+9 out of 10 then probability of recovery is 0.9 and that of default is 0.1.
+Credit evaluation of a customer shows that the probability of recovery is
+0.9 and that of default is 0.1, the revenue from the order is ` 5 lakhs and
+cost is ` 4 lakhs. The decision is whether credit should be granted or
+not.
+The analysis is presented in the following diagram.
+Pays Probability (0.9) ₹1,00,000
+Grant
+Credit Does not Pay
+₹4,00,000
+Evaluation Probability (0.1)
+Do not Grant
+The weighted net benefit is ` [1,00,000 × 0.9 i.e. 90,000 – 0.1 × 4,00,000 i.e.
+40,000] = 50,000. So, credit should be granted.
+(iii) Control of receivables: Another aspect of management of debtors is the
+control of receivables. Merely setting of standards and framing a credit policy
+© The Institute of Chartered Accountants of India
+a
+9.94 FINANCIAL MANAGEMENT
+is not sufficient; it is, equally important to control receivables by constant
+monitoring and follow ups.
+(iv) Collection policy: Efficient and timely collection of debtors ensures that the
+bad debt losses are reduced to the minimum and the average collection
+period is shorter. If a firm spends more resources on collection of debts, it is
+likely to have smaller bad debts. Thus, a firm must work out the optimum
+amount that it should spend on collection of debtors. This involves a trade-
+off between the level of expenditure on the one hand and decrease in bad
+debt losses and investment in debtors on the other.
+The collection cell of a firm has to work in a manner that it does not create
+too much resentment amongst the customers. On the other hand, it has to
+keep the amount of the outstanding in check. Hence, it has to work in a very
+smoothen manner and diplomatically.
+It is important that clear-cut procedures regarding credit collection are set
+up. Such procedures must answer questions like the following:
+(a) How long should a debtor balance be allowed to exist before collection
+process is started?
+(b) What should be the procedure of follow up with defaulting customer?
+How reminders are to be sent and how should and at what frequency,
+each successive reminder be drafted?
+(c) Should there be collection machinery whereby personal calls by
+company’s representatives are made?
+(d) What should be the procedure for dealing with doubtful accounts? Is
+legal action to be instituted or some escalation matrix to be followed ?
+How should account be handled?
+22. MONITORING OF RECEIVABLES
+Constant monitoring of the current status of receivables is very essential for any
+organization to make sure that its receivables management is as effective as it
+should be. Various steps that constitute constant monitoring are:
+(i) Computation of average age of receivables: It involves computation of
+average collection period.
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.9 5 a
+(ii) Ageing Schedule: When receivables are analysed according to their age,
+the process is known as preparing the ageing schedules of receivables. The
+computation of average age of receivables is a quick and effective method of
+comparing the liquidity of receivables with the liquidity of receivables in the
+past and also comparing liquidity of one firm with the liquidity of the other
+competitive firm. It also helps the firm to predict collection pattern of
+receivables in future. This comparison can be made periodically.
+The purpose of classifying receivables by age groups is to have a closer
+control over the quality of individual accounts. It requires going back to the
+receivables’ ledger where the dates of each customer’s purchases and
+payments are available. The ageing schedule, by indicating a tendency for
+old accounts to accumulate, provides a useful supplement to average
+collection period of receivables/sales analysis. Because an analysis of
+receivables in terms of associated dates of sales enables the firm to recognise
+the recent increases, and slumps in sales. To ascertain the condition of
+receivables for control purposes, it may be considered desirable to compare
+the current ageing schedule with an earlier ageing schedule in the same firm
+and also to compare this information with the experience of other firms. The
+following is an illustration of the ageing schedule of receivables:-
+Ageing Schedule
+Age Classes As on 30th June, 2022 As on 30th September, 2022
+(Days)
+Month Balance of Percentage Month of Balance of Percentage
+of Sale Receivables to total Sale Receivables to total
+(` ) (` )
+1-30 June 41,500 11.9 September 1,00,000 22.7
+31-60 May 74,200 21.4 August 2,50,000 56.8
+61-90 April 1,85,600 53.4 July 48,000 10.9
+91-120 March 35,300 10.2 June 40,000 9.1
+121 and more Earlier 10,800 3.1 Earlier 2,000 0.5
+3,47,400 100 4,40,000 100
+© The Institute of Chartered Accountants of India
+a
+9.96 FINANCIAL MANAGEMENT
+The above ageing schedule shows a substantial improvement in the liquidity
+of receivables for the quarter ending September, 2022 as compared with the
+liquidity of receivables for the quarter ending June, 2022. It could be possible
+due to greater collection efforts of the firm.
+(iii) Debt Collection Programme:
+(a) Monitoring the state of receivables.
+(b) Intimation to customers when due date approaches.
+(c) E-mail and telephonic advice to customers on the due date.
+(d) Reminding the legal recourse on overdue A/cs and follow escalation
+matrix if available.
+(e) Legal action on overdue A/cs.
+The following diagram shows the relationship between collection expenses
+and bad debt losses which have to be established as initial increase in
+collection expenses may have only a small impact on bad debt losses.
+ILLUSTRATION 16
+Mosaic Limited has current sales of ` 15 lakhs per year. Cost of sales is 75 per cent of
+sales and bad debts are one per cent of sales. Cost of sales comprises 80 per cent variable
+costs and 20 per cent fixed costs, while the company’s required rate of return is 12 per
+cent. Mosaic Limited currently allows customers 30 days’ credit, but is considering
+increasing this to 60 days’ credit in order to increase sales.
+© The Institute of Chartered Accountants of India
+MANAGEMENT OF WORKING CAPITAL 9.9 7 a
+It has been estimated that this change in policy will increase sales by 15 per cent, while
+bad debts will increase from one per cent to four per cent. It is not expected that the policy
+change will result in an increase in fixed costs and creditors and stock will be unchanged.
+Should Mosaic Limited introduce the proposed policy? ANALYSE (Assume a 360 days year)
+SOLUTION
+New level of sales will be 15,00,000  1.15 = ` 17,25,000
+Variable costs are 80%  75% = 60% of sales
+Contribution from sales is therefore 40% of sales
+Fixed Cost are 20% × 75% = 15% of sales
+Particulars ` `
+Proposed investment in debtors = Variable Cost +
+Fixed Cost* = (17,25,000 × 60%) + (15,00,000 × 15%)
+60
+= (10,35,000 + 2,25,000) ×
+360
+2,10,000
+Current investment in debtors = [(15,00,000  60%)
+30
++ (15,00,000 × 15%)] ×
+360
+93,750
+Increase in investment in debtors 1,16,250
+Increase in contribution = 15%  15,00,000  40% 90,000
+New level of bad debts = (17,25,000  4% ) 69,000
+Current level of bad debts (15,00,000 × 1%) 15,000
+Increase in bad debts (54,000)
+Additional financing costs = 1,16,250  12% = (13,950)
+Savings by introducing change in policy 22,050
+* Fixed Cost is taken at existing level in case of proposed investment as well
+Advise: Mosaic Limited should introduce the proposed policy.
+© The Institute of Chartered Accountants of India

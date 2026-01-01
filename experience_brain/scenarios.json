@@ -1,0 +1,10 @@
+[
+  {
+    "condition": "44AD && turnover_close_to_limit",
+    "advice": "Turnover 2 crore ke close hai, next year risk ho sakta hai"
+  },
+  {
+    "condition": "gst && composition_possible",
+    "advice": "Composition scheme cost aur compliance dono kam karega"
+  }
+]

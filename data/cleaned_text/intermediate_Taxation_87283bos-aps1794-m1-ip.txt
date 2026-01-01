@@ -1,0 +1,1364 @@
+Intermediate Course
+Study Material
+(Modules 1 & 2)
+P 3
+APER
+Taxation
+Section – A: Income-tax Law
+[As amended by the Finance Act, 2025]
+Assessment Year 2026-27
+(Relevant for May, 2026, September, 2026
+and January, 2027 Examinations)
+MODULE – 1
+BOARD OF STUDIES (ACADEMIC)
+THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA
+©The Institute of Chartered Accountants of India
+ii
+This Study Material has been prepared by the faculty of the Board of Studies
+(Academic). The objective of the Study Material is to provide teaching material to
+the students to enable them to obtain knowledge in the subject. In case students
+need any clarification or have any suggestion for further improvement of the
+material contained herein, they may write to the Joint Director, Board of Studies
+(Academic).
+All care has been taken to provide interpretations and discussions in a manner
+useful for the students. However, the Study Material has not been specifically
+discussed by the Council of the Institute or any of its committees and the views
+expressed herein may not be taken to necessarily represent the views of the Council
+or any of its Committees.
+Permission of the Institute is essential for reproduction of any portion of this
+material.
+© THE INSTITUTE OF CHARTERED ACCOUNTANTS OF INDIA
+All rights reserved. No part of this book may be reproduced, stored in a retrieval
+system, or transmitted, in any form, or by any means, electronic, mechanical,
+photocopying, recording, or otherwise, without prior permission, in writing, from the
+publisher.
+Basic draft of this publication was prepared by CA. (Dr.) Rashmi Goel.
+Edition : July, 2025
+Committee/Department : Board of Studies (Academic)
+E-mail : bosnoida@icai.in
+Website : www.icai.org
+Price : ` /- (For All Modules)
+ISBN No. :
+Published by : The Publication & CDS Directorate on behalf of
+The Institute of Chartered Accountants of India,
+ICAI Bhawan, Post Box No. 7100,
+Indraprastha Marg, New Delhi 110 002 (India)
+Printed by :
+©The Institute of Chartered Accountants of India
+iii
+BEFORE WE BEGIN…..
+BoS – Value added Study Materials
+The Board of Studies is the department which serves as the Institute’s interface with
+its students. BoS leaves no stone unturned to provide the best-in-class services to
+you in terms of value-added study materials wherein the concepts and provisions
+are explained in lucid language with illustrations and examples to aid
+understanding the application of concepts and provisions. Test Your Knowledge
+Questions at the end of each chapter contain questions which will hone your
+analytical skills. BoS also publishes Saransh wherein the concepts and provisions
+are presented in attractive colours in the form of tables, diagrams and flow charts
+for facilitating easy retention and quick revision of topics, Revision Test Papers to
+assist you in revising your concepts and updating yourself and Mock Test Papers
+to enable you to assess your level of preparedness for the examination.
+Professional Knowledge and Skills required at Intermediate Level
+At the Intermediate Level, you are expected to not only acquire professional
+knowledge but also the ability to apply such knowledge in problem solving. The
+process of learning should also help you inculcate the requisite professional skills,
+i.e., the intellectual skills and communication skills, necessary for achieving the
+desired professional competence.
+Significant Components of Income-tax Law
+Taxation is one of the core competence areas of chartered accountants. The subject
+of “Taxation” at the Intermediate level is divided into two sections, namely, Section
+A: Income-tax law and Section B: Goods and Services Tax. Income-tax is a direct
+tax i.e., it is a tax levied directly on the income of a person. Income-tax law, at the
+Intermediate level, largely involves application of provisions of the Income-tax Act,
+1961 in problem solving. The tax laws of the country undergo significant changes
+every year on the passing of the Finance Act of that year. Apart from these
+significant amendments ushered in every year through the Finance Act,
+notifications and circulars are also issued from time to time by the Central Board
+of Direct Taxes (CBDT), the statutory authority in charge with the administration of
+direct taxes, to implement the provisions of the Act and clarify issues regarding the
+©The Institute of Chartered Accountants of India
+iv
+meaning and scope of certain provisions. Thus, the Income-tax Act, 1961, the
+Income-tax Rules, 1962, circulars and notifications issued by the CBDT are the
+significant components of income-tax law.
+Scope of Coverage of the subject – Read the Syllabus along with Study Guidelines
+The syllabus of the subject “Income-tax law” has to be read along with the Study
+Guidelines. The Study Guidelines specify the topic-wise exclusions from the
+syllabus. The provisions of the excluded sections are not discussed in the Study
+Material. However, a reference may have been made to these sections at certain
+places either by way of a footnote or otherwise, wherever required. As regards
+section 10, the Study Guidelines specify the topic-wise inclusions.
+Know the relevant Finance Act and Assessment Year applicable for Examination
+This Study Material on Income-tax law is based on the provisions of income-tax law
+as amended by the Finance Act, 2025, and the significant notifications and circulars
+issued and legislative amendments made upto 15th July, 2025. The computational
+problems have been solved on the basis of the provisions of income-tax law
+applicable for A.Y.2026-27. The Study Material is, therefore, relevant for May, 2026,
+September, 2026 and January, 2027 examinations. The amendments made by the
+Finance Act, 2025, latest notifications/circulars are indicated in italics/bold italics
+in the Study Material.
+The significant notifications/circulars issued and other legislative amendments, if
+any, made upto 31.10.2025, 28.2.2026 and 30.6.2026 but not covered in this
+material, relevant for May, 2026, September, 2026 and January, 2027 examinations,
+respectively, will be webhosted as Statutory Update at the BoS Knowledge Portal.
+Framework of the Study Material – Two Modules with Five Sections comprising
+of Nine Chapters
+Efforts have been made to present the complex law of income-tax in a lucid manner.
+Care has been taken to present the chapters in a logical sequence to facilitate easy
+understanding by the students. The nine Chapters in the Study Material are
+grouped into five Sections, namely, Sections I to V and weightages are assigned to
+each Section. The Section-wise weightages and Skill-wise weightages would be
+webhosted separately at the BOS Knowledge Portal. The Study Material is divided
+into two modules - Module 1 comprises of chapters covered in Sections I and II
+and Module 2 comprises of chapters covered in Sections III, IV and V.
+©The Institute of Chartered Accountants of India
+v
+Module Section Chapters
+1 Section I Chapter 1 Basic Concepts
+Chapter 2 Residential Status and Scope of Total
+Income
+Section II Chapter 3 Heads of Income
+2 Section III Chapter 4 Income of other persons included in
+assessee’s total income
+Chapter 5 Aggregation of Income, Set-off and Carry
+Forward of Losses
+Chapter 6 Deductions from Gross Total Income
+Section IV Chapter 7 Advance Tax, Tax Deduction at Source and
+Tax Collection at Source
+Chapter 8 Provisions for filing Return of Income and
+Self-assessment
+Section V Chapter 9 Income-tax Liability - Computation and
+Optimisation
+Special features of the Study Material – Section Overview, Scenario and
+Crossword Puzzle
+Each of the five Sections begin with a Section Overview followed by an interesting
+Scenario. Crossword Puzzles have been included in Sections I to IV. These are the
+special features of this Study Material.
+Elements of About each Element
+each Section
+1. Section In order to ensure that you have an enhanced learning
+Overview experience, Overview of each Section is given before the
+chapters in that section. The Section Overview contains a
+broad description of the provisions which would be
+covered in the chapters comprised therein.
+©The Institute of Chartered Accountants of India
+vi
+2. Scenario In each Section, learning commences with a Scenario which
+is essentially a story which is later divided into components
+and "Points to Ponder" are raised in respect of each
+component thereof to instill curiosity and interest in you.
+After reading the Scenario and the “Points to Ponder”
+raised in respect thereof, you are expected to read the
+chapters in that Section, analyze the tax consequences and
+write your responses in the space provided in the last
+column of the table against the respective Scenario
+component. By relating the various components of the
+Scenario to the relevant provisions of income-tax law, you
+would be able to grasp the provisions quickly and
+appreciate the application of the provisions in different
+situations.
+The Scenario in Section V comprising of “Chapter 9
+Income-tax Liability – Computation and Optimisation”
+requires integration of your learning in the first eight
+chapters to compute the total income and tax liability of
+an individual under the alternative tax regimes by filling up
+the blank spaces in the income computation sheet and tax
+computation sheet forming part thereof. Thereafter, based
+on the computation, you are required to write your
+response as to which tax regime is more beneficial for the
+individual. Through this exercise, you will be able to
+effectively comprehend the manner of computation of
+total income and tax liability under the alternative tax
+regimes.
+3. Crossword There is no doubt that use of gamification will make
+Puzzle learning more interesting. In order to make learning of
+income-tax law more engaging and enjoyable, Crossword
+puzzles have been included in Sections I to IV, which you
+have to solve after reading the Chapters in the Section.
+©The Institute of Chartered Accountants of India
+vi i
+Framework of Chapters – Uniform Structure comprising of specific components
+The various chapters/units of each subject at the Intermediate level have been
+structured uniformly and comprises of the following components:
+Components of About the component
+each Chapter
+1. Learning Learning outcomes which you need to demonstrate after
+Outcomes learning each topic have been detailed in the first page of
+each chapter/unit. Demonstration of these learning
+outcomes would help you to achieve the desired level of
+technical competence
+2. Chapter As the name suggests, the flow chart/table/diagram given
+Overview at the beginning of each chapter would give a broad
+outline of the contents covered in the chapter.
+3. Proforma for Chapter 3 Heads of Income has five units, each unit dealing
+computation of with a particular head of income. Units 1,3,4 and 5 begin
+income under with a detailed proforma for computation of income under
+different heads that head. The proforma has been given separately for
+computation under the default tax regime and optional tax
+regime in Units 1 and 3.
+4. Content The concepts and provisions of income-tax law are
+explained in a student-friendly manner with the aid of
+examples/illustrations/diagrams/flow charts. Diagrams
+and Flow charts would help you understand and retain the
+concept/provision learnt in a better manner. Examples and
+illustrations would help you understand the application of
+concepts/provisions. These value additions would, thus,
+help you develop conceptual clarity and get a good grasp
+of the topic.
+5. Let us A summary of the chapter is given at the end to help you
+Recapitulate revise what you have learnt. It would especially facilitate
+quick revision of the chapter the day before the
+examination.
+©The Institute of Chartered Accountants of India
+viii
+6. Test Your The questions and answers at the end of each chapter
+Knowledge would help you to apply what you have learnt in problem
+solving, and, thus, sharpen your application skills. In effect,
+it would test your understanding of concepts/provisions as
+well as your ability to apply the concepts/provisions learnt
+in solving problems and addressing issues.
+We hope that these student-friendly features in the Study Material makes your
+learning process more enjoyable, enriches your knowledge and sharpens your
+application skills.
+Happy Reading and Best Wishes!
+©The Institute of Chartered Accountants of India
+ix
+SYLLABUS
+PAPER – 3 : TAXATION
+(One paper ─ Three hours – 100 Marks)
+SECTION A: INCOME TAX LAW (50 MARKS)
+Objective:
+(a) To develop an understanding of the provisions of income-tax law
+(b) To acquire the ability to apply such provisions to solve problems and address
+application-oriented issues.
+Contents:
+1. Basic Concepts
+(i) Income-tax law: An introduction
+(ii) Significant concepts in income-tax law, including person, assessee,
+previous year, assessment year, income, agricultural income
+(iii) Basis of Charge
+(iv) Procedure for computation of total income and tax payable in case of
+individuals
+2. Residential status and scope of total income
+(i) Residential status
+(ii) Scope of total income
+3. Heads of income and the provisions governing computation of income under
+different heads
+(i) Salaries
+(ii) Income from house property
+(iii) Profits and gains of business or profession
+(iv) Capital gains
+(v) Income from other sources
+©The Institute of Chartered Accountants of India
+x
+4. Provisions relating to clubbing of income, set-off or carry forward and set-off
+of losses, deductions from gross total income
+5. Advance Tax, Tax deduction at source and tax collection at source
+6. Provisions for filing return of income and self-assessment
+7. Computation of total income and income-tax payable by an individual under
+the alternative tax regimes under the Income-tax Act, 1961 to optimise tax
+liability
+Note: If any new legislation(s) are enacted in place of an existing legislation(s), the
+syllabus will accordingly include the corresponding provisions of such new
+legislation(s) in the place of the existing legislation(s) with effect from the date to
+be notified by the Institute. Similarly, if any existing legislation(s) on income tax law
+ceases to be in force, the syllabus will accordingly exclude such legislation(s) with
+effect from the date to be notified by the Institute.
+Further, the specific inclusions/exclusions in any topic covered in the syllabus will
+be effected by way of Study Guidelines every year, if required. Specific
+inclusions/exclusions in a topic may also arise due to additions/deletions made
+every year by the Annual Finance Act.
+SECTION B: GOODS AND SERVICES TAX (50 MARKS)
+Objective:
+(a) To develop an understanding of the provisions of goods and services tax law.
+(b) To acquire the ability to apply such provisions to address/solve issues in
+moderately complex scenarios.
+Contents:
+1. GST Laws: An introduction including Constitutional aspects
+2. Levy and collection of CGST and IGST
+(i) Application of CGST/IGST law
+(ii) Concept of supply including composite and mixed supplies
+(iii) Charge of tax including reverse charge
+(iv) Exemption from tax
+(v) Composition levy
+©The Institute of Chartered Accountants of India
+xi
+3. Basic concepts of:
+(i) Classification
+(ii) Place of supply
+(iii) Time of supply
+(iv) Value of supply
+(v) Input tax credit
+4. Computation of GST liability
+5. Registration
+6. Tax invoice; Credit and Debit Notes; Electronic way bill
+7. Accounts and Records
+8. Returns
+9. Payment of tax
+Note – If any new legislation(s) is enacted in place of an existing legislation(s), the
+syllabus will accordingly include the corresponding provisions of such new
+legislation(s) in place of the existing legislation(s) with effect from the date to be
+notified by the Institute. Similarly, if any existing legislation ceases to have effect,
+the syllabus will accordingly exclude such legislation with effect from the date to
+be notified by the Institute. Students shall not be examined with reference to any
+particular State GST Law.
+Consequential/corresponding amendments made in the provisions of the Goods
+and Services Tax laws covered in the syllabus of this paper which arise out of the
+amendments made in the provisions not covered in the syllabus will not form part
+of the syllabus. Further, the specific inclusions/exclusions in the various topics
+covered in the syllabus will be effected every year by way of Study Guidelines. The
+specific inclusions/exclusions may also arise due to additions/ deletions every year
+by the annual Finance Act.
+©The Institute of Chartered Accountants of India
+xii
+STUDY GUIDELINES
+Paper-3A: Income-tax Law
+List of topic-wise exclusions from the syllabus
+Topics of the Exclusions
+Syllabus
+(Provisions which are excluded from the
+corresponding topic of the Syllabus)
+1. Basic Concepts -
+2. Residential Section 9A - Certain activities not to constitute business
+status and scope connection in India
+of total income
+3. Heads of
+income and the
+provisions
+governing
+computation of
+income under
+different heads
+S ala ries -
+I nc ome from -
+house property
+P ro fits and 1. Income computation and disclosure standards (ICDSs)
+gains of notified under section 145 and the related provisions in
+business or the Income-tax Act, 1961;
+profession
+2. The provisions contained in the following sections given
+hereunder:
+Section Particulars
+33AB Tea Development Account/ Coffee
+Development Account/ Rubber
+Development Account
+33ABA Site Restoration Fund
+35(2AB) Expenditure on scientific research on in-
+house research and development facility by
+a company engaged in business of bio-
+technology or manufacturing of article or
+thing etc.
+©The Institute of Chartered Accountants of India
+xii i
+35ABA Expenditure for obtaining right to use
+spectrum for telecommunication services
+35ABB Expenditure for obtaining licence to operate
+telecommunication services
+35CCA Expenditure by way of payment to
+associations and institutions for carrying
+out rural development programmes
+35CCC Expenditure on agricultural extension
+project
+35CCD Expenditure on skill development project
+35DD Amortisation of expenditure in case of
+amalgamation or demerger
+35E Deduction of expenditure on prospecting
+and development of certain minerals
+36(1)(ia)/ • Insurance premium paid by a Federal
+(vi)/(viia)/ Milk Co-operative Society [Section
+(viii)/(xii)/ 36(1)(ia)]
+(xiv)/ (xvii) • Allowance for animals used for the
+purposes of business or profession,
+otherwise than as stock in trade [Section
+36(1)(vi)]
+• Special provision for bad and doubtful
+debts made by Banks, Public Financial
+Institution, State Financial Corporation,
+State Industrial Investment Corporation
+[Section 36(1)(viia)]
+• Deduction for Special Reserve created
+and maintained by Specified Entities
+engaged in eligible business [Section
+36(1)(viii)]
+• Deduction for expenditure incurred by
+entities established under any Central,
+State or Provincial Act [Section 36(1)(xii)]
+• Deduction of contribution by a public
+financial institution to Credit guarantee
+fund trust for small industries [Section
+36(1)(xiv)]
+©The Institute of Chartered Accountants of India
+xiv
+• Deduction of expenditure incurred by a
+co-operative society for purchase of
+sugarcane at price fixed by the
+Government [Section 36(1)(xvii)]
+40(a)(ib) Consideration paid or payable to a non-
+resident for specified service on which
+equalization levy is deductible under
+Chapter VIII of the Finance Act, 2016 and
+such levy has not deducted or after
+deduction has not been paid on or before
+the due date of filing return of Income
+40(a)(iib) Any amount paid by way of royalty, licence
+fee, service fee, privilege fee, service
+charge, etc., which is levied exclusively on,
+or any amount appropriated, directly or
+indirectly, from a State Government
+undertaking by the State Government (SG)
+40(ba) Any payment of interest, salary, bonus,
+commission or remuneration by AoP or BoI
+to a member of such AoP or BoI
+42 Special provisions for deduction in case of
+business for prospecting etc. for mineral oil
+43C Special Provision for Computation of Cost
+of Acquisition of Certain Assets
+43D Special Provision in case of income of Public
+Financial Institutions, public companies etc.
+44 Insurance Business
+44A Special provision for deduction in the case
+of trade, professional or similar association
+44B to • Special provision for computing the
+44DB profits and gains of shipping business
+other than cruise shipping in case of
+non-residents [Section 44B]
+• Special provision for computing profits
+and gains in connection with the
+business of exploration etc., of mineral
+oils [Section 44BB]
+• Special provision for computing profits
+and gains of the business of operation of
+©The Institute of Chartered Accountants of India
+xv
+aircraft in the case of non-residents
+[Section 44BBA]
+• Special provision for computing profits
+and gains of foreign companies engaged
+in the business of civil construction etc.
+in certain turnkey power projects
+[Section 44BBB]
+• Special provision for computing profits
+and gains of business of operation of
+cruise ships in case of non-residents
+[Section 44BBC]
+• Special provisions for computing profits
+and gains of non-residents engaged in
+business of providing services or
+technology for setting up an electronics
+manufacturing facility or in connection
+with manufacturing or producing
+electronic goods, article or thing in India
+[Section 44BBD]
+• Deduction of head office expenditure in
+the case of non-residents [Section 44C]
+• Special provisions for computing income
+by way of royalties etc. in case of non-
+residents [Section 44DA]
+• Special provision for computing deductions
+in the case of business reorganisation of co-
+operative banks [Section 44DB]
+C ap ital gains • Distribution of capital assets or stock in trade on
+dissolution or reconstitution of firm/AOP or BOI
+[Section 9B]
+• Receipts from unit linked insurance policy [Section 45(1B)]
+• Profits or gains arising from transfer made by the
+depository or participant of beneficiary interest in any
+securities [Section 45(2A)]
+• Introduction of capital asset as capital contribution in a
+firm/AOP or BOI [Section 45(3)]
+©The Institute of Chartered Accountants of India
+xvi
+• Distribution of money or capital assets on reconstitution
+of firm/AOP or BOI [Section 45(4)]
+• Taxability of capital gains in case of Specified Agreement
+[Section 45(5A)]
+Section Particulars
+2(42A) Sub-clauses consequent to excluded
+clauses of section 47, sub-clause (he) of
+clause (i) of Explanation 1 relating to
+period of holding of share(s) of a
+company acquired by non-resident on
+redemption of GDRs referred to in
+section 115AC(1)(b) and sub-clause (hg)
+relating to period of holding of unit or
+units in the segregated portfolio and
+sub-clause (hh) relating to period of
+holding of original units or units in the
+main portfolio.
+47(via)/(viaa)/ • Any transfer of a capital asset being a
+share or shares held in an Indian
+(viab)/(vic)/
+company, in a scheme of
+(vica)/(vicb)/
+amalgamation, by amalgamating
+(vicc)/(viia)/
+foreign company to the amalgamated
+(viiaa)/
+foreign company [Section 47(via)]
+(viiab)/
+(viiac)/ • Any transfer of a capital asset, in a
+(viiad)/ scheme of amalgamation of a
+(viiae)/ banking company with a banking
+(viiaf)/(xa)/ institution [Section 47(viaa)]
+(xii)/(xiii)/ • Any transfer, in a scheme of
+(xiiia)/(xiiib)/ amalgamation, of a capital asset,
+(xiv)/(xv)/ being a share of a foreign company
+(xvii)/ [Section 47(viab)]
+(xviii)/(xix)/ • Any transfer in a demerger, of a capital
+(xx)
+asset, being a share or shares held in an
+Indian company, by the demerger
+foreign company to the resulting
+foreign company [Section 47(vic)]
+©The Institute of Chartered Accountants of India
+xv ii
+• Any transfer by a shareholder, in a
+business reorganisation, of a capital
+asset being a share or shares held by
+him in the predecessor co-operative
+bank if the transfer is made in
+consideration of the allotment to him
+of any share or shares in the
+successor co-operative bank or to the
+converted banking company [Section
+47(vicb)]
+• Any transfer in case of a demerger of
+a capital asset, being a share of a
+foreign company [Section 47(vicc)]
+• Any transfer of bonds of an Indian
+company or Global Depository
+Receipts purchased in foreign
+currency referred to in section
+115AC(1) [Section 47(viia)]
+• Any transfer, made outside India, of a
+capital asset being Rupee
+denominated bond of an Indian
+company issued outside India, by a
+non-resident to another non-resident
+[Section 47(viiaa)]
+• Any transfer of a capital asset, being
+GDR, rupee denominated bonds,
+derivative or other notified securities
+by a non-resident in foreign currency
+on a recognized stock exchange
+located in any IFSC [Section 47(viiab)]
+• Any transfer, in a relocation, of a
+capital asset by the original fund to
+the resulting fund [Section 47(viiac)]
+©The Institute of Chartered Accountants of India
+xviii
+• Any transfer by a shareholder or unit
+holder or interest holder, in a
+relocation, of a capital asset being a
+share or unit or interest held by him
+in the original fund in consideration
+for the share or unit or interest in the
+resultant fund [Section 47(viiad)]
+• Any transfer of capital asset by IIFCL
+to an institution established for
+financing the Infrastructure and
+Development, set up under an act of
+Parliament and notified by the
+Central Government [Section
+47(viiae)]
+• Any transfer of capital asset by a
+public sector company to another
+public sector company notified by the
+Central Government or to the Central
+Government or to a State
+Government under a plan approved
+by the Central Government [Section
+47(viiaf)]
+• Any transfer of by way of conversion
+of Foreign Currency Exchangeable
+Bonds into shares or debentures of a
+company [Section 47(xa)]
+• Any transfer of land under a scheme
+prepared and sanctioned under
+section 18 of the Sick Industrial
+Companies (Special Provisions) Act,
+1985, by a sick industrial company
+which is managed by its workers’ co-
+operative [Section 47(xii)]
+©The Institute of Chartered Accountants of India
+xix
+• Any transfer of a membership right by
+a member of recognised stock
+exchange in India for acquisition of
+shares and trading or clearing rights
+in accordance with a scheme for
+demutualization or corporatisation
+approved by SEBI [Section 47(xiiia)]
+• Any transfer of a capital asset or
+intangible asset by a private company
+or unlisted public company to a LLP
+[Section 47(xiiib)]
+• Any transfer of a capital asset or
+intangible asset where a sole
+proprietary concern is succeeded by a
+company [Section 47(xiv)]
+• Any transfer in a scheme for lending
+of any securities under an agreement
+or arrangement which is subject to
+SEBI guidelines [Section 47(xv)]
+• Any transfer of a capital asset being
+share of a SPV to a business trust in
+exchange of units allotted by the trust
+to the transferor [Section 47(xvii)]
+• Any transfer of unit or units by a unit
+holder under consolidated scheme of
+mutual fund [Section 47(xviii)]
+• Any transfer of unit or units by a unit
+holder under consolidated plan of
+mutual fund scheme [Section 47(xix)]
+• Any transfer of a capital asset, being
+an interest in a joint venture, held by
+a public sector company, in exchange
+of share of a company incorporated
+outside India by the Government of a
+foreign State [Section 47(xx)]
+47A Withdrawal of exemption in certain
+cases
+©The Institute of Chartered Accountants of India
+xx
+49 • Sub-sections consequent to
+excluded clauses of section 47
+• Cost of acquisition of share(s) of a
+company acquired by a non-resident
+on redemption of GDRs referred under
+section 115AC(1)(b) [Section
+49(2ABB)]
+• Cost of acquisition of shares in case
+of business reorganization of a co-
+operative bank [Section 49(2E)]
+• Cost of acquisition of a unit or units
+in the segregated portfolio [Section
+49(2AG)]
+• Cost of acquisition of the original
+units held by the unitholder in the
+main portfolio [Section 49(2AH)]
+• Cost of acquisition of capital asset
+transferred by holding to its 100%
+subsidiary Indian company or vice
+versa in case of attraction of section
+47A [Section 49(3)]
+• Cost of acquisition of an asset
+declared under the Income
+Declaration Scheme, 2016 [Section
+49(5)]
+• Cost of acquisition of specified
+capital asset to an assessee, being an
+individual or HUF under Land
+Pooling Scheme in case of transfer of
+reconstituted plot or land after the
+expiry of two years from the end of
+the financial year in which the
+possession was handed over to the
+assessee [Section 49(6)]
+©The Institute of Chartered Accountants of India
+xx i
+• Cost of acquisition of capital asset,
+being share in the project referred
+under section 45(5A) [Section 49(7)]
+• Cost of acquisition of capital asset of
+entities in case of levy of tax on
+accreted income under section
+115TD [Section 49(8)]
+54G Exemption of Capital gains on transfer of
+assets in cases of shifting of industrial
+undertaking from urban area
+54GA Exemption of capital gains on transfer of
+certain capital assets in case of shifting
+of an industrial undertaking from an
+urban area to any SEZ
+55(2)(ab) Cost of acquisition in respect of capital
+asset, being equity share or shares
+allotted to a shareholder of a recognised
+stock exchange of India under a scheme
+for demutualization or corporatization
+I nc ome from Section 56(2)(xii) – Specified sum received by a unit holder
+Other Sources from a business trust during the previous year with respect
+to a unit held by him at any time during the previous year.
+4. Income of other Section 65: Liability of person in respect of income included in
+persons included the income of another person
+in assessee's total
+income
+5. Aggregation of
+Section Particulars
+income; Set-off,
+or carry forward 67A Method of computing a member’s share in
+and set-off of income of association of persons or body of
+losses individuals
+72A Carry forward and set-off of accumulated
+business losses and unabsorbed depreciation
+in certain cases of Amalgamation/ Demerger,
+etc.
+©The Institute of Chartered Accountants of India
+xxii
+72AA Provisions relating to carry forward and set-
+off of accumulated losses and unabsorbed
+depreciation of a –
+- banking company against the profit of a
+banking institution or a company
+subsequent to a strategic disinvestment
+under a scheme of amalgamation; or
+- one or more corresponding new bank with
+any other corresponding new bank; or
+- government company with any other
+government company under a scheme of
+amalgamation
+72AB Provisions relating to carry forward and set
+off of accumulated loss and unabsorbed
+depreciation in business reorganisation of
+co-operative banks
+78 Carry forward and set-off of losses in case of
+change in constitution of firm or succession
+79 Carry forward and set-off of losses in case of
+certain companies
+79A No set off of losses consequent to search,
+requisition and survey
+6. Deductions
+Deductions in respect of certain income:
+from gross total
+income Section Particulars
+80-IA to Profit-linked deductions under Chapter VI-A
+80-IE
+80JJA Deduction in respect of profits and gains from
+business of collecting and processing of bio-
+degradable waste.
+80LA Deduction in respect of certain incomes of
+Offshore Banking units and International
+Financial Services Centers
+80M Deduction in respect of certain inter-
+corporate dividends
+©The Institute of Chartered Accountants of India
+xxi ii
+80P Deduction in respect of income of co-
+operative societies
+80PA Deduction in respect of certain income of
+Producer Companies
+7. Advance tax, tax Section Particulars
+deduction at
+194E Payments to non-resident sportsmen or
+source and tax
+sports associations
+collection at
+194EE Payments in respect of deposits under NSS
+source
+194-IC Payment under specified agreement
+194LB to • Interest income from Infrastructure Debt
+194LD Fund [Section 194LB]
+• Income from units of business trust
+[Section 194LBA]
+• Income in respect of units of investment
+fund [Section 194LBB]
+• Income in respect of investment in
+securitization trust [Section 194LBC]
+• Income by way of interest payable to non-
+residents by Indian company [Section
+194LC]
+• Income by way of interest on certain bonds
+and Government securities payable to a
+Foreign Institutional Investor or a Qualified
+Foreign Investor [Section 194LD]
+194-O Payment of certain sums by e-commerce
+operator to e-commerce participant
+194S Payment on transfer of Virtual digital asset
+195 Other sums (payable to non-residents)
+196A to • Income in respect of units of non-residents
+196D [Section 196A]
+• Income from units referred to in section
+115AB [Section 196B]
+• Income from foreign currency bonds or
+shares of Indian company [Section 196C]
+©The Institute of Chartered Accountants of India
+xxiv
+• Income of Foreign Institutional Investors
+from securities [Section 196D]
+202 Deduction only one mode of recovery
+206CB Processing of statements of tax collected at
+source
+8. Provisions for Sections 139(4A) to 139(4F) dealing with provisions for
+filing return of filing of return of charitable or religious trusts, research
+income and institutions, political party, university, college or other
+self-assessment institution, business trust, investment fund.
+Section Particulars
+139(6) Particulars to be furnished with the Return
+139(6A) Particulars to be furnished with return of
+income in the case of an assessee engaged in
+business or profession
+139C & Power of CBDT to dispense with furnishing
+139D documents etc. with the return and filing of
+return in electronic form
+9. Income-tax Section 5A – Apportionment of income between spouses
+liability - governed by Portuguese Civil Code
+Computation Section 89A - Manner and year of taxation of income of a
+and
+specified person accrued in a specified account
+optimization
+List of topic-wise inclusion of clauses of section 10 in the syllabus
+Topics of the Inclusion
+Syllabus
+(Provisions which are included in the Syllabus)
+1. Basic Concepts Agricultural income [Section 10(1)]
+2. Residential -
+Status and Scope
+of Total Income
+3. Heads of Income
+Salaries Section Particulars
+10(5) Leave travel concession
+©The Institute of Chartered Accountants of India
+xx v
+10(6) Remuneration received by Individuals, who
+are not citizen of India
+10(7) Allowance payable outside India by the
+Government to a citizen of India
+10(10) Gratuity
+10(10A) Commutation of pension
+10(10AA) Leave Encashment
+10(10B) Retrenchment Compensation
+10(10C) Voluntary Retirement Receipts
+10(10CC) Income-tax paid by employer on non-
+monetary perquisite
+10(11) Payment from Statutory Provident Fund or
+PPF
+10(12) Payment from Recognised Provident Fund
+10(13) Payment from Superannuation Fund
+10(13A) House Rent Allowance
+10(14) Special Allowance or benefit to meet
+expenses relating to duties or personal
+expenses
+10(18) Pension received by recipient of gallantry awards
+Income from -
+house property
+Profits and Section Particulars
+gains of
+10(2A) Share income of a partner
+business or
+10(30) Income of Tea Board
+profession
+10(31) Income of Rubber Board and Coffee Board
+Capital Gains Section Particulars
+10(37) Capital gains on compulsory acquisition of
+agricultural land situated within specified
+urban limits
+10(43) Income received in a transaction of reverse
+mortgage
+©The Institute of Chartered Accountants of India
+xxvi
+Income from Section Particulars
+Other Sources
+10(4)(ii) Interest on moneys standing to the credit of
+individual in his NRE A/c
+10(10BC) Compensation received on account of
+disaster
+10(10D) Payment of maturity proceeds by LIC (other
+than ULIPs)
+10(15)(i)/ Interest income arising to certain persons
+(vi)/(vii)
+10(16) Educational scholarship
+10(17) Payment to MPs & MLAs
+10(17A) Awards for literary, scientific and artistic
+works and other awards by the Government
+10(19) Family pension received by
+widow/children/nominated heirs of armed
+forces members
+4. Income of other Minor's income included in the hands of parent
+persons included [Section 10(32)]
+in assessee's total
+income
+5. Aggregation of -
+income; Set-off,
+or carry forward
+and set-off of
+losses
+6. Deductions from Section Particulars
+gross total
+10(11A) Payment from Sukanya Samriddhi Account
+income
+10(12A) Payment from NPS Trust to an assessee on
+closure of his account or on his opting out
+of the pension scheme
+10(12B) Payment from NPS Trust to an employee on
+partial withdrawal
+©The Institute of Chartered Accountants of India
+xxv ii
+10(12BA) Payment from NPS Trust to an assessee,
+being parent or guardian of a minor, on
+partial withdrawal
+10(12C) Payment from Agniveer Corpus Fund to a
+person enrolled under Agnipath Scheme or
+to his nominee
+10AA Tax holiday for units established in SEZ
+7. Advance tax, tax -
+deduction at
+source and tax
+collection at
+source
+8. Provisions for -
+filing return of
+income and self-
+assessment
+9. Income-tax Amount received by a member from the income of HUF
+liability - [Section 10(2)]
+Computation and
+optimisation
+Note - As far as the Income-tax Rules, 1962 are concerned, only the significant Rules
+included in the respective chapters of the Study Material as well as in the Statutory
+Update for May, 2026, September, 2026 and January, 2027 examinations,
+respectively, would be relevant at the Intermediate level. Even in respect of those
+sections and rules which are included in the syllabus, the coverage is restricted to the
+extent of the content discussed in the Study Material and Statutory Update.
+©The Institute of Chartered Accountants of India
+xxviii
+Highlights of Significant Changes in the Study Material
+This edition of the study material on Income-tax Law has been meticulously
+updated in line with the Income-tax Law, as amended by the Finance Act, 2025
+along with significant Notifications and Circulars issued upto 15.07.2025. It is
+specifically designed for A.Y. 2026-27 and is applicable for May 2026, September
+2026 and January 2027 examinations.
+The amendments made by the Finance Act, 2025, significant Notifications and
+Circulars issued upto 15.07.2025 have been incorporated in this material.
+Accordingly,
+ the content including tabular presentations, diagrams, flow charts etc have
+been added, deleted, modified on the basis of provisions of income-tax law
+applicable for A.Y. 2026-27.
+ Additionally, examples, illustrations given during the discussion and "Test
+Your Knowledge" questions have been updated, deleted or modified in
+accordance with these amendments.
+ Examples, illustrations and questions have been added in almost all the
+chapters.
+Chapters where major amendments/ changes have been incorporated are as
+follows:
+Chapter/ Unit Name of the Chapter/ Unit
+Number
+Chapter 1 Basic Concepts
+Unit 4 of Chapter 3 Capital Gains (Refer Note below)
+Unit 5 of Chapter 3 Income from Other Sources
+Chapter 6 Deductions from Gross Total Income
+Chapter 7 Advance Tax, Tax Deduction at Source and Tax Collection
+at Source
+Chapter 8 Provisions for filing Return of Income and Self Assessment
+Chapter 9 Income Tax Liability – Computation and Optimisation
+©The Institute of Chartered Accountants of India
+xxi x
+Note: The provisions of period of holding for classifying capital asset as long term
+or short term, indexation benefit, tax rates for capital gains taxable u/s 112, 111A
+and 112A etc. have been amended by the Finance (No. 2) Act, 2024. Certain
+amendments were applicable with effect from certain date like 23.7.2024.
+Accordingly, both pre and post amended provisions were discussed in this unit.
+However, for May 2026, September 2026 and January 2027 examinations, the
+relevant previous year is P.Y. 2025-26. Therefore, this unit has been revamped to
+reflect only post amended provisions.
+While the amended provisions are distinctly highlighted in italics/bold and italics
+throughout the material for easy access and quick reference, the concise summary
+of some of the key amendments introduced by the Finance Act, 2025 are given
+here below:
+Default Tax Regime [Section 115BAC] - The tax slabs under the Default Tax
+Regime have been restructured as follows:
+Total income Rate of tax
+Upto ` 4,00,000 Nil
+From ` 4,00,001 to ` 8,00,000 5%
+From ` 8,00,001 to ` 12,00,000 10%
+From ` 12,00,001 to ` 16,00,000 15%
+From ` 16,00,001 to ` 20,00,000 20%
+From ` 20,00,001 to ` 24,00,000 25%
+Above ` 24,00,000 30%
+Increase in limit of rebate under section 87A: The limit of total income for
+claiming rebate under section 87A is increased from ` 7 lakhs to ` 12 lakhs
+and corresponding, the limit of rebate from ` 25,000 to ` 60,000. It implies
+that the tax liability of a resident individual who is paying tax under default
+tax regime having total income upto ` 12 lakhs excluding income taxable at
+special rates u/s 111A, 112, 112A etc. will be Nil. Marginal relief will still be
+applicable for income marginally higher than ` 12 lakhs.
+©The Institute of Chartered Accountants of India
+xxx
+Exemption from withdrawals from National Savings Scheme (NSS):
+Section 80CCA provides for a deduction for any amount deposited in the NSS.
+No deduction would be allowed in relation to such amount deposited on or
+after 1.4.1992.
+The NSS 1987 accounts are still operational, however due to the notification
+G.S.R.538E dated 29.8.2024 issued by Ministry of Finance through National
+Savings Scheme (Amendment) Rules, 2024, the balances at the credit of the
+subscribers of the National Savings Scheme on or after 1st October, 2024,
+would not earn any interest.
+Consequent to this notification, depositors who had intended to leave their
+NSS balances untouched for future use will lose interest benefit and be
+compelled to withdraw the balances, making these amounts taxable.
+Section 80CCA has been amended to provide exemption to the withdrawals
+made from National Savings Scheme (NSS) on or after 29th August, 2024, for
+any amount deposited under the scheme and the interest accrued thereon in
+respect of which a deduction has been allowed.
+Deduction u/s 80CCD for contributions made to the NPS Vatsalya:
+Section 80CCD(1B) provides for an additional deduction of upto ` 50,000 in
+respect of contributions made by an individual to the National Pension
+System (NPS). The scope of this sub-section has been extended to include
+contributions made to NPS Vatsalya accounts. The NPS Vatsalya Scheme,
+enables parents and guardians to start a National Pension Scheme (NPS)
+account for their children. However, the aggregate deduction under section
+80CCD(1B), including contributions to both regular NPS and NPS Vatsalya
+accounts, shall not exceed ₹ 50,000 in a financial year.
+Reduction in tax deduction at source (TDS) and tax collection at source
+(TCS) rates: The TDS and TCS rates in the following sections have been
+brought down:
+S. Section Existing Revised
+No TDS/TCS Rate TDS/TCS Rate
+1. 194D - Insurance 5% 2%
+Commission
+©The Institute of Chartered Accountants of India
+xxx i
+2. 206C(1) - TCS on timber or 2.5% 2%
+any other forest produce
+(not being tendu leaves)
+obtained under a forest
+lease and
+- TCS on timber obtained
+by any mode other than
+under a forest lease
+3. Section 206C(1G) – TCS on 0.5% after ` 7 Nil
+remittance under LRS for lakhs
+purpose of education,
+financed by loan from
+financial institution referred
+to in section 80E
+Increase in threshold limit for deduction or collection of tax at source:
+The threshold limit for requirement to deduct tax at source or collect tax at
+source under the following sections have been increased:
+S.No Section Existing Threshold Revised
+limit (`) Threshold limit
+(`)
+1. 193 - Interest on Nil 10,000
+securities
+2. 194 – Dividend for an 5,000 10,000
+individual shareholder
+3. 194A - Interest other (i) ` 50,000 for (i) ` 1,00,000 for
+than Interest on senior citizen; senior citizen
+securities
+(ii) ` 40,000 in case (ii) ` 50,000 in
+of others case of others
+when payer is bank, when payer is
+cooperative society bank, co-
+and post office operative society
+and post office
+©The Institute of Chartered Accountants of India
+xxxii
+(iii) ` 5,000 in other (iii) ` 10,000 in
+cases other cases
+4. 194B - Winnings from Aggregate of ` 10,000 in
+lottery, crossword amounts exceeding respect of a single
+puzzle etc. ` 10,000 during the transaction
+financial year
+5. 194BB - Winnings from Aggregate of ` 10,000 in
+horse race amounts exceeding respect of a single
+` 10,000 during the transaction
+financial year
+6. 194D - Insurance 15,000 20,000
+commission
+7. 194G - Income by way 15,000 20,000
+of commission, prize
+etc. on lottery tickets
+8. 194H - Commission or 15,000 20,000
+brokerage
+9. 194-I Rent ` 2,40,000 during ` 50,000 per
+the financial year month or part of a
+month
+10. 194J - Fee for 30,000 50,000
+professional or
+technical services
+11. 194K - Income in 5,000 10,000
+respect of units of a
+mutual fund or
+specified company or
+undertaking
+12. 194LA - Income by way 2,50,000 5,00,000
+of enhanced
+compensation
+©The Institute of Chartered Accountants of India
+xxx iii
+13. 206C(1G) – Remittance 7,00,000 10,00,000
+under LRS and overseas
+tour program package
+No TCS on sale of goods: In cases where the provisions of section 194Q
+(relating to tax deduction at source by the buyer) were previously not
+attracted and TCS under section 206C(1H) applied if conditions specified
+thereunder are satisfied. However, with effect from April 1, 2025, the
+provisions of section 206C(1H), which required the collection of tax at source
+(TCS) on the sale of goods, has been abolished. Consequently, only section
+194Q will now be relevant.
+As per section 194Q, the buyer is required to deduct tax at source at the rate
+of 0.1% on value of goods exceeding ` 50 lakhs in a financial year for the
+purchase of goods from a resident seller, provided the buyer's turnover
+exceeds ` 10 crores in the preceding financial year.
+Removal of higher TDS/TCS for non-filers of return of income: Section
+206AB and 206CCA which requires deduction/ collection of tax at higher rate
+when the deductee specified therein is a non-filer of income-tax return have
+been omitted.
+Extending the time-limit to file the updated return: Earlier, an updated
+return can be filed under section 139(8A) upto 24 months from the end of the
+relevant assessment year. The time limit for filing updated return has been
+extended to 48 months from the end of the relevant assessment year.
+Rate of additional tax payable in the above case
+Updated return filed after expiry of 24
+60% of the aggregate of tax and
+months and upto 36 months from the
+interest payable
+end of relevant assessment year
+Updated return filed after expiry of 36
+70% of the aggregate of tax and
+months and upto 48 months from the
+interest payable
+end of relevant assessment year
+©The Institute of Chartered Accountants of India
+xxxiv
+Apart from the above key amendments, the following notifications have been
+included in this edition of study material -
+S. Relevant Notifications Details
+No. Chapter/ Unit
+name
+1. Profits and Notification No. Disallowance under section 37
+Gains of 38/2025 dated of expenses incurred to settle
+Business or 23.4.2025 proceedings related to
+Profession contraventions under certain
+Acts
+Notification No. S.O. Revision in the definition and
+1364(E) dated classification criteria for micro,
+21.3.2025 small and medium enterprises
+2. Capital Gains Notification No. Bonds issued by HUDCO
+31/2025 dated notified as “Long-Term
+7.4.2025 Specified Asset” for section
+54EC exemption
+Notification No. CII of F.Y. 2025-26 notified
+70/2025 dated
+1.7.2025
+Notification No. Bonds issued by IREDA notified
+73/2025 dated as “Long-Term Specified Asset”
+9.7.2025 for section 54EC exemption
+3. Advance Tax, Notification No. Luxury Goods notified for levy
+Tax Deduction 36/2025 dated of TCS under section 206C(1F)
+at Source and 22.4.2025
+Tax Collection
+at Source
+4. Provisions for Notification No. 25 Notified date for intimation of
+filing Return of and 26/2025 dated Aadhaar Number by person
+Income and 3.4.2025 who has been allotted PAN
+Self before 1.10.2024 on the basis of
+Assessment Aadhaar Enrolment ID
+©The Institute of Chartered Accountants of India
+xxx v
+CONTENTS
+MODULE - 1
+Chapter 1 : Basic Concepts
+Chapter 2 : Residence and Scope of Total Income
+Chapter 3 : Heads of Income
+MODULE – 2
+Chapter 4 : Income of Other Persons included in Assessee’s Total Income
+Chapter 5 : Aggregation of Income, Set-off and Carry Forward of Losses
+Chapter 6 : Deductions from Gross Total Income
+Chapter 7 : Advance Tax, Tax Deduction at Source and Tax Collection at Source
+Chapter 8 : Provisions for filing Return of Income and Self-assessment
+Chapter 9 : Income-tax Liability - Computation and Optimisation
+©The Institute of Chartered Accountants of India
+xxxvi
+DETAILED CONTENTS: MODULE – 1
+SECTION I ............................................................................................................ 1 – 12
+Overview ...................................................................................................................... 1
+Scenario ....................................................................................................................... 2
+Crossword Puzzle ...................................................................................................... 10
+CHAPTER – 1: BASIC CONCEPTS
+Learning Outcomes ........................................................................................................................ 1.1
+Chapter Overview ............................................................................................................................. 1.3
+Contents:
+1. Introduction............................................................................................................................ 1.4
+1.1 What is the meaning of tax? ............................................................................. 1.4
+1.2 Why are taxes levied? .......................................................................................... 1.4
+1.3 Power to levy taxes ............................................................................................... 1.5
+1.4 Overview of Income-tax law in India ............................................................. 1.5
+2. Charge of Income-tax ..................................................................................................... 1.10
+3. Important Definitions ....................................................................................................... 1.21
+3.1 Assessee [Section 2(7)] ...................................................................................... 1.21
+3.2 Assessment [Section 2(8)] ................................................................................ 1.22
+©The Institute of Chartered Accountants of India
+xxx vii
+3.3 Person [Section 2(31)] ....................................................................................... 1.22
+3.4 Income [Section 2(24)] ...................................................................................... 1.29
+3.5 India [Section 2(25A)] ........................................................................................ 1.35
+3.6 Agricultural Income [Section 2(1A)] ............................................................. 1.36
+4. Previous Year and Assessment Year ........................................................................... 1.46
+4.1 Assessment year [Section 2(9)] ...................................................................... 1.46
+4.2 Previous year [Section 3] .................................................................................. 1.47
+4.3 Certain cases when income of a previous year
+will be assessed in the previous year itself ................................................ 1.47
+5. Undisclosed source of Income ...................................................................................... 1.49
+6. Rates of Tax, Surcharge & Cess .................................................................................... 1.52
+6.1 Individual/HUF/AoP/BoI/Artificial Juridical Person ................................ 1.52
+6.2 Firm/LLP/Local authority .................................................................................. 1.77
+6.3 Co-operative Society ......................................................................................... 1.77
+6.4 Domestic Company ........................................................................................... 1.79
+6.5 Foreign Company .............................................................................................. 1.81
+7. Rebate for Resident Individuals [Section 87A] ........................................................ 1.82
+8. Partial integration of agricultural income
+with non agricultural income ................................................................................ 1.84
+Let us Recapitulate ......................................................................................................................... 1.89
+Test Your Knowledge .................................................................................................................... 1.96
+©The Institute of Chartered Accountants of India
+xxxviii
+CHAPTER – 2: RESIDENCE AND SCOPE OF TOTAL INCOME
+Learning Outcomes ........................................................................................................................ 2.1
+Chapter Overview ............................................................................................................................. 2.2
+Contents:
+1. Residential Status [Section 6] .......................................................................................... 2.3
+1.1 Residential status of Individuals ...................................................................... 2.4
+1.2 Residential status of HUF ................................................................................. 2.11
+1.3 Residential status of firms, AoPs and BoIs ................................................. 2.14
+1.4 Residential status of companies .................................................................... 2.14
+1.5 Residential status of local authorities and
+artificial juridical persons ....................................................................... 2.15
+2. Scope of Total Income ..................................................................................................... 2.15
+2.1 Meaning of “Income received or deemed to be received” ................. 2.19
+2.2 Meaning of income ‘accruing’ and ‘due’ .................................................... 2.20
+2.3 Income deemed to accrue or arise in India [Section 9] ........................ 2.20
+Let us Recapitulate ......................................................................................................................... 2.34
+Test Your Knowledge .................................................................................................................... 2.37
+©The Institute of Chartered Accountants of India
+xxx ix
+SECTION II ........................................................................................................... 1 – 17
+Overview ...................................................................................................................... 1
+Scenario ....................................................................................................................... 3
+Crossword Puzzle-I .................................................................................................... 13
+Crossword Puzzle-II ................................................................................................... 15
+CHAPTER – 3: HEADS OF INCOME
+UNIT 1 : SALARIES
+Learning Outcomes ..........................................................................................3.1
+Proforma for computation of income under the head “Salaries” as per
+default tax regime under section 115BAC ......................................................3.2
+Proforma for computation of income under the head “Salaries” under
+the optional tax regime (i.e., the normal provisions of the Act) ..................3.6
+Proforma for computation of income under the head “Salaries” under
+optional tax regime taking Salaries computed as per default tax
+regime under section 115BAC as the starting point .................................... 3.10
+Contents:
+1.1 Introduction. .............................................................................................................. 3.12
+1.2 Basis of Charge [Section 15] ................................................................................. 3.17
+1.3 Salary, Perquisite and Profits in lieu of Salary [Section 17] .......................... 3.18
+1.4 Deductions from Salary [Section 16] ................. ...............................................3.100
+1.5. Relief under section 89 ........................................................................................ 3.104
+Let us Recapitulate ........................................................................................................... 3.108
+Test Your Knowledge ...................................................................................................... 3.119
+©The Institute of Chartered Accountants of India
+xl
+UNIT 2 : INCOME FROM HOUSE PROPERTY
+Learning Outcomes .......................................................................................................... 3.137
+Contents:
+2.1 Chargeability [Section 22] ................................................................................... 3.138
+2.2 Conditions for Chargeability .............................................................................. 3.138
+2.3 Composite Rent ..................................................................................................... 3.140
+2.4 Income from house property situated outside India .................................. 3.141
+2.5 Determination of Annual Value [Section 23] ................................................. 3.141
+2.6 Deductions from Annual Value [Section 24] ................................................. 3.148
+2.7 Computation of “Income from house property” for different
+categories of property ........................................................................................ 3.153
+2.8 Inadmissible Deductions [Section 25] ............................................................. 3.166
+2.9 Provision for Arrears of Rent and Unrealized Rent received
+subsequently [Section 25A] ................................................................................ 3.166
+2.10 Treatment of income from Co-owned Property [Section 26] ................... 3.168
+2.11 Deemed Ownership [Section 27] ...................................................................... 3.170
+Let us Recapitulate................................................ ......................... ....................................3.172
+Test Your Knowledge ...................................................................................................... 3.177
+©The Institute of Chartered Accountants of India
+xl i
+UNIT 3 : PROFITS AND GAINS OF BUSINESS OR PROFESSION
+Learning Outcomes .............................................................................................. 3.191
+Proforma for computation of income under head “Profits and
+Gains of Business or Profession” under default tax regime
+under section 115BAC ......................................................................................... 3.192
+Proforma for computation of income under head “Profits and
+Gains of Business or Profession” under optional tax regime taking
+business income computed under default tax regime
+under section 115BAC as the starting point ...................................................... 3.195
+Contents:
+3.1 Meaning of ‘Business’ and ‘Profession’ ........................................................... 3.198
+3.2 Method of Accounting ......................................................................................... 3.199
+3.3 Income chargeable under this Head [Section 28] ........................................ 3.201
+3.4 Speculation Business...................................... ....................................... .................3.204
+3.5 Computation of Profits and Gains from
+Business or Profession [Section 29] ................................................................. 3.207
+3.6 Admissible Deductions [Sections 30 to 37]............... .................. ....................3.207
+3.7 Inadmissible Deductions [Section 40] ............................................................. 3.268
+3.8 Expenses or Payments Not Deductible in certain
+circumstances [Section 40A] .............................................................................. 3.278
+3.9 Profits chargeable to tax [Section 41] ............................................................. 3.287
+3.10 Changes in the Rate of Exchange of Currency [Section 43A] ................... 3.288
+©The Institute of Chartered Accountants of India
+xlii
+3.11 Certain Deductions to be made only on
+Actual Payment [Section 43B] ............................................................................ 3.289
+3.12 Stamp Duty Value of Land and Building to be taken as the full
+value of consideration in respect of transfer [Section 43CA] ................... 3.295
+3.13 Compulsory Maintenance of Accounts [Section 44AA] .............................. 3.298
+3.14 Audit of Accounts of certain persons carrying on business or
+profession [Section 44AB] ................................................................................... 3.303
+3.15 Special provisions for computing profits and gains of business on
+Presumptive Basis [Sections 44AD/ 44ADA/44AE] ....................................... 3.307
+3.16 Computation of business income in cases where income is
+partly agricultural and partly business in nature .......................................... 3.315
+Let us Recapitulate ........................................................................................................... 3.319
+Test Your Knowledge ...................................................................................................... 3.341
+UNIT 4: CAPITAL GAINS
+Learning Outcomes .............................................................................................. 3.369
+Proforma for computation of income under the head “Capital Gains” ......... 3.370
+Contents:
+4.1 Introduction................................................................. ........................................................ 3.374
+4.2 Capital Asset....................................................................... ................................................. 3.374
+4.3 Short Term and Long Term Capital Assets...................... ....................................... .3.379
+4.4 Transfer: What it Means? [Section 2(47)] ................................................................. 3.383
+4.5 Scope and year of Chargeability [Section 45] ........................................................ 3.385
+©The Institute of Chartered Accountants of India
+xli ii
+4.6 Capital Gains on distribution of assets by companies in
+liquidation [Section 46] ....................................................................................... 3.389
+4.7 Capital Gains on Buyback of shares or
+specified securities [Section 46A] ..................................................................... 3.390
+4.8 Transactions not regarded as transfer [Section 47] ..................................... 3.391
+4.9 Important Definitions ........................................................................................... 3.398
+4.10 Mode of computation of Capital Gains [Section 48]. .................................. 3.401
+4.11 Ascertainment of cost in specified circumstances [Section 49] ............... 3.405
+4.12 Cost of Acquisition [Section 55(2)]. .................................................................. 3.408
+4.13 Cost of Improvement [Section 55(1)] .............................................................. 3.418
+4.14 Computation of Capital Gains in case of Depreciable Assets
+[Sections 50 & 50A] .............................................................................................. 3.420
+4.15 Computation of Capital Gains in case of Market
+Linked Debentures [Section 50AA]................................................................... 3.423
+4.16 Capital Gains in respect of Slump Sale [Section 50B] ................................. 3.425
+4.17 Deemed Full Value of Consideration for Computing Capital Gains
+[Section 50C, 50CA & 50D]............................................................................. ..... 3.431
+4.18 Advance money received [Section 51] ............................................................ 3.434
+4.19 Exemption of Capital Gains [Sections 54 to 54F] ......................................... 3.435
+4.20 Reference to Valuation Officer [Section 55A]................... ............................. 3.448
+4.21 Tax on short-term capital gains in respect of equity shares/units of
+an equity oriented fund [Section 111A] .......................................................... 3.449
+©The Institute of Chartered Accountants of India
+xliv
+4.22 Tax on long-term capital gains [Section 112]................................ ......................... 3.450
+4.23 Tax on long-term capital gains on certain assets [Section 112A]. .................. 3.451
+Let us Recapitulate......................................................................... ............................................... 3.459
+Test Your Knowledge................................................................................ ................................... 3.477
+UNIT 5: INCOME FROM OTHER SOURCES
+Learning Outcomes...................................... ........................................................ 3.495
+Proforma for computation of “Income from Other Sources” ......................... 3.496
+Contents:
+5.1 Introduction.................................................... ..................................................................... 3.499
+5.2 Method of Accounting [Section 145] ........................................................................ 3.499
+5.3 Incomes chargeable under this head [Section 56] ............................................... 3.500
+5.4 Applicable rate of tax in respect of Casual Income
+other than winnings from any online games [Section 115BB] ......................... 3.539
+5.5 Applicable rate of tax in respect of winnings from any
+online games [Section 115BBJ] .................................................................................... 3.539
+5.6 Deductions Allowable [Section 57]........................................ ..................................... 3.540
+5.7 Deductions Not Allowable [Section 58]........................................ ............................ 3.542
+5.8 Deemed Income chargeable to tax [Section 59]......................... .......................... 3.543
+Let us Recapitulate......................... ............................................................................................... 3.544
+Test Your Knowledge.......................... ......................................................................................... 3.549
+Answers to the Scenario and Crossword puzzle of Section I........................ ....... 1-9
+Answers to the Scenario and Crossword puzzle of Section II .......................... 10-26
+©The Institute of Chartered Accountants of India

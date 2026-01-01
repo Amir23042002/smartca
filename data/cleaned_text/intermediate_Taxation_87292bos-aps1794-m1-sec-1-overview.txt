@@ -1,0 +1,846 @@
+OVERVIEW OF SECTION I
+Section I of the syllabus comprises of the initial two chapters –
+Chapter 1 Basic Concepts
+Chapter 2 Residential Status and Scope of Total Income.
+In Chapter 1, we would introduce you to the fundamental concepts of income-tax
+law in India. Since income-tax is levied on the total income of a person, it is
+important for you to know who all and which entities are covered under the
+definition of “person” and how to go about computing the total income of such
+person. At Intermediate level, we will discuss in detail the procedure for
+computation of total income and tax liability of an individual. The concepts of
+“previous year” and “assessment year” are very significant in income-tax law.
+“Previous year” is the financial year immediately preceding the assessment year.
+Income earned during the previous year is chargeable to tax during the assessment
+year immediately following the previous year. You have to understand the meaning
+and scope of “income” under the Income-tax law. Also, it is important to know the
+rates of income-tax, surcharge and cess for different persons to compute their tax
+liability. All these are dealt with in Chapter 1.
+Chapter 2 deals with determination of residential status of a person and the scope
+of total income. It is the residential status of a person that determines the scope
+of income chargeable to tax in his/her/its hands. For example, in case an individual
+is a resident and ordinarily resident, his global income would be chargeable to tax
+in India. However, if he is a non-resident, the income accrued and received outside
+India will not be chargeable to tax in India, unless it is specifically deemed to accrue
+or arise in India. The concept of “deemed to accrue or arise in India” is important
+and is dealt with in detail in this chapter. An individual’s residential status is
+determined on the basis of the number of days of his stay in India in the current
+previous year or in the current previous year and in the earlier previous years.
+However, there is also a concept of deeming an individual, who is a citizen of India
+to be a resident based on fulfilment of certain criteria. The number of days of his
+stay in India is, however, not relevant for attracting this deeming provision. These
+aspects are dealt with in detail in Chapter 2.
+©The Institute of Chartered AccountantPsa ogf eIn 1dia
+Before we commence learning the subject of income-tax law, we would like to
+introduce you to this interesting subject through a Scenario, in which Anisha, an 18
+years old girl, is trying to understand the ABCs of income-tax law. Anisha has just
+joined B. Com in a popular college in Mumbai. She is elated as she has qualified
+the CA Foundation examination held in May, 2025 with flying colours. She has
+registered for CA Intermediate course and is eligible to appear for the examination
+in May, 2026. She has downloaded the BoS Mobile App and is able to access all
+learning material of Board of Studies (BoS) of ICAI and recorded lectures for
+different subjects at one place. She had viewed the BoS live virtual classes for the
+Foundation course online and found them very useful for understanding the
+concepts, problem solving and preparation for the examination. She is looking
+forward to viewing the BOS Live Virtual Classes which is to commence shortly for
+CA Intermediate course. She is especially keen on learning income-tax law, since
+income-tax aspects relating to different income earned by her family members crop
+up during dinner table conversations. Therefore, she wants to begin understanding
+the different concepts of income-tax by relating the same to the income earned by
+her immediate family and relatives.
+Read the Scenario below and the “Points to Ponder” raised by Anisha. Most of you
+will be in the same age group as Anisha. Being in the same peer group as her, you
+can help her find answers by reading Chapters 1 and 2 and understanding the basic
+concepts of income-tax law and the provisions for determining residential status
+and scope of total income. Also, do solve the Crossword Puzzle given at the end.
+SCENARIO
+Anil, aged 50 years, is carrying on business of retail trade in Mumbai. Anil’s parents
+aged 78 years and 82 years stay with him. Anil’s wife, Asha, aged 47 years, is a
+popular baker in her locality in Mumbai. She receives orders from customers in the
+nearby localities in Santa Cruz, Mumbai and bakes cakes, pastries and cookies at
+home and delivers them. She also grows seedlings and saplings in pots in her
+garden for sale. She sold some of her jewellery this year. Both Anil and Asha have
+©The Institute of Chartered AccountantPsa ogf eIn 2dia
+fixed deposits with banks from which they earn interest. Anil has invested in shares
+of various Indian companies in his name and earned dividend therefrom. Anil and
+Asha have one son, Abhinav, aged 24 years and one daughter, Anisha, aged 18
+years, to whom you have already been introduced. All of them are citizens of India.
+Abhinav has completed MBA in Marketing from a reputed University in India in
+May, 2025 and is working as a Marketing Executive in Beta Ltd. in Mumbai from
+1st June, 2025 for a salary of ` 3 lakh per month. This being his first job, he gifted a
+smart phone to Anisha from his first salary which he received in June, 2025. He
+won ` 20,000 in Maharashtra State Lottery in August, 2025. Abhinav got a job offer
+in New York and resigned his job in Beta Ltd. on 20th September, 2025. He left for
+New York on 27th September, 2025 and joined his new job in Gamma Inc in New
+York from 1st October, 2025. He opened a bank account in New York and his salary
+from Gamma Inc is credited to that account.
+Anil’s brother Kishore, aged 48 years, moved to the USA in the year 2005. He is
+now a citizen of USA and is employed with a consultancy firm in the USA. He has
+house properties in India from which he derives rental income. He also derives
+income of ` 16 lakhs from a business controlled in Mumbai. He visits India during
+the month of December every year with his wife Reema, aged 45 years, and son
+Madhav, aged 19 years, and stays in India for the whole month. Anil and Kishore
+purchased adjacent houses in New York, USA in April, 2025 from which they earn
+rental income, which is credited to their bank account in the USA. Anil visited his
+brother in the USA from 15th June, 2025 to 3rd July, 2025 along with Asha. They have
+not made any other foreign trips during the year. Their foreign trips are of the
+duration of less than one month every year.
+Anil’s younger sister Nidhi, a citizen of India, got married and settled in UAE in the
+year 2010. She also derives income of ` 18 lakhs from a business controlled in
+Mumbai. She has fixed deposits in a bank in UAE from which she gets interest. Nidhi
+is not liable to pay tax in UAE. Like her brother, Kishore, she also visits India in the
+month of December every year and stays for the whole month.
+The following “Points to Ponder” are raised by Anisha. You have to help her find
+answers to them. Anil tells her that his total income computed as per the Income-
+tax Act, 1961 is likely to be around ` 75 lakhs and Asha’s total income is likely to
+be around ` 20 lakhs for A.Y.2026-27.
+©The Institute of Chartered AccountantPsa ogf eIn 3dia
+1
+retpahC
+gnidaer
+retfa
+esnopser
+ruoy
+etirW
+rednoP
+ot
+stnioP
+vanihbA
+dna
+ehs
+rehtehw
+gniwonk
+ni
+detseretni
+si
+ahsinA
+)1(
+.1691
+,tcA
+xat-emocnI
+eht
+rep
+sa
+seessessa
+eb
+dluow
+-emocnI
+eht
+rednu
+seessessa
+eb
+vanihbA
+dna
+ahsinA
+dluoW
+?1691
+,tcA
+xat
+rehtaf
+reh
+rof
+raey
+suoiverp
+eht
+rehtehw
+wonk
+ot
+stnaw
+ehS
+)2(
+eht
+eb
+dluow
+72-6202
+raey
+tnemssessa
+eht
+rof
+rehtorb
+reh
+dna
+fo
+htob
+rof
+emas
+eht
+niamer
+raey
+suoiverp
+eht
+dluoW
+.emas
+?yhw
+,ton
+fI
+?meht
+emocni
+eb
+dluow
+gniwollof
+eht
+rehtehw
+wonk
+ot
+suoiruc
+si
+ehS
+)3(
+–
+1691
+,tcA
+xat-emocnI
+eht
+rednu
+rehtaf
+reh
+yb
+no
+deirrac
+edart
+liater
+fo
+ssenisub
+morf
+stiforP
+)i(
+fo
+elas
+fo
+ssenisub
+morf
+rehtom
+reh
+yb
+denrae
+stiforP
+)ii(
+seikooc
+dna
+stiucsib
+,sekac
+.dtL
+ateB
+morf
+vanihbA
+yb
+denrae
+yralaS)iii(
+vanihbA
+fo
+sgninniw
+yrettoL)vi(
+.seinapmoc
+naidnI
+morf
+rehtaf
+reh
+yb
+deviecer
+dnediviD
+)v(
+©The Institute of Chartered AccountantPsa ogf eIn 4dia
+1
+retpahC
+gnidaer
+retfa
+esnopser
+ruoy
+etirW
+rednoP
+ot
+stnioP
+eht
+no
+deivel
+eb
+dluow
+egrahcrus
+rehtehw
+wonk
+ot
+neek
+si
+ehS
+)4(
+eb
+egrahcrus
+dluoW
+.rehtaf
+dna
+rehtom
+reh
+fo
+emocni
+latot
+emocni
+lautca
+rieht
+taht
+emussA
+?etar
+tahw
+ta
+,os
+fI
+?elbaivel
+.emocni
+detamitse
+eht
+sa
+emas
+eht
+si
+emocni
+eht
+,seitreporp
+lartsecna
+fo
+stsisnoc
+FUH
+s’rehtaf
+s’linA
+)5(
+eht
+sdnif
+ahsinA
+.FUH
+eht
+fo
+emocni
+sa
+dessessa
+si
+hcihw
+morf
+rehtehw
+wonk
+ot
+suoiruc
+si
+ehS
+.gnitanicsaf
+FUH
+fo
+tpecnoc
+eb
+dluow
+nerdlihcdnarg
+dna
+wal-ni-rethguad
+,efiw
+eht
+.osla
+srenecrap-oc
+eb
+yeht
+dluow
+,os
+fi
+dna
+,FUH
+a
+fo srebmem
+dluow
+rethguad
+deirram
+a
+rehtehw
+gniwonk
+ni
+neek
+osla
+si
+ehS
+.FUH
+s’rehtaf
+reh
+fo
+renecrap-oc
+a
+eb
+s’rehtaf
+s’linA
+fo
+srebmem
+era
+gniwollof
+eht
+tsgnoma
+ohW
+)i(
+?FUH
+rehtom
+s’linA
+.1
+ameeR
+dna
+ahsA
+.2
+vahdaM
+dna
+ahsinA
+,vanihbA
+.3
+s’linA
+fo
+srenecrap-oc
+era
+gniwollof
+eht
+tsgnoma
+ohW
+)ii(
+?FUH
+s’rehtaf
+rehtom
+s’linA
+.1
+ameeR
+dna
+ahsA
+.2
+ihdiN
+.3
+vahdaM
+dna
+ahsinA
+,vanihbA
+.4
+©The Institute of Chartered AccountantPsa ogf eIn 5dia
+yeht
+rehtehw
+,.e.i
+,72-6202.Y.A
+rof
+sevitaler
+dna
+srebmem
+ylimaf
+reh
+fo
+sutats
+laitnediser
+eht
+gniwonk
+ni
+neek
+osla
+si
+ahsinA
+–
+eb
+dluow
+)ROR(
+tnediseR
+yliranidrO
+dna
+tnediseR
+.1
+)RONR(
+tnediser
+yliranidro
+ton
+tub
+tnediseR
+.2
+tnediser-noN
+.3
+?tnediser
+demeeD
+.4
+gnidaer
+retfa
+sutatS
+laitnediseR
+eht
+enimreteD
+fo
+rebmun
+eht
+etaluclaC
+evitaleR/rebmem
+ylimaF
+2
+retpahC
+aidnI
+ni
+yats
+fo
+syad
+]tnediser
+demeed/tnediser-noN/RONR/ROR[
+rehtaf
+reh
+,linA
+.A
+rehtom
+reh
+,ahsA
+.B
+rehtorb
+reh
+,vanihbA
+.C
+elcnu
+reh
+,erohsiK
+.D
+tnua
+reh
+,ihdiN
+.E
+©The Institute of Chartered AccountantPsa ogf eIn 6dia
+eb
+dluow
+woleb
+)2(
+nmuloc
+ni
+detsil
+semocni
+eht
+fo
+hcihw
+tuo
+dnif
+reh
+pleh
+,evoba
+ta
+devirra
+sutats
+laitnediser
+eht
+no
+desaB
+.emocni
+latot
+rieht
+gnitupmoc
+elihw
+snosrep
+eseht
+fo
+sdnah
+eht
+ni
+dedulcni
+)3(
+)2(
+)1(
+stpiecer/sniag/stiforp
+eht
+rehtehW
+stpiecer/sniag/stiforp
+fo
+sralucitraP
+/rebmem
+ylimaF
+gnitupmoc
+ni
+dedulcni
+eb
+dluow
+evitaleR
+?emocni
+latot
+reh/sih
+retfa
+meti
+hcae
+tsniaga
+oN/seY
+etirW
+2
+dna
+1
+sretpahC
+gnidaer
+ASU
+,kroY
+weN
+ni
+esuoh
+morf
+emocni
+latneR
+.1
+rehtaf
+reh
+,linA
+.A
+edart
+liater
+fo
+ssenisub
+morf
+stiforP
+.2
+stisoped
+dexif
+knab
+no
+tseretnI
+.3
+seinapmoc
+naidnI
+morf
+dnediviD
+.4
+seikooc
+dna
+seirtsap
+,sekac
+fo
+elas
+morf
+stiforP
+.1
+rehtom
+reh
+,ahsA
+.B
+sgnildees
+dna
+sgnilpas
+fo
+elas
+morf
+stiforP
+.2
+stisoped
+dexif
+knab
+no
+tseretnI
+.3
+yrellewej
+fo
+elas
+morf
+sniaG
+.4
+©The Institute of Chartered AccountantPsa ogf eIn 7dia
+)3(
+)2(
+)1(
+stpiecer/sniag/stiforp
+eht
+rehtehW
+stpiecer/sniag/stiforp
+fo
+sralucitraP
+/rebmem
+ylimaF
+gnitupmoc
+ni
+dedulcni
+eb
+dluow
+evitaleR
+?emocni
+latot
+reh/sih
+retfa
+meti
+hcae
+tsniaga
+oN/seY
+etirW
+2
+dna
+1
+sretpahC
+gnidaer
+iabmuM
+ni
+.dtL
+ateB
+morf
+yralaS
+.1
+rehtorb
+reh
+,vanihbA
+.C
+kroY
+weN
+ni
+cnI
+ammaG
+morf
+yralaS
+.2
+sgninniw
+yrettoL
+etatS
+arthsarahaM
+.3
+ASU
+,kroY
+weN
+ni
+esuoh
+morf
+emocni
+latneR
+.1
+elcnu
+reh
+,erohsiK
+.D
+ASU
+ni
+mrif
+ycnatlusnoc
+morf
+yralaS
+.2
+iabmuM
+ni
+dellortnoc
+ssenisub
+a
+morf
+emocnI
+.3
+aidnI
+ni
+seitreporp
+morf
+tneR
+.4
+iabmuM
+ni
+dellortnoc
+ssenisub
+morf
+emocnI
+.1
+tnua
+reh
+,ihdiN
+.E
+EAU
+ni
+stisoped
+dexif
+knab
+no
+tseretnI
+.2
+©The Institute of Chartered AccountantPsa ogf eIn 8dia
+ts1
+no
+aidnI
+ot
+yltnenamrep
+snruter
+dna
+aidnI
+ni
+eltteser
+ot
+sediced
+erohsiK
+esac
+nI
+-
+rednoP
+ot
+tnioP
+SU
+sih
+niater
+ot
+sediced
+eh
+fi
+,72-6202.Y.A
+eht
+rof
+sutats
+laitnediser
+sih
+eb
+dluow
+tahw
+,5202
+,rebotcO
+smeti
+eht
+morf
+aidnI
+ni
+emocni
+latot
+s’erohsiK
+ni
+dedulcni
+eb
+dluow
+emocni
+fo
+smeti
+hcihW
+?pihsnezitic
+.2
+retpahC
+gnidaer
+retfa
+esnopser
+ruoy
+etirW
+?erohsiK
+ot
+gnidnopserroc
+evoba
+)2(
+nmuloc
+ni
+detsil
+©The Institute of Chartered AccountantPsa ogf eIn 9dia
+CROSSWORD PUZZLE
+©The Institute of Chartered AccountanPtsa gofe I n1d0ia
+ACROSS
+2. The ………….. to a section spells out the exceptions/conditions to the
+provision contained therein.
+4. In order to constitute an ……….... (acronym), persons must join for a common
+purpose or action and their object must be to produce income.
+6. Income-tax is levied on the total income of the previous year of every
+………....
+8. Section 4 is the ……….…..section of the Income-tax Act, 1961.
+11. Previous year means the financial year immediately preceding the …………...
+year.
+13. Income taxable under the Income-tax Act is classified under ……………. heads.
+14. ………………... payable for service rendered in India would be treated as earned
+in India and would be deemed to accrue or arise in India.
+15. The first step in computation of total income is determination of ………….
+status.
+18. A ………….…… is issued by the CBDT to give effect to a provision contained in
+the Income-tax Act, 1961.
+19. Income-tax is a ……. Tax
+DOWN
+1. Residential status of a company which is not an Indian company would be
+determined on the basis of its …. (acronym)
+3. An individual who stays in India for 182 days or more in the P.Y.2025-26 is
+a …………. in India in that year.
+4. A person by whom any tax or any other sum of money is payable under
+the Income-tax Act, 1961.
+5. An individual earning income of ` 50,10,000 would be entitled to ………….
+relief.
+7. A ……….….. is issued by the CBDT to clarify doubts relating to the provisions
+of the Income-tax Act, 1961.
+9. Some members of the ……………. (acronym) are called co-parceners.
+©The Institute of Chartered AccountanPtsa gofe I n1d1ia
+10. An individual who is deemed resident under section 6(1A) would by default
+be a ………………... (acronym).
+12. The …………... to a section gives a clarification to the provision contained
+therein.
+16. The definition of income under the Income-tax Act, 1961 is an ……………
+definition.
+17. ………..… paid by an Indian company outside India would be deemed to
+accrue or arise in India.
+Find out the answers to the Scenario and Crossword puzzle at the end
+of Module 1.
+©The Institute of Chartered AccountanPtsa gofe I n1d2ia

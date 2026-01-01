@@ -1,0 +1,1317 @@
+OVERVIEW OF SECTION V
+This section comprises of Chapter 9 Income-tax liability – Computation and
+Optimisation. It involves integration of the provisions dealt with in all the earlier
+chapters to compute the total income and tax payable by an individual. The
+following is the procedure for computing total income and tax payable by an
+individual –
+Step Step-by-step Procedure
+1 Determine his residential status to find out the scope of his total income.
+2 Classify the income chargeable to tax under the five heads, namely,
+Salaries, Income from house property, Profits and gains of business or
+profession, Capital Gains and Income from Other Sources, considering the
+charging and deeming provisions thereunder.
+3 Compute the income under each head, after considering the permissible
+and impermissible deductions, which would depend upon the regime
+under which the individual is paying tax i.e., whether under the default tax
+regime under section 115BAC or the optional tax regime as per the normal
+provisions of the Act.
+4 Apply the clubbing provisions under the Act.
+5 Apply the set-off and carry forward and set-off provisions.
+6 Compute the gross total income.
+© The Institute of Chartered Accountants of India Page 1
+7 Allow the permissible deductions under sections 80C to 80U under
+Chapter VI-A and deduction under section 10AA to arrive at the total
+income. Here again, if an individual is paying tax under the default tax
+regime under section 115BAC, only deduction under section 80CCD(2),
+80CCH(2) and 80JJAA would be allowable.
+8 Compute the total income [Total Income = GTI – Deductions under
+Chapter VIA – Deduction under section 10AA, if eligible]
+9 Apply the tax rates on total income. The tax rates will depend on
+whether he pays tax under the default tax regime under section 115BAC or
+under the normal provisions of the Act. Special rates under section 112
+and 112A would apply to long-term capital gains; under section 111A to
+short-term capital gains on transfer of listed equity shares and units of
+equity oriented fund; and under section 115BB/115BBJ to casual income.
+These special rates will be applicable under both tax regimes.
+10 - Add surcharge on income-tax, if applicable, on the income-tax so
+computed. Surcharge@10% is leviable on income-tax on total income
+above ` 50 lakh. Higher rates of surcharge would apply with increase
+in total income above specified threshold limits. The highest rate of
+surcharge is 25% of income-tax computed under section 115BAC,
+where total income exceeds ` 2 crores; whereas it is 37% of income-
+tax computed under the normal provisions of the Act, where total
+income exceeds ` 5 crores.
+- Allow rebate u/s 87A, if total income does not exceed the prescribed
+limits under the default tax regime under section 115BAC and under
+the optional tax regime as per the normal provisions of the Act.
+11 Add Health and education cess@4% to the income-tax plus surcharge, if
+applicable/minus rebate, if applicable. The resultant figure would be the
+tax liability of the individual.
+© The Institute of Chartered Accountants of India Page 2
+12 Compute Tax liability = Income-tax computed + Surcharge, if applicable,
+on income-tax (or) – Rebate u/s 87A, if applicable + HEC@4%
+13 Compute Alternate Minimum Tax on Adjusted total income. Alternate
+Minimum Tax provisions would apply in case of an individual shifting out
+of the default tax regime and paying tax as per the normal provisions of
+the Act, if he is claiming certain deductions, like section 10AA, 35AD,
+80JJAA, 80QQB and 80RRB. Tax liability would be the higher of tax
+computed under the regular provisions and alternate minimum tax.
+14 Deduct TDS, TCS and advance tax from the tax liability to arrive at the
+tax payable by an individual.
+Read the Scenario below containing the details of income of Mr. Raj and his
+brother Mr. Rahul, both of whom are resident and ordinarily resident in India for
+the P.Y.2025-26. Fill in the correct figures in the shaded boxes in the income
+computation sheets and tax computation sheets given and advise them whether
+to pay tax under the default tax regime under section 115BAC or not.
+SCENARIO
+Mr. Raj is an MBA employed with a multinational company in Mumbai. He is living
+in a rented house in Mumbai for which he pays rent of ` 70,000 p.m. He owns a
+house in Kolkata in which his parents are living. He purchased the house two
+years back by taking loan from Bank of India. Interest of ` 3,00,000 is due for
+P.Y.2025-26, out of which he paid ` 2,75,000 during the year. He made principal
+repayment of ` 1,50,000 to Bank of India during the year. In respect of this house,
+he paid municipal taxes of ` 5,000 this year. He sold a vacant land in Pune for
+` 25,00,000. He had purchased the land last year for ` 20,00,000. He sold listed
+© The Institute of Chartered Accountants of India Page 3
+equity shares of ABC Ltd. for ` 4 lakhs. He had purchased these shares in the year
+2023 for ` 6.50 lakhs. Securities transaction tax has been paid both at the time of
+purchase and sale. During the year, he won ` 50,000 in a lottery. He has two
+daughters who are studying in class IX and XI in a reputed school in Mumbai. The
+tuition fee paid by him per month is ` 5,500 for each child. His elder daughter,
+aged 15 years, is a talented dancer. She earned ` 30,000 from dance shows
+performed by her during the year. She deposited the said amount in the bank
+and earned interest of ` 3,000. Mr. Raj’s wife is a teacher in a private school
+whose monthly salary is ` 40,000. She has no other income.
+Mr. Raj’s brother Rahul is carrying on the business of manufacturing textiles. His
+turnover is around ` 4 crores this year and last year. 90% of his receipts are
+through permissible electronic modes and the remaining 10% is through cash. All
+payments are made through permissible electronic modes. He has installed new
+plant and machinery for ` 5 lakhs in May, 2025. His net profit as per the statement
+of profit and loss for the year 2025-26 is ` 40,50,000. Normal depreciation
+computed as per the Income-tax Rules, 1962 has been debited to the statement
+of profit and loss. However, additional depreciation, if any, available to him, is yet
+to be given effect to. This year, he incurred in-house scientific research
+expenditure of ` 2 lakhs related to his business. He also contributed ` 50,000 to
+IIT, Delhi for scientific research. The scientific research expenditure and
+contribution to scientific research have not been debited to the statement of
+profit and loss. He had employed 20 new employees from 1st June, 2025 at a
+salary of ` 20,000 p.m. Their salary has been debited to the statement of profit
+and loss. Rahul has let out his apartment in Bangalore from which he gets a rent
+of ` 30,000 p.m. He pays municipal taxes of ` 4,000 in respect of this apartment.
+He pays interest of ` 3,00,000 this year in respect of housing loan taken from Axis
+Bank for purchase of this house. The principal repayment made this year is
+` 1,60,000. He has been complying with all the statutory requirements under the
+Income-tax Act, 1961, timely.
+© The Institute of Chartered Accountants of India Page 4
+From the details given above and in columns (1) and (2) of the income
+computation sheets given below, find out the figures, if any, to be filled up in the
+shaded boxes in the income computation sheet given below –
+- in column (3) (both the inner and outer columns of column 3) under
+the default tax regime as per section 115BAC and
+- in column (4) (both the inner and outer columns of column 4) under
+the optional tax regime as per the normal provisions of the Act.
+Remember, it is possible that you may not have to fill up anything at all in some
+of the shaded boxes. Also, remember that you have to consider facts given in the
+description above as well as the facts in column (1) and (2) of the income
+computation sheets below in making your computations. Some of the facts given
+in the description above are also repeated in column (2) below.
+After determining the total income for A.Y.2026-27, fill up the tax computation
+sheets to find out the tax liability of Mr. Raj and Mr. Rahul under both tax
+regimes. Based on your computation, advise Raj and Rahul whether they should
+pay tax under the default tax regime or not in order to optimise their tax liability.
+Ignore interest, if any, u/s 234B and 234C.
+© The Institute of Chartered Accountants of India Page 5
+72-6202.Y.A
+rof
+jaR
+.rM
+fo
+emocni
+latot
+fo
+noitatupmoC
+)4(
+)3(
+)2(
+)1(
+sa
+emiger
+xat
+lanoitpo
+rednU
+emiger
+xat
+tluafed
+rednU
+tnuomA
+eht
+fo
+snoisivorp
+lamron
+eht
+rep
+CAB511
+noitces
+rep
+sa
+`
+ni
+sralucitraP
+tcA
+lautcA[
+`
+`
+`
+`
+]tnuoma
+seiralaS
+000,00,42
+000,00,42
+000,00,42
+.m.p
+000,00,2
+`
+=
+yralaS
+cisaB
+000,06,9
+000,06,9
+000,06,9
+cisab
+fo
+%04
+ecnawollA
+ssenraeD
+yralas
+tnemeriter
+rof
+yap
+fo
+trap
+smrof
+AD[
+]stifeneb
+000,02,7
+cisab
+fo
+%03
+ecnawolla
+tneR
+esuoH yralas
+000,27
+ecnawollA
+noitacudE
+nerdlihC
+dlihc
+hcae
+rof
+.m.p
+000,3
+`
+000,84
+.m.p
+000,4
+`
+ecnawolla
+tropsnarT
+000,42
+000,42
+000,42
+.m.p
+000,2
+`
+ecnawolla
+tnemniatretnE
+reyolpme
+yb
+diap
+xat
+lanoisseforP
+.008,4
+`
+fo
+xat
+lanoisseforp
+fo
+%05(
+004,2
+004,2
+004,2
+)jaR
+.rM
+eht
+yb
+diap
+si
+%05
+ecnalaB
+yralaS
+ssorG
+© The Institute of Chartered Accountants of India Page 6
+)4(
+)3(
+)2(
+)1(
+sa
+emiger
+xat
+lanoitpo
+rednU
+emiger
+xat
+tluafed
+rednU
+tnuomA
+eht
+fo
+snoisivorp
+lamron
+eht
+rep
+CAB511
+noitces
+rep
+sa
+`
+ni
+sralucitraP
+tcA
+lautcA[
+`
+`
+`
+`
+]tnuoma
+61
+s/u
+snoitcudeD
+:sseL
+noitcuded
+dradnatS
+ecnawolla
+tnemniatretnE
+diap
+xat
+lanoisseforP
+yralaS
+teN
+ytreporp
+esuoh
+morf
+emocnI
+)atakloK
+ni(
+eulaV
+launnA
+ssorG
+000,5
+jaR
+.rM
+yb
+diap
+sexat
+lapicinuM
+:sseL
+eulaV
+launnA
+teN
+42
+s/u
+snoitcudeD
+:sseL
+VAN
+fo
+%03
+rof
+naol
+gnisuoh
+no
+eud
+tseretnI
+talf
+fo
+esahcrup
+daeh
+siht
+rednu
+ssoL/emocnI
+© The Institute of Chartered Accountants of India Page 7
+)4(
+)3(
+)2(
+)1(
+sa
+emiger
+xat
+lanoitpo
+rednU
+emiger
+xat
+tluafed
+rednU
+tnuomA
+eht
+fo
+snoisivorp
+lamron
+eht
+rep
+CAB511
+noitces
+rep
+sa
+`
+ni
+sralucitraP
+tcA
+lautcA[
+`
+`
+`
+`
+]tnuoma
+sniaG
+latipaC
+000,00,5
+000,00,5
+000,00,5
+–
+dnal
+fo
+elas
+no
+sniaG
+latipaC
+revehcihw
+hguorhtekirtS(
+GCTL/GCTS )tcerrocni
+si
+)000,05,2(
+–
+serahs
+fo
+elas
+no
+ssol
+latipaC
+revehcihw
+hguorhtekirtS(
+LCTL/LCTS )tcerrocni
+si
+oN/seY
+serahs
+fo
+elas
+no
+ssol
+latipac
+eht
+naC
+sniag
+latipac
+eht
+tsniaga
+ffo-tes
+eb
+?dnal
+fo
+elas
+no
+eht
+ni
+erugif
+ten
+eht
+etirw
+,seY
+fI
+.4
+dna
+3
+nmuloc
+fo
+nmuloc
+renni
+eht
+ni
+tnuoma
+ssorg
+etirw
+,esiwrehtO
+4
+dna
+3
+nmuloc
+fo
+nmuloc
+renni
+daeh
+siht
+rednu
+emocnI
+secruos
+rehtO
+morf
+emocnI
+000,11
+000,11
+000,11
+tnuocca
+knab
+sgnivas
+no
+tseretnI
+© The Institute of Chartered Accountants of India Page 8
+)4(
+)3(
+)2(
+)1(
+sa
+emiger
+xat
+lanoitpo
+rednU
+emiger
+xat
+tluafed
+rednU
+tnuomA
+eht
+fo
+snoisivorp
+lamron
+eht
+rep
+CAB511
+noitces
+rep
+sa
+`
+ni
+sralucitraP
+tcA
+lautcA[
+`
+`
+`
+`
+]tnuoma
+000,52
+000,52
+000,52
+stisoped
+dexiF
+no
+tseretnI
+000,05
+000,05
+000,05
+seirettol
+morf
+emocnI
+rehtehw
+–
+dlihc
+ronim
+fo
+emocnI
+,sey
+fI
+?emocni
+sih
+ni
+elbidulcni
+?hcum
+woh
+dna
+emocni
+hcihw
+000,03
+–
+swohs
+ecnad
+morf
+emocnI
+ekirtS(
+elbidulcni
+toN/elbidulcnI
+)tcerrocni
+si
+revehcihw
+hguorht
+–
+stisoped
+knab
+morf
+emocnI
+ekirtS(
+elbidulcni
+toN/elbidulcnI
+000,3
+)tcerrocni
+si
+revehcihw
+hguorht
+daeh
+siht
+rednu
+emocnI
+emocnI
+latoT
+ssorG
+retpahC
+rednu
+snoitcudeD
+:sseL A-IV
+C08
+noitces
+rednU
+© The Institute of Chartered Accountants of India Page 9
+)4(
+)3(
+)2(
+)1(
+sa
+emiger
+xat
+lanoitpo
+rednU
+emiger
+xat
+tluafed
+rednU
+tnuomA
+eht
+fo
+snoisivorp
+lamron
+eht
+rep
+CAB511
+noitces
+rep
+sa
+`
+ni
+sralucitraP
+tcA
+lautcA[
+`
+`
+`
+`
+]tnuoma
+ATT08
+noitces
+rednU
+A-IV
+retpahC
+rednu
+snoitcuded
+latoT
+emocnI
+latoT
+drawrof
+deirrac
+eb
+ot
+,yna
+fi
+,ssoL
+eht
+noitneM(
+82-7202.Y.A
+ot
+eht
+dna
+ereh
+ssol
+fo
+erutan
+fo
+snmuloc
+retuo
+eht
+ni
+tnuoma
+)4
+dna
+3
+nmuloc
+72-6202.Y.A
+rof
+jaR
+.rM
+fo
+ytilibail
+xat
+fo
+noitatupmoC
+lamron
+eht
+rep
+sa
+emiger
+xat
+lanoitpo
+rednU
+CAB511
+noitces
+rep
+sa
+emiger
+xat
+tluafed
+rednU
+tcA
+eht
+fo
+snoisivorp
+`
+sralucitraP
+`
+sralucitraP
+emocni
+latot
+no
+xaT
+emocni
+latot
+no
+xaT
+fi
+,A111/A211/211
+s/u[
+sniag
+latipac
+no
+xaT
+fi
+,A111/A211/211
+s/u[
+sniag
+latipac
+no
+xaT
+]elbacilppa
+]elbacilppa
+000,05
+`
+fo
+emocni
+yrettol
+no
+xaT
+000,05
+`
+fo
+emocni
+yrettol
+no
+xaT
+© The Institute of Chartered Accountants of India Page 10
+emocni
+latot
+ecnalab
+no
+xaT
+emocni
+latot
+ecnalab
+no
+xaT
+liN
+000,05,2
+`
+otpU
+liN
+000,00,4
+`
+otpU
+005,21
+%5@000,00,5
+`
+≤
+000,05,2
+`
+>
+000,02
+%5@000,00,8
+`
+≤
+000,00,4
+`
+>
+000,00,1
+%02@000,00,01
+`
+≤
+000,00,5
+`
+>
+000,04
+%01@000,00,21
+`
+≤
+000,00,8
+`
+>
+]%03@.........................[000,00,01
+`
+>
+000,06
+%51@000,00,61
+`
+≤
+000,00,21
+`
+>
+)ssec
+erofeb(
+ytilibail
+xat
+latoT
+000,08
+%02@000,00,02
+`
+≤
+000,00,61
+`
+>
+%4@ssec
+noitacude
+dna
+htlaeH
+:ddA
+000,00,1
+%52@000,00,42
+`
+≤
+000,00,02
+`
+>
+ytilibail
+xat
+latoT
+]%03@..…………………[
+000,00,42
+`
+>
+)ffo
+dednuoR(
+ytilibail
+xat
+latoT
+)ssec
+erofeb(
+ytilibail
+xat
+latoT
+%4@ssec
+noitacude
+dna
+htlaeH
+:ddA
+ytilibail
+xat
+latoT
+)ffo
+dednuoR(
+ytilibail
+xat
+latoT
+ereh
+esnopser
+ruoy
+etirW
+?xat-emocni
+yap
+jaR
+dluohs
+emiger
+xat
+hcihw
+rednU
+© The Institute of Chartered Accountants of India Page 11
+72-6202.Y.A
+rof
+luhaR
+.rM
+fo
+emocni
+latot
+fo
+noitatupmoC
+)4(
+)3(
+)2(
+)1(
+rep
+sa
+emiger
+xat
+lanoitpo
+rednU
+emiger
+xat
+tluafed
+rednU
+tcA
+eht
+fo
+snoisivorp
+lamron
+eht
+CAB511
+noitces
+rep
+sa
+tnuomA
+sralucitraP
+`
+`
+`
+`
+`
+ni
+ni(
+ytreporp
+esuoh
+morf
+emocnI
+)erolagnaB
+000,06,3
+000,06,3
+000,06,3
+deviecer
+tneR[
+eulaV
+launnA
+ssorG
+fo
+ecnesba
+eht
+ni
+VAG
+sa
+nekat
+si
+]noitamrofni
+rehto
+yb
+diap
+sexat
+lapicinuM
+:sseL
+000,4
+000,4
+000,4
+luhaR
+.rM
+000,65,3
+000,65,3
+eulaV
+launnA
+teN
+42
+s/u
+snoitcudeD
+:sseL
+008,60,1
+008,60,1
+VAN
+fo
+%03
+rof
+naol
+gnisuoh
+no
+eud
+tseretnI
+000,00,3
+tnemtrapa
+fo
+esahcrup
+daeh
+siht
+rednu
+ssoL
+ro
+;PBGP
+tsniaga
+ffo-tes
+eb
+ot
+-
+drawrof
+deirrac
+eb
+ot
+-
+© The Institute of Chartered Accountants of India Page 12
+)4(
+)3(
+)2(
+)1(
+rep
+sa
+emiger
+xat
+lanoitpo
+rednU
+emiger
+xat
+tluafed
+rednU
+tcA
+eht
+fo
+snoisivorp
+lamron
+eht
+CAB511
+noitces
+rep
+sa
+tnuomA
+sralucitraP
+`
+`
+`
+`
+`
+ni
+dna
+ssenisub
+fo
+sniag
+dna
+stiforP
+)PBGP(
+noisseforp
+000,05,04
+000,05,04
+000,05,04
+tiforp
+fo
+tnemetats
+rep
+sa
+tiforp
+teN
+ssol
+dna
+tub
+elbawolla
+snoitcudeD
+:sseL
+tiforp
+fo
+tnemetats
+ot
+detibed
+ton
+ssol
+dna
+noitaicerped
+lanoitiddA
+hcraeser
+cifitneics
+esuoh-nI
+000,00,2
+000,00,2
+erutidnepxe
+cifitneics
+rof
+TII
+ot
+noitubirtnoC
+000,05
+000,05
+hcraeser
+daeh
+siht
+rednu
+emocnI
+emocnI
+latoT
+ssorG
+© The Institute of Chartered Accountants of India Page 13
+)4(
+)3(
+)2(
+)1(
+rep
+sa
+emiger
+xat
+lanoitpo
+rednU
+emiger
+xat
+tluafed
+rednU
+tcA
+eht
+fo
+snoisivorp
+lamron
+eht
+CAB511
+noitces
+rep
+sa
+tnuomA
+sralucitraP
+`
+`
+`
+`
+`
+ni
+retpahC
+rednu
+snoitcudeD
+:sseL A-IV
+C08
+noitces
+rednU
+AAJJ08
+noitceS
+rednU
+emocnI
+latoT
+drawrof
+deirrac
+eb
+ot
+,yna
+fi
+,ssoL
+82-7202.Y.A
+ot
+72-6202.Y.A
+rof
+luhaR
+.rM
+fo
+ytilibail
+xat
+fo
+noitatupmoC
+fo
+snoisivorp
+lamron
+eht
+rep
+sa
+emiger
+xat
+lanoitpo
+rednU
+CAB511
+noitces
+rep
+sa
+emiger
+xat
+tluafed
+rednU
+tcA
+eht
+`
+sralucitraP
+`
+sralucitraP
+emocni
+latot
+no
+xaT
+)1(
+emocni
+latot
+no
+xaT
+liN
+000,05,2
+`
+otpU
+liN
+000,00,4
+`
+otpU
+005,21
+%5@000,00,5
+`
+≤
+000,05,2
+`
+>
+000,02
+%5@000,00,8
+`
+≤
+000,00,4
+`
+>
+© The Institute of Chartered Accountants of India Page 14
+000,00,1
+%02@000,00,01
+`
+≤
+000,00,5
+`
+>
+000,04
+%01@000,00,21
+`
+≤
+000,00,8
+`
+>
+]%03@......................[000,00,01
+`
+>
+000,06
+%51@000,00,61
+`
+≤
+000,00,21
+`
+>
+)ssec
+erofeb(
+ytilibail
+xaT
+000,08
+%02@000,00,02
+`
+≤
+000,00,61
+`
+>
+%4@ssec
+noitacude
+dna
+htlaeH
+:ddA
+000,00,1
+%52@000,00,42
+`
+≤
+000,00,02
+`
+>
+ytilibail
+xaT
+]%03@.………………[
+000,00,42
+`
+>
+)ffo
+dednuoR(
+ytilibail
+xaT
+)ssec
+erofeb(
+ytilibail
+xat
+latoT
+%4@ssec
+noitacude
+dna
+htlaeH
+:ddA
+dna
+emocni
+latot
+detsujdA
+etupmoC
+)2(
+ytilibail
+xat
+latoT
+xaT
+muminiM
+etanretlA
+)ffo
+dednuoR(
+ytilibail
+xat
+latoT
+fo
+snoisivorp
+raluger
+eht
+rep
+sa
+emocni
+latoT
+tcA
+eht
+AAJJ08
+s/u
+noitcudeD
+:ddA
+emocnI
+latoT
+detsujdA
+fo
+%5.81
+–
+)TMA(
+xaT
+muminiM
+etanretlA
+emocni
+latot
+detsujdA
+%4@ssec
+noitacude
+dna
+htlaeH
+:ddA
+ytilibail
+TMA
+)ffo
+dednuoR(
+ytilibail
+TMA
+)2(
+dna
+)1(
+fo
+rehgiH[
+luhaR
+fo
+ytilibail
+xaT
+)3(
+]evoba
+© The Institute of Chartered Accountants of India Page 15
+ereh
+esnopser
+ruoy
+etirW
+?xat-emocni
+yap
+luhaR
+dluohs
+emiger
+xat
+hcihw
+rednU
+.2
+eludoM
+fo
+dne
+eht
+ta
+oiranecS
+eht
+ot
+srewsna
+eht
+tuo
+dniF
+© The Institute of Chartered Accountants of India Page 16
